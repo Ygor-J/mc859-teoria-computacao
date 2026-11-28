@@ -1,0 +1,129 @@
+{
+  "name": "large_1",
+  "processes": [
+    {
+      "id": "p0",
+      "start": 5.69,
+      "end": 9.67,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p1",
+      "start": 12.39,
+      "end": 16.22,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p2",
+      "start": 15.26,
+      "end": 18.85,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p3",
+      "start": 0.22,
+      "end": 3.72,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p4",
+      "start": 14.1,
+      "end": 16.15,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p5",
+      "start": 16.61,
+      "end": 19.93,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p6",
+      "start": 10.9,
+      "end": 12.93,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p7",
+      "start": 10.96,
+      "end": 14.8,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p8",
+      "start": 16.76,
+      "end": 19.19,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p9",
+      "start": 5.38,
+      "end": 8.21,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p10",
+      "start": 6.64,
+      "end": 9.67,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p11",
+      "start": 11.9,
+      "end": 15.11,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p12",
+      "start": 3.51,
+      "end": 6.79,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p13",
+      "start": 8.23,
+      "end": 10.82,
+      "demand": 1,
+      "release": 0.0
+    }
+  ],
+  "resources": [
+    {
+      "id": "r0",
+      "color_weights": [
+        2.92,
+        3.41
+      ]
+    },
+    {
+      "id": "r1",
+      "color_weights": [
+        1.73,
+        4.49,
+        3.23
+      ]
+    },
+    {
+      "id": "r2",
+      "color_weights": [
+        2.87,
+        4.12,
+        4.11,
+        3.87
+      ]
+    }
+  ]
+}

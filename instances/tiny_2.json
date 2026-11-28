@@ -1,0 +1,50 @@
+{
+  "name": "tiny_2",
+  "processes": [
+    {
+      "id": "p0",
+      "start": 4.31,
+      "end": 7.6,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p1",
+      "start": 5.62,
+      "end": 8.91,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p2",
+      "start": 4.27,
+      "end": 6.79,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p3",
+      "start": 5.65,
+      "end": 8.44,
+      "demand": 1,
+      "release": 0.0
+    }
+  ],
+  "resources": [
+    {
+      "id": "r0",
+      "color_weights": [
+        3.69,
+        2.7
+      ]
+    },
+    {
+      "id": "r1",
+      "color_weights": [
+        2.45,
+        3.63,
+        2.94
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": "small_0",
+  "processes": [
+    {
+      "id": "p0",
+      "start": 9.19,
+      "end": 12.03,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p1",
+      "start": 5.35,
+      "end": 10.31,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p2",
+      "start": 8.81,
+      "end": 11.74,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p3",
+      "start": 1.17,
+      "end": 4.58,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p4",
+      "start": 7.72,
+      "end": 10.67,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p5",
+      "start": 4.82,
+      "end": 9.72,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p6",
+      "start": 11.77,
+      "end": 13.96,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p7",
+      "start": 10.69,
+      "end": 12.97,
+      "demand": 1,
+      "release": 0.0
+    },
+    {
+      "id": "p8",
+      "start": 9.24,
+      "end": 13.08,
+      "demand": 2,
+      "release": 0.0
+    },
+    {
+      "id": "p9",
+      "start": 3.99,
+      "end": 6.72,
+      "demand": 1,
+      "release": 0.0
+    }
+  ],
+  "resources": [
+    {
+      "id": "r0",
+      "color_weights": [
+        4.03,
+        2.68,
+        2.04
+      ]
+    },
+    {
+      "id": "r1",
+      "color_weights": [
+        2.94,
+        4.67,
+        4.32,
+        4.87
+      ]
+    },
+    {
+      "id": "r2",
+      "color_weights": [
+        3.33,
+        4.63,
+        3.02
+      ]
+    }
+  ]
+}
