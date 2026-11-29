@@ -122,3 +122,56 @@ def generate_instance(
         )
 
     return Instance(name=name, processes=processes, resources=resources)
+
+
+def generate_planted(
+    name: str,
+    n_processes: int,
+    per_resource: float,
+    horizon: float = 40.0,
+    duration_range: tuple[float, float] = (2.0, 8.0),
+    demand_range: tuple[int, int] = (1, 5),
+    colors_range: tuple[int, int] = (5, 8),
+    weight_range: tuple[float, float] = (1.0, 5.0),
+    seed: int = 0,
+    max_tries: int = 2000,
+    weights_by_resource: bool = False,
+) -> Instance:
+    """Instância viável por construção: cada processo é sorteado dentro de um
+    recurso onde cabe, então existe ao menos uma solução (não guardada).
+
+    per_resource: processos por recurso; quanto maior, menos folga.
+    weights_by_resource: sorteia um peso por recurso (como o PPW por servidor de
+        Ghribi & Zeghlache) e varia cada cor em até 10%; senão, cores independentes.
+    """
+    rng = random.Random(seed)
+    n_resources = max(2, round(n_processes / per_resource))
+    resources = []
+    for j in range(n_resources):
+        n_colors = rng.randint(*colors_range)
+        if weights_by_resource:
+            base = rng.uniform(*weight_range)
+            weights = [round(base * rng.uniform(0.9, 1.1), 2) for _ in range(n_colors)]
+        else:
+            weights = [round(rng.uniform(*weight_range), 2) for _ in range(n_colors)]
+        resources.append(Resource(f"r{j}", weights))
+    hosted: list[list[Process]] = [[] for _ in resources]
+    processes: list[Process] = []
+    for i in range(n_processes):
+        for _ in range(max_tries):
+            j = rng.randrange(n_resources)
+            duration = rng.uniform(*duration_range)
+            start = rng.uniform(0, horizon - duration)
+            p = Process(f"p{i}", round(start, 2), round(start + duration, 2), rng.randint(*demand_range))
+            # o pico entre os que tocam p ocorre no início de p ou de um deles
+            touching = [q for q in hosted[j] if q.overlaps(p)]
+            times = [p.start] + [q.start for q in touching if q.start >= p.start]
+            peak = max(p.demand + sum(q.demand for q in touching if q.start <= t <= q.end) for t in times)
+            if peak <= resources[j].n_colors:
+                hosted[j].append(p)
+                processes.append(p)
+                break
+        else:
+            raise RuntimeError(f"{name}: não coube o processo {i}; reduza per_resource")
+    rng.shuffle(processes)
+    return Instance(name=name, processes=processes, resources=resources)

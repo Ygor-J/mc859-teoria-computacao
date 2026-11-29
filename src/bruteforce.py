@@ -46,7 +46,7 @@ def _cluster_feasible(resource, processes) -> bool:
     return True
 
 
-def solve_bruteforce(inst: Instance, objective: str = "colors") -> BruteForceResult:
+def solve_bruteforce(inst: Instance, objective: str = "colors", budget: float | None = None) -> BruteForceResult:
     assert objective in ("colors", "cost")
     t0 = time.time()
 
@@ -54,6 +54,13 @@ def solve_bruteforce(inst: Instance, objective: str = "colors") -> BruteForceRes
     processes = inst.processes
     best = None
     checked = 0
+    cost_cache: dict[tuple, float | None] = {}
+
+    def cluster_cost(r_idx, procs):
+        key = (r_idx, tuple(p.id for p in procs))
+        if key not in cost_cache:
+            cost_cache[key] = _min_weighted_coloring_cost(resources[r_idx], procs)
+        return cost_cache[key]
 
     for combo in itertools.product(range(len(resources)), repeat=len(processes)):
         checked += 1
@@ -65,6 +72,11 @@ def solve_bruteforce(inst: Instance, objective: str = "colors") -> BruteForceRes
             _cluster_feasible(resources[r_idx], procs) for r_idx, procs in by_cluster.items()
         )
         if not feasible:
+            continue
+
+        # orçamento: pesos são positivos, então para uma alocação fixa a
+        # coloração mais barata também usa o mínimo de cores (o pico)
+        if budget is not None and sum(cluster_cost(j, ps) for j, ps in by_cluster.items()) > budget + 1e-6:
             continue
 
         if objective == "colors":
@@ -82,7 +94,7 @@ def solve_bruteforce(inst: Instance, objective: str = "colors") -> BruteForceRes
             # também, sem precisar de atalho combinatório.
             value = 0
             for r_idx, procs in by_cluster.items():
-                sub_cost = _min_weighted_coloring_cost(resources[r_idx], procs)
+                sub_cost = cluster_cost(r_idx, procs)
                 if sub_cost is None:
                     value = None
                     break
