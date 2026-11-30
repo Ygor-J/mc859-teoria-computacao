@@ -17,4 +17,4 @@ Compilação local:
   pdflatex relatorio_final.tex
   pdflatex relatorio_final.tex
 
-Nome do PDF a submeter: raXXXXX-relatorio.pd
+Nome do PDF a submeter: raXXXXX-relatorio.pdf

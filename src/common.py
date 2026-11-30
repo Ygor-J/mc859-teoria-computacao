@@ -119,6 +119,7 @@ def new_model(name, time_limit_s, mip_gap, verbose, threads, seed=1):
     m.Params.MIPGap = mip_gap
     m.Params.Threads = threads
     m.Params.Seed = seed
+    m.Params.SoftMemLimit = 14  # GB
     return m
 
 

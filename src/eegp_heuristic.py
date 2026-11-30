@@ -11,7 +11,7 @@ Para cada processo (em ordem de chegada/início), o algoritmo:
   2. Escolhe o recurso de menor custo marginal entre os que servem.
   3. Aloca as `demand` unidades do processo nesse recurso.
 
-Isso segue o objetivo B do PLI, que agora é weighted/minimum sum coloring
+Isso segue o objetivo B do PLI, que é o custo das cores abertas
 (soma dos pesos das CORES usadas, uma vez cada — não mais custo por recurso
 inteiro). A heurística precisa perseguir o mesmo critério pra uma
 comparação justa com o PLI.

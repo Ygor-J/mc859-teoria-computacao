@@ -28,10 +28,7 @@ Restrições:
 
 Objetivos:
   (A) min sum_c z[c]                       -- nº total de unidades (cores) usadas
-  (B) min sum_c weight_c * z[c]             -- weighted/minimum sum coloring:
-      soma dos pesos das CORES (não dos recursos) efetivamente usadas. Essa é
-      a reformulação que reconecta o Objetivo B com a literatura de coloração
-      ponderada (Guan & Zhu, 1997) em vez de ser só um custo por recurso.
+  (B) min sum_c weight_c * z[c]             -- soma dos pesos das cores usadas
 """
 from __future__ import annotations
 

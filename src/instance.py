@@ -9,10 +9,9 @@ Reformulação do problema, agora espelhando a estrutura de Ghribi & Zeghlache
   é a "capacidade múltipla" via o lado da demanda, não da oferta.
 - Cada recurso (cluster/servidor) oferece um conjunto de cores (`color_weights`,
   uma por vaga individual), cada uma com seu próprio custo -- não é mais um
-  custo único por recurso inteiro. Isso reconecta o Objetivo B com
-  "weighted/minimum sum coloring" (coloração ponderada): minimizar a soma
-  dos pesos das cores efetivamente usadas, uma generalização conhecida da
-  coloração clássica (ver Guan & Zhu, 1997, NP-difícil até em árvores).
+  custo único por recurso inteiro. Não é o "weighted coloring" de Guan & Zhu
+  (1997), em que o peso de uma classe é o máximo dos pesos dos seus vértices:
+  aqui o peso é fixo por cor. O problema é próximo do temporal bin packing.
   Quanto menor o peso de uma cor, mais barato é usá-la.
 - A peça que faltava no modelo antigo: todas as unidades de um mesmo
   processo têm que cair no MESMO recurso/cluster — é essa restrição que
