@@ -1,0 +1,169 @@
+{
+  "name": "apertado_20_1",
+  "processes": [
+    {
+      "id": "p3",
+      "start": 13.5,
+      "end": 21.06,
+      "demand": 5,
+      "release": 0.0
+    },
+    {
+      "id": "p1",
+      "start": 24.6,
+      "end": 26.73,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p10",
+      "start": 0.99,
+      "end": 5.74,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p9",
+      "start": 5.75,
+      "end": 11.63,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p11",
+      "start": 7.9,
+      "end": 10.66,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p15",
+      "start": 24.81,
+      "end": 28.69,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p5",
+      "start": 30.04,
+      "end": 36.5,
+      "demand": 5,
+      "release": 0.0
+    },
+    {
+      "id": "p18",
+      "start": 9.5,
+      "end": 13.6,
+      "demand": 5,
+      "release": 0.0
+    },
+    {
+      "id": "p2",
+      "start": 32.83,
+      "end": 38.95,
+      "demand": 5,
+      "release": 0.0
+    },
+    {
+      "id": "p19",
+      "start": 19.16,
+      "end": 21.48,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p12",
+      "start": 25.43,
+      "end": 27.5,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p17",
+      "start": 18.91,
+      "end": 23.5,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p14",
+      "start": 0.38,
+      "end": 2.5,
+      "demand": 4,
+      "release": 0.0
+    },
+    {
+      "id": "p16",
+      "start": 28.38,
+      "end": 31.33,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p4",
+      "start": 36.61,
+      "end": 39.72,
+      "demand": 4,
+      "release": 0.0
+    },
+    {
+      "id": "p0",
+      "start": 3.52,
+      "end": 9.07,
+      "demand": 4,
+      "release": 0.0
+    },
+    {
+      "id": "p8",
+      "start": 13.71,
+      "end": 18.84,
+      "demand": 4,
+      "release": 0.0
+    },
+    {
+      "id": "p13",
+      "start": 28.22,
+      "end": 30.76,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p6",
+      "start": 1.19,
+      "end": 6.72,
+      "demand": 3,
+      "release": 0.0
+    },
+    {
+      "id": "p7",
+      "start": 24.88,
+      "end": 27.4,
+      "demand": 3,
+      "release": 0.0
+    }
+  ],
+  "resources": [
+    {
+      "id": "r0",
+      "color_weights": [
+        3.47,
+        2.99,
+        3.03,
+        3.45,
+        3.26,
+        3.2
+      ]
+    },
+    {
+      "id": "r1",
+      "color_weights": [
+        1.25,
+        1.47,
+        1.36,
+        1.45,
+        1.24,
+        1.36
+      ]
+    }
+  ]
+}
