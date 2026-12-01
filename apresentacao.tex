@@ -106,18 +106,27 @@
 \end{columns}
 \end{frame}
 
+\begin{frame}{4. Alocação dinâmica (versão simples)}
+{\small Cada processo chega e recebe um servidor \textbf{sem mudar depois}; se nenhum comporta, é recusado.}
+
+\centering\includegraphics[width=.8\linewidth]{online.pdf}
+
+{\small Menos vagas novas: 8\% a 16\% acima do ótimo offline. Mais cheio recusa menos na chegada no início, mas abre mais vagas.}
+\end{frame}
+
 \begin{frame}{5. Conclusões}
 \begin{itemize}
 \item Representantes \textbf{não} superou atribuição: o modelo cresce demais.
 \item Limitante forte sozinho não bastou: A-aresta e A-clique empatam.
 \item Usar a estrutura de intervalos (modelo C) resolve 200 processos em segundos.
+\item Decidir online custa 8\% a 16\% de cores a mais (melhor regra, mediana).
 \item Instâncias sintéticas: as conclusões valem para este gerador.
 \end{itemize}
 \end{frame}
 
 \begin{frame}{5. Direções futuras}
 \begin{itemize}
-\item Alocação \textbf{dinâmica}: processos chegam ao longo do tempo.
+\item Dinâmica além das regras gulosas: migração, reotimização, garantias teóricas.
 \item Janelas de execução: o início também é decisão.
 \item Traços reais de nuvem.
 \item \emph{Branch-and-price}: uma coluna por conjunto de processos de um recurso.

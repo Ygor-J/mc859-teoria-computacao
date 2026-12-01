@@ -23,6 +23,7 @@ recurso. Minimizamos o número de cores abertas, opcionalmente com custo total l
 | `bruteforce.py`, `verify.py` | força bruta e verificador independente de soluções |
 | `validate_bruteforce.py` | confere A, R e C contra a força bruta |
 | `generate_planted_instances.py` | gera as instâncias finais |
+| `online.py` | versão dinâmica simples: regras gulosas contra o ótimo offline |
 | `run_experiments.py` | experimentos (CSV retomável) |
 | `plots.py` | gráficos e resumo numérico |
 
@@ -46,6 +47,7 @@ cd src
 python validate_bruteforce.py                 # validação (menos de 1 min)
 python generate_planted_instances.py          # regenera as instâncias (determinístico)
 python run_experiments.py --time-limit 900    # experimentos completos (muitas horas; retomável)
+python online.py                              # versão dinâmica (requer o CSV acima; segundos)
 python plots.py                               # gráficos em ../figuras
 ```
 

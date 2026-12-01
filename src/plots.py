@@ -208,6 +208,51 @@ def fig_budget(rows):
     save(fig, "orcamento")
 
 
+def load_online():
+    with open(os.path.join(HERE, "..", "results", "online.csv")) as f:
+        return list(csv.DictReader(f))
+
+
+RULES = ["menos vagas", "menor custo", "primeiro", "mais cheio"]
+SCENARIOS = {"inicio": ("chegada no início", "#257de0", ""), "antecedencia": ("com antecedência", "#f47230", "//")}
+
+
+def online_stats(rows):
+    """Por cenário e regra: mediana de cores extras (só execuções em que nenhuma regra recusou) e % com recusa."""
+    refused = defaultdict(bool)
+    for r in rows:
+        refused[r["instancia"], r["cenario"], r["amostra"]] |= r["recusados"] != "0"
+    out = {}
+    for sc in SCENARIOS:
+        for rule in RULES:
+            rs = [r for r in rows if r["cenario"] == sc and r["regra"] == rule]
+            paired = [100 * (int(r["cores"]) / int(r["otimo_offline"]) - 1) for r in rs
+                      if not refused[r["instancia"], sc, r["amostra"]]]
+            fail = {g: 100 * sum(r["recusados"] != "0" for r in rs if r["regime"] == g)
+                    / sum(r["regime"] == g for r in rs) for g in ("folgado", "apertado")}
+            out[sc, rule] = (statistics.median(paired), len(paired), max(paired), fail)
+    return out
+
+
+def fig_online(rows):
+    """Versão dinâmica: preço de decidir sem ver o futuro."""
+    st = online_stats(load_online())
+    fig, axes = plt.subplots(1, 2, figsize=(7, 2.3), constrained_layout=True)
+    for k, (sc, (label, color, hatch)) in enumerate(SCENARIOS.items()):
+        xs = [i + (k - 0.5) * 0.38 for i in range(len(RULES))]
+        for ax, vals in ((axes[0], [st[sc, r][0] for r in RULES]), (axes[1], [st[sc, r][3]["apertado"] for r in RULES])):
+            bars = ax.bar(xs, vals, width=0.35, color=color, hatch=hatch, edgecolor="white", lw=0, label=label)
+            ax.bar_label(bars, fmt="%.0f", fontsize=8, color="#191919")
+    for ax in axes:
+        ax.set_xticks(range(len(RULES)), [r.replace(" ", "\n") for r in RULES], fontsize=8)
+        ax.grid(axis="x", visible=False)
+        ax.margins(y=0.15)
+    axes[0].set_ylabel("cores acima do\nótimo offline (%)")
+    axes[1].set_ylabel("execuções com\nrecusa, apertado (%)")
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="outside upper center", ncols=2)
+    save(fig, "online")
+
+
 def summary(rows):
     """Números usados no texto."""
     bad = [r for r in rows if r["verificacao"] not in ("ok", "sem_solucao", "") and r["status"] != "too_large"]
@@ -237,11 +282,13 @@ def summary(rows):
     print(f"\nC: ótimo acima do pico em {len(above)} de {sum(map(solved, c.values()))}: {above}")
     both = [i for i in c if i in cm and solved(c[i]) and solved(cm[i])]
     diff = [i for i in both if round(num(c[i], "valor")) != round(num(cm[i], "valor"))]
+    for key, val in online_stats(load_online()).items():
+        print("online", key, val)
     print(f"trade-off (B muda o nº de cores): {len(diff)} de {len(both)}: {diff}")
 
 
 if __name__ == "__main__":
     data = load()
-    for make in (fig_lp_and_size, fig_profile, fig_outcome, fig_heuristic, fig_compact, fig_budget):
+    for make in (fig_lp_and_size, fig_profile, fig_outcome, fig_heuristic, fig_compact, fig_budget, fig_online):
         make(data)
     summary(data)

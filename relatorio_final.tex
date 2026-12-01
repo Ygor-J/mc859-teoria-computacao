@@ -17,39 +17,34 @@
 \url{https://github.com/Ygor-J/mc859-teoria-computacao}
 
 \section{Problema e motivação}
-Um provedor de nuvem recebe processos que reservam recursos com antecedência. O processo~$i$ pede
-$d_i$ unidades durante o intervalo $[a_i,b_i]$. Cada recurso~$j$ (servidor) oferece um conjunto $C_j$ de
-vagas, e a vaga $c$ tem custo $w_c$. Unidades de processos que se sobrepõem no tempo não podem usar a mesma
-vaga, e todas as unidades de um processo devem ficar no mesmo recurso. Com unidades como vértices,
+O processo~$i$ reserva $d_i$ unidades em nuvem durante o intervalo $[a_i,b_i]$. Cada recurso~$j$ (servidor) oferece um conjunto $C_j$ de
+vagas, e a vaga $c$ tem custo $w_c$. Unidades de processos que se sobrepõem no tempo não usam a mesma
+vaga, e todas as unidades de um processo ficam no mesmo recurso. Com unidades como vértices,
 sobreposições como arestas e vagas como cores, temos uma coloração de vértices com \emph{agrupamento}.
-Consolidar a carga em poucas vagas permite desligar o restante, o que motiva o problema~\cite{ghribi2014}.
+Usar poucas vagas permite desligar o restante~\cite{ghribi2014}.
 
-\textbf{Resultados conhecidos.} De~\cite{de2022} trata o escalonamento em nuvem como coloração, com um algoritmo
-guloso. Ghribi e Zeghlache~\cite{ghribi2014} propõem um PLI de atribuição, que minimiza $\sum_c z_c - \sum w_j x_{uc}$
-(cores menos eficiência), e a heurística EEGP. Na Tabela~II daquele artigo, em um problema de minimização, o valor
-atribuído à heurística é menor que o do método exato em todas as linhas, exceto a primeira, o que sugere uma troca
-na apresentação; por isso não usamos aqueles valores como referência. Para coloração em geral, ver~\cite{malaguti2010}. As formulações por
-representantes~\cite{campelo2004,campelo2008} identificam cada classe de cor por um de seus vértices, o que reduz a
-simetria. O problema também é próximo do \emph{temporal bin packing}~\cite{dellamico2020}, e difere do
-\emph{weighted coloring} de Guan e Zhu~\cite{guan1997}, em que o peso de uma classe é o maior peso entre seus vértices.
+\textbf{Resultados conhecidos.} De~\cite{de2022} trata o escalonamento em nuvem como coloração. Ghribi e
+Zeghlache~\cite{ghribi2014} propõem um PLI de atribuição, que minimiza $\sum_c z_c - \sum w_j x_{uc}$
+(cores menos eficiência), e a heurística EEGP. Na Tabela~II daquele artigo, de minimização, a
+heurística tem valor menor que o método exato em todas as linhas exceto a primeira; por isso não usamos aqueles valores. Ver~\cite{malaguti2010} para
+coloração em geral. Formulações por representantes~\cite{campelo2004,campelo2008} identificam cada classe de cor por um de seus vértices, o
+que reduz a simetria. São próximos o \emph{temporal bin packing}~\cite{dellamico2020} e, com outra noção de peso, o
+\emph{weighted coloring}~\cite{guan1997}.
 
-\textbf{Complexidade.} Sem o agrupamento, o grafo é de intervalos, portanto perfeito~\cite{golumbic2004}: o mínimo de
-cores é o pico de demanda simultânea, e bastam as cores mais baratas. Com o agrupamento, decidir se \emph{existe}
-solução já é NP-completo: se todos os intervalos se cruzam, o problema é empacotar itens de tamanho $d_i$ em
-recipientes de capacidade $|C_j|$, isto é, \emph{bin packing}.
+\textbf{Complexidade.} Sem agrupamento, o grafo é de intervalos, portanto perfeito~\cite{golumbic2004}: o mínimo de
+cores é o pico de demanda. Com agrupamento, decidir se \emph{existe} solução já é NP-completo: se todos os intervalos se
+cruzam, é o \emph{bin packing} de itens $d_i$ em recipientes de capacidade $|C_j|$.
 
 \section{Abordagem implementada}
-Seguindo a sugestão recebida no acompanhamento, mantivemos um termo da função de custo no objetivo e movemos o
-outro para uma restrição, e comparamos formulações entre si. Todas resolvem
+Mantivemos um termo da função de custo no objetivo e movemos o outro para uma restrição:
 \[
 \min \textstyle\sum_c z_c \quad \text{sujeito a} \quad \sum_c w_c z_c \le B \ \text{(opcional)},
 \]
 em que $z_c=1$ se a cor $c$ é aberta e $s_{ij}=1$ se o processo $i$ fica no recurso $j$, com $\sum_j s_{ij}=1$.
-Sejam $U$ as unidades, $p(u)$ o processo de $u$ e $\mathcal K$ os cliques maximais do grafo de intervalos (processos ativos em
-algum instante).
+Sejam $p(u)$ o processo da unidade $u$ e $\mathcal K$ os cliques maximais do grafo de intervalos.
 
-\textbf{A (atribuição).} $x_{uc}=1$ se a unidade $u$ usa a cor $c$: $\sum_c x_{uc}=1$, $x_{uc}\le z_c$ e
-$x_{uc}\le s_{p(u)j}$ para $c\in C_j$. Os conflitos têm duas versões: por \emph{aresta}, $x_{uc}+x_{vc}\le 1$, e por
+\textbf{A (atribuição).} $x_{uc}=1$ se $u$ usa a cor $c$: $\sum_c x_{uc}=1$, $x_{uc}\le z_c$ e
+$x_{uc}\le s_{p(u)j}$ para $c\in C_j$, com conflitos por \emph{aresta}, $x_{uc}+x_{vc}\le 1$, ou por
 \emph{clique}, $\sum_{u\in K}x_{uc}\le z_c$.
 
 \textbf{R (representantes assimétricos).} $r_{uvj}=1$ se $u$ representa $v$ no recurso $j$, onde $v=u$ ou $v$ começa
@@ -59,75 +54,83 @@ depois de $u$ terminar:
 \textstyle\sum_{v\in K} r_{uvj} &\le r_{uuj} &&\forall u,j,K;&
 \textstyle\sum_{u} r_{uuj} &= \textstyle\sum_{c\in C_j} z_c &&\forall j,
 \end{align*}
-em que $K$ percorre os cliques entre os sucessores de $u$ (ou só arestas e vértices isolados, na versão por aresta). A última igualdade dispensa associar
-classes a cores: as classes de um recurso são intercambiáveis, e só importa quantas cores abrir.
+em que $K$ percorre os cliques entre os sucessores de $u$ (ou arestas e vértices isolados, na versão por aresta). A última
+igualdade dispensa associar classes a cores, pois as classes de um recurso são intercambiáveis.
 
-\textbf{C (compacto).} Fixado $s$, cada recurso tem um grafo de intervalos, e o número de cores é o pico de demanda.
-Logo, bastam $s$ e $z$:
+\textbf{C (compacto).} Fixado $s$, cada recurso tem um grafo de intervalos, e bastam $s$ e $z$:
 $\sum_{i\in K} d_i s_{ij}\le\sum_{c\in C_j} z_c$ para todo $K\in\mathcal K$ e recurso $j$.
 
-\textbf{Limitantes.} Na relaxação de A-aresta, $x_{uc}=z_c=1/|C|$ é viável (para $|C|\ge 2$), e o limitante é $1$. Com cliques, somar
-as desigualdades de $K$ sobre as cores (ou sobre os representantes, em R) dá $\sum_c z_c\ge\sum_{i\in K}d_i$: o limitante é pelo menos o pico. Vale o mesmo em C.
+\textbf{Limitantes.} Em A-aresta, $x_{uc}=z_c=1/|C|$ é viável na relaxação (sem orçamento, $|C|\ge 2$), e o limitante é $1$. Nas
+versões por clique e em C, somar as desigualdades de $K$ dá $\sum_c z_c\ge\sum_{i\in K}d_i$: o limitante é pelo menos o pico.
 
-\textbf{Corretude.} As cinco versões (A e R, por aresta e por clique, e C) foram comparadas com força bruta em 28 instâncias pequenas,
-nos dois objetivos e com e sem orçamento, em 625 verificações sem divergência. Toda solução dos experimentos passa por um
-verificador que não usa o solver.
+\textbf{Dinâmica.} Na versão \emph{online}, os processos são revelados um a um e cada um recebe um recurso que não muda depois, ou é
+recusado se nenhum o comporta. Comparamos quatro regras gulosas: primeiro recurso que comporta, menos vagas novas, menor custo novo e recurso
+que fica mais cheio.
+
+\textbf{Corretude.} A, R (por aresta e por clique) e C foram comparados com força bruta em 28 instâncias pequenas: 625
+verificações sem divergência. As soluções dos PLIs e da versão \emph{online} passam por um verificador que não usa o solver.
 
 \section{Experimentos computacionais}
-\textbf{Configuração.} Gurobi 14, 8 \emph{threads}, limite de 900\,s, gap relativo $10^{-4}$, em um Apple M4 Pro com 24\,GB. Os
-tempos são os do solver, sem a construção do modelo. Geramos 32 instâncias viáveis por construção, com 20 a 400 processos,
-demanda de 3 a 5, recursos de 5 a 9 cores e dois regimes: \emph{folgado} (5 processos por recurso) e \emph{apertado} (8). Há duas
-sementes por tamanho e regime. A e R foram executados até 120 processos (R-aresta, até 40); C e EEGP, em todos. Usamos $B$ igual ao menor custo
-obtido por C; em \texttt{folgado\_400\_1} esse custo não foi provado ótimo (gap de 0,4\%). Todas as soluções viáveis dos PLIs passaram no
-verificador, e os ótimos provados por modelos diferentes coincidem.
+\textbf{Configuração.} Gurobi 14, 8 \emph{threads}, 900\,s por execução, gap $10^{-4}$, Apple M4 Pro com 24\,GB; tempos sem a construção
+do modelo. São 32 instâncias sintéticas, viáveis por construção, com 20 a 400 processos, demanda de 3 a 5 e recursos de 5 a 9 cores, em dois regimes,
+\emph{folgado} (5 processos por recurso) e \emph{apertado} (8), com duas sementes. A e R rodaram até 120 processos (R-aresta, até 40). $B$ é o
+menor custo obtido por C (não provado ótimo em \texttt{folgado\_400\_1}, gap de 0,4\%). Ótimos provados por modelos diferentes coincidem.
 
 \begin{figure}[!htb]
 \centering
-\includegraphics[width=.82\linewidth]{figuras/lp_tamanho.pdf}\\[2pt]
-\includegraphics[width=.82\linewidth]{figuras/perfil.pdf}
+\includegraphics[width=.74\linewidth]{figuras/lp_tamanho.pdf}\\[2pt]
+\includegraphics[width=.74\linewidth]{figuras/perfil.pdf}
 \caption{Acima: limitante da relaxação linear e tamanho dos modelos (sem orçamento). Abaixo: instâncias com ótimo provado, até
 120 processos, em função do tempo.}\label{fig:pli}
 \end{figure}
 
-\textbf{A $\times$ R.} Nas 24 instâncias de até 120 processos e sem orçamento, A-aresta provou o ótimo em 16, A-clique em 17 e R-clique
-em 15 (Figura~\ref{fig:pli}); com $B$, foram 17, 18 e 14. R-clique foi mais lento que A-clique em todas as instâncias que ambos
-resolveram, com mediana de 7,3 vezes (8,2 com $B$). Nenhuma instância foi resolvida por R-clique e não por A-clique. Com 120 processos R-clique não
-encontrou solução alguma. O ganho em simetria não compensou: o modelo tem em média $1{,}2\times10^7$ não-zeros nesse tamanho,
-contra $8\times10^5$ de A-clique. É um resultado negativo para representantes \emph{neste} problema, com a nossa formulação.
+\textbf{A $\times$ R.} Nas 24 instâncias de até 120 processos, sem orçamento, A-aresta provou 16 ótimos, A-clique 17 e R-clique
+15; com $B$, 17, 18 e 14 (Figura~\ref{fig:pli}). R-clique foi mais lento que A-clique em todas as instâncias que ambos
+resolveram (mediana de 7,3 vezes; 8,2 com $B$) e, com 120 processos, não achou solução alguma. Nesse tamanho ele tem em média
+$1{,}2\times10^7$ não-zeros, contra $8\times10^5$ de A-clique: o ganho em simetria não compensou, com a nossa formulação.
 
-\textbf{Limitante forte não basta.} O limitante de A-aresta é praticamente zero, e os de A-clique, R-clique e C são iguais ao pico.
-Mesmo assim, A-aresta e A-clique tiveram desempenho parecido: nas instâncias que ambos resolveram, A-clique foi mais lento que A-aresta, na mediana, 1,3 vez
-(1,1 com $B$). O solver provavelmente recupera o pico com seus próprios cortes, pois o limitante final de
-A-aresta chega a esse valor em todas as execuções que esgotaram o tempo.
+\textbf{Limitante forte não basta.} O limitante de A-aresta é quase zero em relação ao pico, e o das versões por clique e de C é o pico. Mesmo
+assim, A-aresta e A-clique tiveram desempenho parecido (A-clique 1,3 vez mais lento na mediana; 1,1 com $B$). Provavelmente o solver recupera o pico com seus
+cortes: o limitante final de A-aresta é o pico em todas as execuções que esgotaram o tempo.
 
-\textbf{Modelo compacto.} C provou o ótimo em todas as 24 instâncias de até 120 processos (no máximo 46\,s) e em todas as de
-200 (no máximo 27\,s). Com 400 processos, minimizou as cores nas quatro em até 477\,s, mas das 12 execuções três não terminaram: um custo mínimo
-e dois casos com orçamento, em que nenhuma solução foi encontrada (Figura~\ref{fig:c}). O ótimo foi igual ao pico em 27 das 32 instâncias.
+\textbf{Modelo compacto.} C provou todos os ótimos até 200 processos, em no máximo 46\,s (Figura~\ref{fig:c}). Com 400, minimizou as cores nas quatro
+instâncias em até 477\,s, mas 3 das 12 execuções não terminaram: um custo mínimo e duas com orçamento, sem solução. O ótimo é igual ao pico em 27 das
+32 instâncias.
 
 \begin{figure}[!htb]
 \centering
-\includegraphics[width=.49\linewidth]{figuras/compacto.pdf}\hfill
-\includegraphics[width=.49\linewidth]{figuras/orcamento.pdf}
+\includegraphics[width=.43\linewidth]{figuras/compacto.pdf}\hspace{4mm}
+\includegraphics[width=.43\linewidth]{figuras/orcamento.pdf}
 \caption{Esquerda: tempo do modelo C. Direita: custo extra da solução de C que minimiza cores sem orçamento, em relação ao menor custo conhecido.}\label{fig:c}
 \end{figure}
 
-\textbf{Efeito do orçamento.} Em 30 instâncias C provou o ótimo com e sem $B$, e o mínimo de cores foi o mesmo nas 30: nestes dados não há
-conflito entre usar poucas cores e gastar pouco. Sem o orçamento, porém, a solução de C custou em mediana 16\% (até 67\%) acima do menor
-custo conhecido: o orçamento escolhe, entre as soluções com o mínimo de cores, uma barata. Para A e R, ele dificulta achar
-soluções: com 120 processos nenhum dos dois encontrou alguma, enquanto sem ele A encontrou em todas.
+\textbf{Orçamento.} O mínimo de cores foi o mesmo com e sem $B$ nas 30 instâncias em que C provou ambos: nestes dados, poucas cores e baixo custo não
+conflitam. Sem $B$, porém, a solução de C custou em mediana 16\% (até 67\%) acima do menor custo conhecido. Com 120
+processos e $B$, nem A nem R acharam solução; sem $B$, A achou em todas.
 
-\textbf{EEGP.} A heurística leva menos de 0,1\,s, mas falha em 7 das 32 instâncias, 6 delas apertadas. Nas outras 25, seu custo fica em mediana 19\%
-(2\% a 58\%) acima do menor conhecido.
+\textbf{EEGP.} Leva menos de 0,1\,s, mas falha em 7 das 32 instâncias, 6 delas apertadas. Nas outras, custa em mediana 19\% (2\% a 58\%) acima do
+menor custo conhecido.
+
+\textbf{Dinâmica.} O processo é conhecido quando começa, ou com antecedência aleatória de até metade do horizonte (10
+sorteios por instância): 1408 execuções, de no máximo 0,03\,s. No primeiro cenário, ``menor custo'' é a própria EEGP, que desiste na primeira recusa. Onde nenhuma regra
+recusou (23 de 32 e 220 de 320 execuções), ``menos vagas'' foi a melhor: 8\% e 16\% de cores acima do ótimo offline, na mediana
+(Figura~\ref{fig:online}). Já nas apertadas com chegada no início, ``mais cheio'' recusou em 1 de 16 execuções, contra 6 de ``menos vagas'', mas usou mais cores.
+Com antecedência, essa vantagem quase desaparece.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=.7\linewidth]{figuras/online.pdf}
+\caption{Versão dinâmica. Esquerda: mediana de cores acima do ótimo offline, sem recusa de nenhuma regra. Direita: execuções com recusa, regime apertado.}\label{fig:online}
+\end{figure}
 
 \section{Conclusões e direções futuras}
-O modelo de representantes, sugerido no acompanhamento, não superou o de atribuição nestas instâncias. Explorar a estrutura
-de intervalos, com o modelo C, levou a ótimos com 200 processos em menos de 30\,s. As instâncias são sintéticas, e cada combinação tem só duas sementes,
-portanto as conclusões valem para esse gerador.
+O modelo de representantes, sugerido no acompanhamento, não superou o de atribuição. Explorar a estrutura de intervalos (modelo C) resolveu
+200 processos em menos de 30\,s e deu a referência para medir o preço de decidir sem conhecer o futuro. As instâncias são sintéticas, com duas
+sementes por combinação, portanto as conclusões valem para esse gerador.
 
-Direções futuras: (i)~alocação \emph{dinâmica}, com processos chegando ao longo do tempo, pedida no acompanhamento e não tratada aqui;
-(ii)~processos com janela de execução, em que o início também é decisão; (iii)~traços reais de nuvem; (iv)~\emph{branch-and-price},
-com uma coluna por conjunto de processos de um recurso; (v)~melhorar R, com tamanho menor (por exemplo, agregando unidades de um mesmo
-processo) ou planos de corte; (vi)~um limitante melhor que o pico, para as instâncias em que o ótimo está acima dele.
+Direções futuras: (i)~alocação dinâmica com migração, reotimização por PLI e garantias teóricas; (ii)~janelas de execução, em que o início também é
+decisão; (iii)~traços reais de nuvem; (iv)~\emph{branch-and-price}, com uma coluna por conjunto de processos de um recurso; (v)~R menor, agregando
+unidades de um mesmo processo, ou com planos de corte; (vi)~um limitante melhor que o pico.
 
 \bibliographystyle{plain}
 \bibliography{referencias}

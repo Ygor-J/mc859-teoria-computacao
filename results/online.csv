@@ -1,0 +1,1409 @@
+instancia,regime,n,cenario,amostra,regra,recusados,unidades_recusadas,unidades,cores,custo,otimo_offline,tempo_s
+apertado_120_0,apertado,120,inicio,0,primeiro,0,0,445,82,273.23,75,0.00115
+apertado_120_0,apertado,120,inicio,0,menos vagas,0,0,445,81,262.72,75,0.00105
+apertado_120_0,apertado,120,inicio,0,menor custo,0,0,445,80,229.27,75,0.00106
+apertado_120_0,apertado,120,inicio,0,mais cheio,0,0,445,91,298.69,75,0.00103
+apertado_120_0,apertado,120,antecedencia,0,primeiro,0,0,445,96,312.93,75,0.00125
+apertado_120_0,apertado,120,antecedencia,0,menos vagas,0,0,445,94,293.86,75,0.00124
+apertado_120_0,apertado,120,antecedencia,0,menor custo,0,0,445,89,258.56,75,0.00127
+apertado_120_0,apertado,120,antecedencia,0,mais cheio,0,0,445,98,313.97,75,0.00121
+apertado_120_0,apertado,120,antecedencia,1,primeiro,0,0,445,92,296.2,75,0.00125
+apertado_120_0,apertado,120,antecedencia,1,menos vagas,0,0,445,96,309.98,75,0.00126
+apertado_120_0,apertado,120,antecedencia,1,menor custo,0,0,445,93,276.11,75,0.00126
+apertado_120_0,apertado,120,antecedencia,1,mais cheio,0,0,445,104,336.06,75,0.00122
+apertado_120_0,apertado,120,antecedencia,2,primeiro,0,0,445,92,297.82,75,0.00127
+apertado_120_0,apertado,120,antecedencia,2,menos vagas,0,0,445,92,300.87,75,0.00129
+apertado_120_0,apertado,120,antecedencia,2,menor custo,0,0,445,94,283.56,75,0.00131
+apertado_120_0,apertado,120,antecedencia,2,mais cheio,0,0,445,107,345.32,75,0.00124
+apertado_120_0,apertado,120,antecedencia,3,primeiro,0,0,445,95,308.54,75,0.00129
+apertado_120_0,apertado,120,antecedencia,3,menos vagas,0,0,445,94,303.28,75,0.00128
+apertado_120_0,apertado,120,antecedencia,3,menor custo,0,0,445,92,277.01,75,0.00132
+apertado_120_0,apertado,120,antecedencia,3,mais cheio,0,0,445,106,340.72,75,0.00124
+apertado_120_0,apertado,120,antecedencia,4,primeiro,0,0,445,93,301.09,75,0.00132
+apertado_120_0,apertado,120,antecedencia,4,menos vagas,0,0,445,89,284.13,75,0.00129
+apertado_120_0,apertado,120,antecedencia,4,menor custo,0,0,445,92,278.87,75,0.0013
+apertado_120_0,apertado,120,antecedencia,4,mais cheio,0,0,445,91,298.69,75,0.00126
+apertado_120_0,apertado,120,antecedencia,5,primeiro,0,0,445,96,310.2,75,0.00128
+apertado_120_0,apertado,120,antecedencia,5,menos vagas,0,0,445,92,295.88,75,0.00127
+apertado_120_0,apertado,120,antecedencia,5,menor custo,0,0,445,97,296.77,75,0.00131
+apertado_120_0,apertado,120,antecedencia,5,mais cheio,0,0,445,98,312.59,75,0.00125
+apertado_120_0,apertado,120,antecedencia,6,primeiro,0,0,445,92,299.67,75,0.00129
+apertado_120_0,apertado,120,antecedencia,6,menos vagas,0,0,445,93,295.6,75,0.0013
+apertado_120_0,apertado,120,antecedencia,6,menor custo,0,0,445,94,279.42,75,0.00131
+apertado_120_0,apertado,120,antecedencia,6,mais cheio,0,0,445,97,309.37,75,0.00125
+apertado_120_0,apertado,120,antecedencia,7,primeiro,0,0,445,97,301.35,75,0.00128
+apertado_120_0,apertado,120,antecedencia,7,menos vagas,0,0,445,92,291.03,75,0.00127
+apertado_120_0,apertado,120,antecedencia,7,menor custo,0,0,445,95,289.22,75,0.0013
+apertado_120_0,apertado,120,antecedencia,7,mais cheio,0,0,445,94,305.05,75,0.00126
+apertado_120_0,apertado,120,antecedencia,8,primeiro,0,0,445,93,301.09,75,0.00131
+apertado_120_0,apertado,120,antecedencia,8,menos vagas,0,0,445,93,302.34,75,0.00131
+apertado_120_0,apertado,120,antecedencia,8,menor custo,0,0,445,91,270.62,75,0.00132
+apertado_120_0,apertado,120,antecedencia,8,mais cheio,0,0,445,97,308.54,75,0.00126
+apertado_120_0,apertado,120,antecedencia,9,primeiro,0,0,445,98,318.23,75,0.00132
+apertado_120_0,apertado,120,antecedencia,9,menos vagas,0,0,445,97,311.63,75,0.00129
+apertado_120_0,apertado,120,antecedencia,9,menor custo,0,0,445,93,277.07,75,0.00131
+apertado_120_0,apertado,120,antecedencia,9,mais cheio,0,0,445,94,305.05,75,0.00127
+apertado_120_1,apertado,120,inicio,0,primeiro,0,0,454,94,296.28,88,0.00104
+apertado_120_1,apertado,120,inicio,0,menos vagas,1,5,454,91,284.99,88,0.00106
+apertado_120_1,apertado,120,inicio,0,menor custo,1,5,454,96,295.0,88,0.0011
+apertado_120_1,apertado,120,inicio,0,mais cheio,0,0,454,102,320.72,88,0.00107
+apertado_120_1,apertado,120,antecedencia,0,primeiro,0,0,454,104,331.67,88,0.00122
+apertado_120_1,apertado,120,antecedencia,0,menos vagas,2,9,454,94,298.59,88,0.00124
+apertado_120_1,apertado,120,antecedencia,0,menor custo,0,0,454,97,302.47,88,0.00125
+apertado_120_1,apertado,120,antecedencia,0,mais cheio,0,0,454,102,322.78,88,0.00121
+apertado_120_1,apertado,120,antecedencia,1,primeiro,1,3,454,101,319.38,88,0.00122
+apertado_120_1,apertado,120,antecedencia,1,menos vagas,3,12,454,88,279.14,88,0.00123
+apertado_120_1,apertado,120,antecedencia,1,menor custo,1,4,454,94,293.55,88,0.00126
+apertado_120_1,apertado,120,antecedencia,1,mais cheio,1,4,454,102,323.72,88,0.00121
+apertado_120_1,apertado,120,antecedencia,2,primeiro,0,0,454,96,303.84,88,0.00124
+apertado_120_1,apertado,120,antecedencia,2,menos vagas,1,5,454,96,302.06,88,0.00123
+apertado_120_1,apertado,120,antecedencia,2,menor custo,0,0,454,94,296.93,88,0.00123
+apertado_120_1,apertado,120,antecedencia,2,mais cheio,1,5,454,104,333.5,88,0.00122
+apertado_120_1,apertado,120,antecedencia,3,primeiro,0,0,454,102,325.27,88,0.00124
+apertado_120_1,apertado,120,antecedencia,3,menos vagas,2,9,454,93,286.4,88,0.00125
+apertado_120_1,apertado,120,antecedencia,3,menor custo,0,0,454,96,295.45,88,0.00128
+apertado_120_1,apertado,120,antecedencia,3,mais cheio,1,5,454,101,321.32,88,0.00123
+apertado_120_1,apertado,120,antecedencia,4,primeiro,1,3,454,101,320.44,88,0.00124
+apertado_120_1,apertado,120,antecedencia,4,menos vagas,1,5,454,91,282.29,88,0.00125
+apertado_120_1,apertado,120,antecedencia,4,menor custo,2,9,454,93,299.28,88,0.00125
+apertado_120_1,apertado,120,antecedencia,4,mais cheio,0,0,454,101,318.9,88,0.00125
+apertado_120_1,apertado,120,antecedencia,5,primeiro,1,5,454,103,328.57,88,0.00123
+apertado_120_1,apertado,120,antecedencia,5,menos vagas,0,0,454,98,312.23,88,0.00124
+apertado_120_1,apertado,120,antecedencia,5,menor custo,2,8,454,93,290.43,88,0.00127
+apertado_120_1,apertado,120,antecedencia,5,mais cheio,0,0,454,97,305.84,88,0.00122
+apertado_120_1,apertado,120,antecedencia,6,primeiro,0,0,454,101,318.74,88,0.00122
+apertado_120_1,apertado,120,antecedencia,6,menos vagas,2,9,454,90,280.88,88,0.00122
+apertado_120_1,apertado,120,antecedencia,6,menor custo,1,5,454,93,286.73,88,0.00126
+apertado_120_1,apertado,120,antecedencia,6,mais cheio,0,0,454,100,316.43,88,0.00124
+apertado_120_1,apertado,120,antecedencia,7,primeiro,0,0,454,103,326.98,88,0.00122
+apertado_120_1,apertado,120,antecedencia,7,menos vagas,2,10,454,89,276.93,88,0.00123
+apertado_120_1,apertado,120,antecedencia,7,menor custo,1,5,454,95,297.63,88,0.00125
+apertado_120_1,apertado,120,antecedencia,7,mais cheio,0,0,454,101,320.36,88,0.00122
+apertado_120_1,apertado,120,antecedencia,8,primeiro,0,0,454,104,330.71,88,0.00124
+apertado_120_1,apertado,120,antecedencia,8,menos vagas,0,0,454,94,296.64,88,0.00124
+apertado_120_1,apertado,120,antecedencia,8,menor custo,1,5,454,90,275.1,88,0.00129
+apertado_120_1,apertado,120,antecedencia,8,mais cheio,0,0,454,101,323.79,88,0.00122
+apertado_120_1,apertado,120,antecedencia,9,primeiro,0,0,454,103,326.85,88,0.00129
+apertado_120_1,apertado,120,antecedencia,9,menos vagas,3,13,454,92,296.2,88,0.00123
+apertado_120_1,apertado,120,antecedencia,9,menor custo,1,4,454,97,304.47,88,0.00127
+apertado_120_1,apertado,120,antecedencia,9,mais cheio,0,0,454,101,323.0,88,0.00121
+apertado_200_0,apertado,200,inicio,0,primeiro,0,0,749,143,435.02,121,0.00285
+apertado_200_0,apertado,200,inicio,0,menos vagas,0,0,749,130,392.45,121,0.00298
+apertado_200_0,apertado,200,inicio,0,menor custo,0,0,749,136,347.58,121,0.00304
+apertado_200_0,apertado,200,inicio,0,mais cheio,0,0,749,146,444.14,121,0.00298
+apertado_200_0,apertado,200,antecedencia,0,primeiro,0,0,749,152,453.06,121,0.00345
+apertado_200_0,apertado,200,antecedencia,0,menos vagas,0,0,749,149,459.37,121,0.00344
+apertado_200_0,apertado,200,antecedencia,0,menor custo,0,0,749,142,374.39,121,0.00353
+apertado_200_0,apertado,200,antecedencia,0,mais cheio,0,0,749,155,462.54,121,0.0034
+apertado_200_0,apertado,200,antecedencia,1,primeiro,0,0,749,146,436.33,121,0.00348
+apertado_200_0,apertado,200,antecedencia,1,menos vagas,0,0,749,137,416.17,121,0.00349
+apertado_200_0,apertado,200,antecedencia,1,menor custo,0,0,749,141,376.29,121,0.00351
+apertado_200_0,apertado,200,antecedencia,1,mais cheio,0,0,749,158,476.15,121,0.00342
+apertado_200_0,apertado,200,antecedencia,2,primeiro,0,0,749,151,451.45,121,0.00349
+apertado_200_0,apertado,200,antecedencia,2,menos vagas,0,0,749,145,434.64,121,0.00349
+apertado_200_0,apertado,200,antecedencia,2,menor custo,0,0,749,143,383.26,121,0.00358
+apertado_200_0,apertado,200,antecedencia,2,mais cheio,0,0,749,152,455.75,121,0.00348
+apertado_200_0,apertado,200,antecedencia,3,primeiro,0,0,749,150,460.6,121,0.00348
+apertado_200_0,apertado,200,antecedencia,3,menos vagas,0,0,749,145,456.32,121,0.0035
+apertado_200_0,apertado,200,antecedencia,3,menor custo,0,0,749,152,412.45,121,0.00355
+apertado_200_0,apertado,200,antecedencia,3,mais cheio,0,0,749,154,457.79,121,0.00344
+apertado_200_0,apertado,200,antecedencia,4,primeiro,0,0,749,146,441.87,121,0.00354
+apertado_200_0,apertado,200,antecedencia,4,menos vagas,0,0,749,147,455.29,121,0.00355
+apertado_200_0,apertado,200,antecedencia,4,menor custo,0,0,749,146,391.56,121,0.00355
+apertado_200_0,apertado,200,antecedencia,4,mais cheio,0,0,749,162,487.48,121,0.00345
+apertado_200_0,apertado,200,antecedencia,5,primeiro,0,0,749,147,439.77,121,0.00356
+apertado_200_0,apertado,200,antecedencia,5,menos vagas,0,0,749,140,417.13,121,0.00363
+apertado_200_0,apertado,200,antecedencia,5,menor custo,0,0,749,141,375.51,121,0.00366
+apertado_200_0,apertado,200,antecedencia,5,mais cheio,0,0,749,162,487.22,121,0.00355
+apertado_200_0,apertado,200,antecedencia,6,primeiro,0,0,749,149,447.16,121,0.00344
+apertado_200_0,apertado,200,antecedencia,6,menos vagas,0,0,749,143,427.22,121,0.00341
+apertado_200_0,apertado,200,antecedencia,6,menor custo,0,0,749,142,375.71,121,0.00353
+apertado_200_0,apertado,200,antecedencia,6,mais cheio,0,0,749,172,501.43,121,0.0035
+apertado_200_0,apertado,200,antecedencia,7,primeiro,0,0,749,152,458.79,121,0.00361
+apertado_200_0,apertado,200,antecedencia,7,menos vagas,0,0,749,145,435.22,121,0.0036
+apertado_200_0,apertado,200,antecedencia,7,menor custo,0,0,749,148,411.16,121,0.00352
+apertado_200_0,apertado,200,antecedencia,7,mais cheio,0,0,749,155,462.25,121,0.00341
+apertado_200_0,apertado,200,antecedencia,8,primeiro,0,0,749,149,446.67,121,0.00349
+apertado_200_0,apertado,200,antecedencia,8,menos vagas,0,0,749,143,438.48,121,0.00352
+apertado_200_0,apertado,200,antecedencia,8,menor custo,0,0,749,145,393.79,121,0.00357
+apertado_200_0,apertado,200,antecedencia,8,mais cheio,0,0,749,153,456.15,121,0.00346
+apertado_200_0,apertado,200,antecedencia,9,primeiro,0,0,749,151,450.91,121,0.00354
+apertado_200_0,apertado,200,antecedencia,9,menos vagas,0,0,749,143,428.25,121,0.00352
+apertado_200_0,apertado,200,antecedencia,9,menor custo,0,0,749,146,385.97,121,0.00358
+apertado_200_0,apertado,200,antecedencia,9,mais cheio,0,0,749,171,504.11,121,0.00343
+apertado_200_1,apertado,200,inicio,0,primeiro,0,0,770,140,442.9,131,0.00281
+apertado_200_1,apertado,200,inicio,0,menos vagas,0,0,770,141,429.69,131,0.0029
+apertado_200_1,apertado,200,inicio,0,menor custo,0,0,770,141,394.89,131,0.00302
+apertado_200_1,apertado,200,inicio,0,mais cheio,0,0,770,150,479.7,131,0.00296
+apertado_200_1,apertado,200,antecedencia,0,primeiro,0,0,770,148,465.68,131,0.00349
+apertado_200_1,apertado,200,antecedencia,0,menos vagas,0,0,770,146,457.2,131,0.00344
+apertado_200_1,apertado,200,antecedencia,0,menor custo,0,0,770,150,428.08,131,0.00353
+apertado_200_1,apertado,200,antecedencia,0,mais cheio,0,0,770,150,484.64,131,0.00344
+apertado_200_1,apertado,200,antecedencia,1,primeiro,0,0,770,152,470.27,131,0.00341
+apertado_200_1,apertado,200,antecedencia,1,menos vagas,0,0,770,144,443.79,131,0.0034
+apertado_200_1,apertado,200,antecedencia,1,menor custo,0,0,770,155,453.45,131,0.00352
+apertado_200_1,apertado,200,antecedencia,1,mais cheio,0,0,770,157,500.66,131,0.00338
+apertado_200_1,apertado,200,antecedencia,2,primeiro,0,0,770,153,483.2,131,0.00342
+apertado_200_1,apertado,200,antecedencia,2,menos vagas,0,0,770,146,438.12,131,0.00344
+apertado_200_1,apertado,200,antecedencia,2,menor custo,0,0,770,151,435.71,131,0.00352
+apertado_200_1,apertado,200,antecedencia,2,mais cheio,0,0,770,154,495.56,131,0.0034
+apertado_200_1,apertado,200,antecedencia,3,primeiro,0,0,770,148,466.62,131,0.00343
+apertado_200_1,apertado,200,antecedencia,3,menos vagas,0,0,770,156,483.62,131,0.00345
+apertado_200_1,apertado,200,antecedencia,3,menor custo,0,0,770,152,449.35,131,0.00354
+apertado_200_1,apertado,200,antecedencia,3,mais cheio,0,0,770,158,508.78,131,0.00339
+apertado_200_1,apertado,200,antecedencia,4,primeiro,0,0,770,149,472.83,131,0.00342
+apertado_200_1,apertado,200,antecedencia,4,menos vagas,0,0,770,143,432.22,131,0.00347
+apertado_200_1,apertado,200,antecedencia,4,menor custo,0,0,770,147,419.78,131,0.00352
+apertado_200_1,apertado,200,antecedencia,4,mais cheio,0,0,770,158,510.08,131,0.00341
+apertado_200_1,apertado,200,antecedencia,5,primeiro,0,0,770,156,491.63,131,0.00343
+apertado_200_1,apertado,200,antecedencia,5,menos vagas,0,0,770,157,491.6,131,0.00346
+apertado_200_1,apertado,200,antecedencia,5,menor custo,0,0,770,155,462.69,131,0.00354
+apertado_200_1,apertado,200,antecedencia,5,mais cheio,0,0,770,160,504.9,131,0.00341
+apertado_200_1,apertado,200,antecedencia,6,primeiro,0,0,770,149,472.85,131,0.00343
+apertado_200_1,apertado,200,antecedencia,6,menos vagas,0,0,770,153,478.83,131,0.00343
+apertado_200_1,apertado,200,antecedencia,6,menor custo,0,0,770,150,429.43,131,0.00351
+apertado_200_1,apertado,200,antecedencia,6,mais cheio,0,0,770,162,515.04,131,0.00336
+apertado_200_1,apertado,200,antecedencia,7,primeiro,0,0,770,152,484.77,131,0.00337
+apertado_200_1,apertado,200,antecedencia,7,menos vagas,0,0,770,150,463.16,131,0.0034
+apertado_200_1,apertado,200,antecedencia,7,menor custo,0,0,770,150,438.58,131,0.00349
+apertado_200_1,apertado,200,antecedencia,7,mais cheio,0,0,770,160,511.41,131,0.00334
+apertado_200_1,apertado,200,antecedencia,8,primeiro,0,0,770,151,478.56,131,0.00342
+apertado_200_1,apertado,200,antecedencia,8,menos vagas,0,0,770,150,466.63,131,0.00348
+apertado_200_1,apertado,200,antecedencia,8,menor custo,0,0,770,153,440.59,131,0.00353
+apertado_200_1,apertado,200,antecedencia,8,mais cheio,0,0,770,150,486.99,131,0.00339
+apertado_200_1,apertado,200,antecedencia,9,primeiro,0,0,770,154,473.38,131,0.00343
+apertado_200_1,apertado,200,antecedencia,9,menos vagas,0,0,770,148,451.98,131,0.0032
+apertado_200_1,apertado,200,antecedencia,9,menor custo,0,0,770,153,442.79,131,0.00338
+apertado_200_1,apertado,200,antecedencia,9,mais cheio,0,0,770,157,493.96,131,0.0033
+apertado_20_0,apertado,20,inicio,0,primeiro,2,8,76,13,47.34,14,3e-05
+apertado_20_0,apertado,20,inicio,0,menos vagas,2,8,76,13,47.34,14,3e-05
+apertado_20_0,apertado,20,inicio,0,menor custo,1,5,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,inicio,0,mais cheio,0,0,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,0,primeiro,2,7,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,0,menos vagas,2,7,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,0,menor custo,3,10,76,11,38.98,14,3e-05
+apertado_20_0,apertado,20,antecedencia,0,mais cheio,1,4,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,1,primeiro,1,4,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,1,menos vagas,1,4,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,1,menor custo,1,4,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,1,mais cheio,1,4,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,2,primeiro,0,0,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,2,menos vagas,0,0,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,2,menor custo,2,8,76,12,42.29,14,3e-05
+apertado_20_0,apertado,20,antecedencia,2,mais cheio,2,8,76,13,46.39,14,3e-05
+apertado_20_0,apertado,20,antecedencia,3,primeiro,2,9,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,3,menos vagas,2,9,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,3,menor custo,3,12,76,12,42.29,14,3e-05
+apertado_20_0,apertado,20,antecedencia,3,mais cheio,1,5,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,4,primeiro,1,3,76,13,47.34,14,3e-05
+apertado_20_0,apertado,20,antecedencia,4,menos vagas,1,3,76,13,47.34,14,3e-05
+apertado_20_0,apertado,20,antecedencia,4,menor custo,3,11,76,13,46.39,14,3e-05
+apertado_20_0,apertado,20,antecedencia,4,mais cheio,1,5,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,5,primeiro,0,0,76,14,50.65,14,4e-05
+apertado_20_0,apertado,20,antecedencia,5,menos vagas,0,0,76,14,50.65,14,4e-05
+apertado_20_0,apertado,20,antecedencia,5,menor custo,3,13,76,12,42.29,14,4e-05
+apertado_20_0,apertado,20,antecedencia,5,mais cheio,2,10,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,6,primeiro,1,3,76,13,47.34,14,3e-05
+apertado_20_0,apertado,20,antecedencia,6,menos vagas,1,3,76,13,47.34,14,3e-05
+apertado_20_0,apertado,20,antecedencia,6,menor custo,2,10,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,6,mais cheio,3,15,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,7,primeiro,0,0,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,7,menos vagas,0,0,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,7,menor custo,1,3,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,7,mais cheio,1,4,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,8,primeiro,1,5,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,8,menos vagas,1,5,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,8,menor custo,1,3,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,8,mais cheio,2,8,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,9,primeiro,3,14,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,9,menos vagas,3,14,76,14,50.65,14,3e-05
+apertado_20_0,apertado,20,antecedencia,9,menor custo,2,7,76,12,42.29,14,3e-05
+apertado_20_0,apertado,20,antecedencia,9,mais cheio,1,4,76,14,50.65,14,3e-05
+apertado_20_1,apertado,20,inicio,0,primeiro,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,inicio,0,menos vagas,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,inicio,0,menor custo,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,inicio,0,mais cheio,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,0,primeiro,0,0,72,12,27.53,12,4e-05
+apertado_20_1,apertado,20,antecedencia,0,menos vagas,1,3,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,0,menor custo,0,0,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,0,mais cheio,0,0,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,1,primeiro,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,1,menos vagas,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,1,menor custo,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,1,mais cheio,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,2,primeiro,2,10,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,2,menos vagas,2,10,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,2,menor custo,3,14,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,2,mais cheio,2,10,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,3,primeiro,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,3,menos vagas,4,16,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,3,menor custo,3,11,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,3,mais cheio,1,5,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,4,primeiro,1,3,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,4,menos vagas,1,3,72,12,27.53,12,4e-05
+apertado_20_1,apertado,20,antecedencia,4,menor custo,0,0,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,4,mais cheio,1,3,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,5,primeiro,1,3,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,5,menos vagas,1,3,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,5,menor custo,0,0,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,5,mais cheio,1,3,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,6,primeiro,2,8,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,6,menos vagas,0,0,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,6,menor custo,1,3,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,6,mais cheio,2,8,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,7,primeiro,3,12,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,7,menos vagas,3,12,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,7,menor custo,2,8,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,7,mais cheio,3,12,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,8,primeiro,2,10,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,8,menos vagas,4,19,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,8,menor custo,3,14,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,8,mais cheio,2,10,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,9,primeiro,1,3,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,9,menos vagas,1,3,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,9,menor custo,2,8,72,12,27.53,12,3e-05
+apertado_20_1,apertado,20,antecedencia,9,mais cheio,1,3,72,12,27.53,12,4e-05
+apertado_30_0,apertado,30,inicio,0,primeiro,0,0,112,30,113.06,26,8e-05
+apertado_30_0,apertado,30,inicio,0,menos vagas,0,0,112,27,102.67,26,9e-05
+apertado_30_0,apertado,30,inicio,0,menor custo,1,5,112,25,90.48,26,8e-05
+apertado_30_0,apertado,30,inicio,0,mais cheio,0,0,112,32,119.28,26,8e-05
+apertado_30_0,apertado,30,antecedencia,0,primeiro,0,0,112,29,109.75,26,8e-05
+apertado_30_0,apertado,30,antecedencia,0,menos vagas,0,0,112,27,100.5,26,8e-05
+apertado_30_0,apertado,30,antecedencia,0,menor custo,0,0,112,31,115.97,26,9e-05
+apertado_30_0,apertado,30,antecedencia,0,mais cheio,0,0,112,30,113.06,26,9e-05
+apertado_30_0,apertado,30,antecedencia,1,primeiro,0,0,112,28,106.66,26,9e-05
+apertado_30_0,apertado,30,antecedencia,1,menos vagas,0,0,112,27,102.4,26,8e-05
+apertado_30_0,apertado,30,antecedencia,1,menor custo,0,0,112,29,106.0,26,9e-05
+apertado_30_0,apertado,30,antecedencia,1,mais cheio,0,0,112,30,113.06,26,9e-05
+apertado_30_0,apertado,30,antecedencia,2,primeiro,0,0,112,28,106.93,26,8e-05
+apertado_30_0,apertado,30,antecedencia,2,menos vagas,0,0,112,29,108.8,26,9e-05
+apertado_30_0,apertado,30,antecedencia,2,menor custo,1,4,112,26,97.13,26,0.0001
+apertado_30_0,apertado,30,antecedencia,2,mais cheio,0,0,112,32,119.28,26,8e-05
+apertado_30_0,apertado,30,antecedencia,3,primeiro,0,0,112,29,107.86,26,9e-05
+apertado_30_0,apertado,30,antecedencia,3,menos vagas,0,0,112,28,104.59,26,9e-05
+apertado_30_0,apertado,30,antecedencia,3,menor custo,0,0,112,30,109.31,26,9e-05
+apertado_30_0,apertado,30,antecedencia,3,mais cheio,0,0,112,31,116.16,26,8e-05
+apertado_30_0,apertado,30,antecedencia,4,primeiro,0,0,112,29,109.97,26,9e-05
+apertado_30_0,apertado,30,antecedencia,4,menos vagas,0,0,112,29,109.97,26,8e-05
+apertado_30_0,apertado,30,antecedencia,4,menor custo,0,0,112,28,103.09,26,9e-05
+apertado_30_0,apertado,30,antecedencia,4,mais cheio,0,0,112,31,116.16,26,9e-05
+apertado_30_0,apertado,30,antecedencia,5,primeiro,0,0,112,27,101.94,26,9e-05
+apertado_30_0,apertado,30,antecedencia,5,menos vagas,0,0,112,27,101.94,26,8e-05
+apertado_30_0,apertado,30,antecedencia,5,menor custo,0,0,112,29,106.91,26,9e-05
+apertado_30_0,apertado,30,antecedencia,5,mais cheio,0,0,112,32,119.28,26,9e-05
+apertado_30_0,apertado,30,antecedencia,6,primeiro,0,0,112,31,116.16,26,8e-05
+apertado_30_0,apertado,30,antecedencia,6,menos vagas,0,0,112,29,108.59,26,9e-05
+apertado_30_0,apertado,30,antecedencia,6,menor custo,0,0,112,26,96.23,26,0.0001
+apertado_30_0,apertado,30,antecedencia,6,mais cheio,0,0,112,30,113.06,26,8e-05
+apertado_30_0,apertado,30,antecedencia,7,primeiro,0,0,112,28,106.93,26,9e-05
+apertado_30_0,apertado,30,antecedencia,7,menos vagas,0,0,112,28,104.7,26,9e-05
+apertado_30_0,apertado,30,antecedencia,7,menor custo,1,5,112,27,101.17,26,9e-05
+apertado_30_0,apertado,30,antecedencia,7,mais cheio,0,0,112,29,108.07,26,8e-05
+apertado_30_0,apertado,30,antecedencia,8,primeiro,0,0,112,28,106.66,26,9e-05
+apertado_30_0,apertado,30,antecedencia,8,menos vagas,0,0,112,27,100.5,26,9e-05
+apertado_30_0,apertado,30,antecedencia,8,menor custo,0,0,112,27,97.91,26,8e-05
+apertado_30_0,apertado,30,antecedencia,8,mais cheio,0,0,112,28,106.93,26,9e-05
+apertado_30_0,apertado,30,antecedencia,9,primeiro,0,0,112,31,115.97,26,9e-05
+apertado_30_0,apertado,30,antecedencia,9,menos vagas,0,0,112,30,111.71,26,9e-05
+apertado_30_0,apertado,30,antecedencia,9,menor custo,0,0,112,32,119.28,26,9e-05
+apertado_30_0,apertado,30,antecedencia,9,mais cheio,1,3,112,29,108.07,26,0.0001
+apertado_30_1,apertado,30,inicio,0,primeiro,0,0,110,22,68.2,22,8e-05
+apertado_30_1,apertado,30,inicio,0,menos vagas,0,0,110,22,68.2,22,8e-05
+apertado_30_1,apertado,30,inicio,0,menor custo,1,5,110,21,64.73,22,8e-05
+apertado_30_1,apertado,30,inicio,0,mais cheio,0,0,110,22,68.2,22,7e-05
+apertado_30_1,apertado,30,antecedencia,0,primeiro,1,3,110,23,71.82,22,9e-05
+apertado_30_1,apertado,30,antecedencia,0,menos vagas,1,3,110,23,71.82,22,9e-05
+apertado_30_1,apertado,30,antecedencia,0,menor custo,2,7,110,23,71.82,22,8e-05
+apertado_30_1,apertado,30,antecedencia,0,mais cheio,1,3,110,23,71.82,22,8e-05
+apertado_30_1,apertado,30,antecedencia,1,primeiro,1,5,110,22,68.2,22,9e-05
+apertado_30_1,apertado,30,antecedencia,1,menos vagas,1,5,110,22,68.2,22,8e-05
+apertado_30_1,apertado,30,antecedencia,1,menor custo,1,5,110,23,71.82,22,8e-05
+apertado_30_1,apertado,30,antecedencia,1,mais cheio,1,5,110,23,73.5,22,9e-05
+apertado_30_1,apertado,30,antecedencia,2,primeiro,1,5,110,22,68.2,22,9e-05
+apertado_30_1,apertado,30,antecedencia,2,menos vagas,1,5,110,22,68.2,22,8e-05
+apertado_30_1,apertado,30,antecedencia,2,menor custo,1,5,110,23,71.82,22,8e-05
+apertado_30_1,apertado,30,antecedencia,2,mais cheio,1,5,110,23,73.5,22,9e-05
+apertado_30_1,apertado,30,antecedencia,3,primeiro,1,5,110,23,73.5,22,8e-05
+apertado_30_1,apertado,30,antecedencia,3,menos vagas,1,5,110,23,73.5,22,8e-05
+apertado_30_1,apertado,30,antecedencia,3,menor custo,1,5,110,23,73.65,22,9e-05
+apertado_30_1,apertado,30,antecedencia,3,mais cheio,1,5,110,23,73.5,22,9e-05
+apertado_30_1,apertado,30,antecedencia,4,primeiro,1,5,110,23,71.82,22,8e-05
+apertado_30_1,apertado,30,antecedencia,4,menos vagas,1,5,110,22,68.2,22,9e-05
+apertado_30_1,apertado,30,antecedencia,4,menor custo,1,5,110,22,68.35,22,9e-05
+apertado_30_1,apertado,30,antecedencia,4,mais cheio,2,10,110,23,71.82,22,8e-05
+apertado_30_1,apertado,30,antecedencia,5,primeiro,2,10,110,22,70.35,22,8e-05
+apertado_30_1,apertado,30,antecedencia,5,menos vagas,2,10,110,22,70.35,22,9e-05
+apertado_30_1,apertado,30,antecedencia,5,menor custo,2,10,110,22,68.2,22,9e-05
+apertado_30_1,apertado,30,antecedencia,5,mais cheio,2,10,110,22,70.35,22,8e-05
+apertado_30_1,apertado,30,antecedencia,6,primeiro,1,4,110,24,77.12,22,9e-05
+apertado_30_1,apertado,30,antecedencia,6,menos vagas,2,9,110,22,72.03,22,9e-05
+apertado_30_1,apertado,30,antecedencia,6,menor custo,2,10,110,22,70.03,22,8e-05
+apertado_30_1,apertado,30,antecedencia,6,mais cheio,1,4,110,24,77.12,22,8e-05
+apertado_30_1,apertado,30,antecedencia,7,primeiro,1,5,110,23,71.82,22,8e-05
+apertado_30_1,apertado,30,antecedencia,7,menos vagas,1,5,110,22,70.35,22,9e-05
+apertado_30_1,apertado,30,antecedencia,7,menor custo,0,0,110,22,68.2,22,8e-05
+apertado_30_1,apertado,30,antecedencia,7,mais cheio,1,5,110,23,71.82,22,9e-05
+apertado_30_1,apertado,30,antecedencia,8,primeiro,1,5,110,22,68.2,22,9e-05
+apertado_30_1,apertado,30,antecedencia,8,menos vagas,1,5,110,22,68.2,22,8e-05
+apertado_30_1,apertado,30,antecedencia,8,menor custo,0,0,110,23,71.82,22,8e-05
+apertado_30_1,apertado,30,antecedencia,8,mais cheio,1,5,110,22,68.2,22,8e-05
+apertado_30_1,apertado,30,antecedencia,9,primeiro,1,5,110,23,71.82,22,9e-05
+apertado_30_1,apertado,30,antecedencia,9,menos vagas,1,5,110,23,71.82,22,9e-05
+apertado_30_1,apertado,30,antecedencia,9,menor custo,0,0,110,23,71.82,22,9e-05
+apertado_30_1,apertado,30,antecedencia,9,mais cheio,1,5,110,23,71.82,22,9e-05
+apertado_400_0,apertado,400,inicio,0,primeiro,0,0,1538,266,832.34,235,0.01197
+apertado_400_0,apertado,400,inicio,0,menos vagas,0,0,1538,267,837.33,235,0.01219
+apertado_400_0,apertado,400,inicio,0,menor custo,0,0,1538,269,720.83,235,0.01225
+apertado_400_0,apertado,400,inicio,0,mais cheio,0,0,1538,267,837.6,235,0.01198
+apertado_400_0,apertado,400,antecedencia,0,primeiro,0,0,1538,279,881.58,235,0.01386
+apertado_400_0,apertado,400,antecedencia,0,menos vagas,0,0,1538,270,830.99,235,0.01391
+apertado_400_0,apertado,400,antecedencia,0,menor custo,0,0,1538,284,785.81,235,0.01416
+apertado_400_0,apertado,400,antecedencia,0,mais cheio,0,0,1538,290,913.75,235,0.01356
+apertado_400_0,apertado,400,antecedencia,1,primeiro,0,0,1538,274,868.09,235,0.01361
+apertado_400_0,apertado,400,antecedencia,1,menos vagas,0,0,1538,276,869.05,235,0.0139
+apertado_400_0,apertado,400,antecedencia,1,menor custo,0,0,1538,279,778.86,235,0.01421
+apertado_400_0,apertado,400,antecedencia,1,mais cheio,0,0,1538,297,921.86,235,0.01391
+apertado_400_0,apertado,400,antecedencia,2,primeiro,0,0,1538,279,878.79,235,0.01394
+apertado_400_0,apertado,400,antecedencia,2,menos vagas,0,0,1538,286,890.26,235,0.01394
+apertado_400_0,apertado,400,antecedencia,2,menor custo,0,0,1538,279,770.58,235,0.01424
+apertado_400_0,apertado,400,antecedencia,2,mais cheio,0,0,1538,282,890.69,235,0.01352
+apertado_400_0,apertado,400,antecedencia,3,primeiro,0,0,1538,275,864.31,235,0.01375
+apertado_400_0,apertado,400,antecedencia,3,menos vagas,0,0,1538,274,858.28,235,0.01394
+apertado_400_0,apertado,400,antecedencia,3,menor custo,0,0,1538,282,783.84,235,0.0141
+apertado_400_0,apertado,400,antecedencia,3,mais cheio,0,0,1538,299,930.19,235,0.01373
+apertado_400_0,apertado,400,antecedencia,4,primeiro,0,0,1538,284,898.29,235,0.01395
+apertado_400_0,apertado,400,antecedencia,4,menos vagas,0,0,1538,290,898.38,235,0.01398
+apertado_400_0,apertado,400,antecedencia,4,menor custo,0,0,1538,294,837.87,235,0.01418
+apertado_400_0,apertado,400,antecedencia,4,mais cheio,0,0,1538,297,923.1,235,0.01387
+apertado_400_0,apertado,400,antecedencia,5,primeiro,0,0,1538,285,902.91,235,0.01389
+apertado_400_0,apertado,400,antecedencia,5,menos vagas,0,0,1538,283,887.12,235,0.01405
+apertado_400_0,apertado,400,antecedencia,5,menor custo,0,0,1538,283,783.32,235,0.01422
+apertado_400_0,apertado,400,antecedencia,5,mais cheio,0,0,1538,296,922.69,235,0.01371
+apertado_400_0,apertado,400,antecedencia,6,primeiro,0,0,1538,287,900.3,235,0.01389
+apertado_400_0,apertado,400,antecedencia,6,menos vagas,0,0,1538,286,884.21,235,0.01403
+apertado_400_0,apertado,400,antecedencia,6,menor custo,0,0,1538,287,815.91,235,0.01418
+apertado_400_0,apertado,400,antecedencia,6,mais cheio,0,0,1538,286,898.78,235,0.01381
+apertado_400_0,apertado,400,antecedencia,7,primeiro,0,0,1538,286,892.76,235,0.01395
+apertado_400_0,apertado,400,antecedencia,7,menos vagas,0,0,1538,290,899.51,235,0.01407
+apertado_400_0,apertado,400,antecedencia,7,menor custo,0,0,1538,288,827.64,235,0.01431
+apertado_400_0,apertado,400,antecedencia,7,mais cheio,0,0,1538,287,902.51,235,0.0143
+apertado_400_0,apertado,400,antecedencia,8,primeiro,0,0,1538,284,889.49,235,0.01487
+apertado_400_0,apertado,400,antecedencia,8,menos vagas,0,0,1538,279,864.07,235,0.01479
+apertado_400_0,apertado,400,antecedencia,8,menor custo,0,0,1538,278,770.78,235,0.01437
+apertado_400_0,apertado,400,antecedencia,8,mais cheio,0,0,1538,297,923.82,235,0.014
+apertado_400_0,apertado,400,antecedencia,9,primeiro,0,0,1538,280,882.9,235,0.01402
+apertado_400_0,apertado,400,antecedencia,9,menos vagas,0,0,1538,281,860.15,235,0.01402
+apertado_400_0,apertado,400,antecedencia,9,menor custo,0,0,1538,281,784.69,235,0.01426
+apertado_400_0,apertado,400,antecedencia,9,mais cheio,0,0,1538,279,868.58,235,0.01386
+apertado_400_1,apertado,400,inicio,0,primeiro,0,0,1550,272,854.26,242,0.01204
+apertado_400_1,apertado,400,inicio,0,menos vagas,0,0,1550,272,850.03,242,0.01204
+apertado_400_1,apertado,400,inicio,0,menor custo,0,0,1550,272,783.05,242,0.01178
+apertado_400_1,apertado,400,inicio,0,mais cheio,0,0,1550,263,848.87,242,0.01163
+apertado_400_1,apertado,400,antecedencia,0,primeiro,0,0,1550,284,876.89,242,0.01376
+apertado_400_1,apertado,400,antecedencia,0,menos vagas,0,0,1550,280,876.89,242,0.01375
+apertado_400_1,apertado,400,antecedencia,0,menor custo,0,0,1550,276,834.19,242,0.01394
+apertado_400_1,apertado,400,antecedencia,0,mais cheio,0,0,1550,285,899.85,242,0.01367
+apertado_400_1,apertado,400,antecedencia,1,primeiro,0,0,1550,284,883.96,242,0.01396
+apertado_400_1,apertado,400,antecedencia,1,menos vagas,0,0,1550,283,886.99,242,0.01391
+apertado_400_1,apertado,400,antecedencia,1,menor custo,0,0,1550,281,819.43,242,0.01422
+apertado_400_1,apertado,400,antecedencia,1,mais cheio,0,0,1550,291,920.9,242,0.01367
+apertado_400_1,apertado,400,antecedencia,2,primeiro,0,0,1550,291,906.03,242,0.01396
+apertado_400_1,apertado,400,antecedencia,2,menos vagas,0,0,1550,277,872.32,242,0.01391
+apertado_400_1,apertado,400,antecedencia,2,menor custo,0,0,1550,275,815.53,242,0.01372
+apertado_400_1,apertado,400,antecedencia,2,mais cheio,0,0,1550,292,924.6,242,0.01358
+apertado_400_1,apertado,400,antecedencia,3,primeiro,0,0,1550,300,941.28,242,0.01432
+apertado_400_1,apertado,400,antecedencia,3,menos vagas,0,0,1550,282,872.93,242,0.01402
+apertado_400_1,apertado,400,antecedencia,3,menor custo,0,0,1550,278,839.26,242,0.01417
+apertado_400_1,apertado,400,antecedencia,3,mais cheio,0,0,1550,300,951.06,242,0.01388
+apertado_400_1,apertado,400,antecedencia,4,primeiro,0,0,1550,283,876.91,242,0.014
+apertado_400_1,apertado,400,antecedencia,4,menos vagas,0,0,1550,276,849.62,242,0.01402
+apertado_400_1,apertado,400,antecedencia,4,menor custo,0,0,1550,279,830.52,242,0.01425
+apertado_400_1,apertado,400,antecedencia,4,mais cheio,0,0,1550,283,896.34,242,0.01366
+apertado_400_1,apertado,400,antecedencia,5,primeiro,0,0,1550,282,869.82,242,0.01377
+apertado_400_1,apertado,400,antecedencia,5,menos vagas,0,0,1550,280,864.92,242,0.01382
+apertado_400_1,apertado,400,antecedencia,5,menor custo,0,0,1550,282,850.15,242,0.01411
+apertado_400_1,apertado,400,antecedencia,5,mais cheio,0,0,1550,298,947.35,242,0.01374
+apertado_400_1,apertado,400,antecedencia,6,primeiro,0,0,1550,292,907.12,242,0.01386
+apertado_400_1,apertado,400,antecedencia,6,menos vagas,0,0,1550,275,855.15,242,0.01391
+apertado_400_1,apertado,400,antecedencia,6,menor custo,0,0,1550,277,805.07,242,0.01408
+apertado_400_1,apertado,400,antecedencia,6,mais cheio,0,0,1550,292,935.27,242,0.01356
+apertado_400_1,apertado,400,antecedencia,7,primeiro,0,0,1550,290,896.45,242,0.01387
+apertado_400_1,apertado,400,antecedencia,7,menos vagas,0,0,1550,277,851.4,242,0.01396
+apertado_400_1,apertado,400,antecedencia,7,menor custo,0,0,1550,282,816.65,242,0.01429
+apertado_400_1,apertado,400,antecedencia,7,mais cheio,0,0,1550,296,932.04,242,0.0138
+apertado_400_1,apertado,400,antecedencia,8,primeiro,0,0,1550,281,875.71,242,0.01401
+apertado_400_1,apertado,400,antecedencia,8,menos vagas,0,0,1550,278,867.16,242,0.01392
+apertado_400_1,apertado,400,antecedencia,8,menor custo,0,0,1550,285,839.89,242,0.01418
+apertado_400_1,apertado,400,antecedencia,8,mais cheio,0,0,1550,289,917.57,242,0.0138
+apertado_400_1,apertado,400,antecedencia,9,primeiro,0,0,1550,288,889.51,242,0.01398
+apertado_400_1,apertado,400,antecedencia,9,menos vagas,0,0,1550,279,866.31,242,0.01398
+apertado_400_1,apertado,400,antecedencia,9,menor custo,0,0,1550,279,827.74,242,0.0138
+apertado_400_1,apertado,400,antecedencia,9,mais cheio,0,0,1550,302,957.28,242,0.01332
+apertado_40_0,apertado,40,inicio,0,primeiro,0,0,148,37,136.63,30,0.00013
+apertado_40_0,apertado,40,inicio,0,menos vagas,0,0,148,37,136.63,30,0.00013
+apertado_40_0,apertado,40,inicio,0,menor custo,0,0,148,35,128.27,30,0.00013
+apertado_40_0,apertado,40,inicio,0,mais cheio,0,0,148,36,133.51,30,0.00013
+apertado_40_0,apertado,40,antecedencia,0,primeiro,0,0,148,37,136.63,30,0.00014
+apertado_40_0,apertado,40,antecedencia,0,menos vagas,0,0,148,36,132.37,30,0.00014
+apertado_40_0,apertado,40,antecedencia,0,menor custo,0,0,148,36,131.64,30,0.00016
+apertado_40_0,apertado,40,antecedencia,0,mais cheio,2,8,148,36,133.51,30,0.00014
+apertado_40_0,apertado,40,antecedencia,1,primeiro,0,0,148,36,133.51,30,0.00014
+apertado_40_0,apertado,40,antecedencia,1,menos vagas,0,0,148,36,133.51,30,0.00014
+apertado_40_0,apertado,40,antecedencia,1,menor custo,0,0,148,36,131.64,30,0.00016
+apertado_40_0,apertado,40,antecedencia,1,mais cheio,0,0,148,35,129.65,30,0.00014
+apertado_40_0,apertado,40,antecedencia,2,primeiro,0,0,148,37,136.63,30,0.00014
+apertado_40_0,apertado,40,antecedencia,2,menos vagas,1,5,148,33,122.27,30,0.00015
+apertado_40_0,apertado,40,antecedencia,2,menor custo,0,0,148,36,132.96,30,0.00015
+apertado_40_0,apertado,40,antecedencia,2,mais cheio,0,0,148,37,136.63,30,0.00016
+apertado_40_0,apertado,40,antecedencia,3,primeiro,0,0,148,36,131.64,30,0.00014
+apertado_40_0,apertado,40,antecedencia,3,menos vagas,0,0,148,36,131.64,30,0.00016
+apertado_40_0,apertado,40,antecedencia,3,menor custo,1,5,148,34,122.99,30,0.00014
+apertado_40_0,apertado,40,antecedencia,3,mais cheio,0,0,148,33,124.28,30,0.00015
+apertado_40_0,apertado,40,antecedencia,4,primeiro,0,0,148,35,129.35,30,0.00014
+apertado_40_0,apertado,40,antecedencia,4,menos vagas,0,0,148,32,119.28,30,0.00016
+apertado_40_0,apertado,40,antecedencia,4,menor custo,1,3,148,35,126.66,30,0.00014
+apertado_40_0,apertado,40,antecedencia,4,mais cheio,0,0,148,36,133.51,30,0.00015
+apertado_40_0,apertado,40,antecedencia,5,primeiro,0,0,148,37,136.63,30,0.00014
+apertado_40_0,apertado,40,antecedencia,5,menos vagas,0,0,148,36,131.64,30,0.00015
+apertado_40_0,apertado,40,antecedencia,5,menor custo,0,0,148,36,133.51,30,0.00015
+apertado_40_0,apertado,40,antecedencia,5,mais cheio,1,4,148,37,136.63,30,0.00014
+apertado_40_0,apertado,40,antecedencia,6,primeiro,1,4,148,34,127.32,30,0.00014
+apertado_40_0,apertado,40,antecedencia,6,menos vagas,1,4,148,33,124.01,30,0.00015
+apertado_40_0,apertado,40,antecedencia,6,menor custo,0,0,148,35,127.38,30,0.00016
+apertado_40_0,apertado,40,antecedencia,6,mais cheio,1,5,148,37,136.63,30,0.00014
+apertado_40_0,apertado,40,antecedencia,7,primeiro,0,0,148,37,136.63,30,0.00015
+apertado_40_0,apertado,40,antecedencia,7,menos vagas,1,3,148,35,129.06,30,0.00014
+apertado_40_0,apertado,40,antecedencia,7,menor custo,1,5,148,35,126.66,30,0.00016
+apertado_40_0,apertado,40,antecedencia,7,mais cheio,0,0,148,35,130.41,30,0.00014
+apertado_40_0,apertado,40,antecedencia,8,primeiro,0,0,148,36,133.51,30,0.00015
+apertado_40_0,apertado,40,antecedencia,8,menos vagas,0,0,148,36,133.51,30,0.00014
+apertado_40_0,apertado,40,antecedencia,8,menor custo,1,4,148,34,123.28,30,0.00016
+apertado_40_0,apertado,40,antecedencia,8,mais cheio,1,4,148,36,131.64,30,0.00014
+apertado_40_0,apertado,40,antecedencia,9,primeiro,1,5,148,36,133.51,30,0.00015
+apertado_40_0,apertado,40,antecedencia,9,menos vagas,0,0,148,35,129.25,30,0.00014
+apertado_40_0,apertado,40,antecedencia,9,menor custo,0,0,148,34,123.28,30,0.00016
+apertado_40_0,apertado,40,antecedencia,9,mais cheio,0,0,148,37,136.63,30,0.00014
+apertado_40_1,apertado,40,inicio,0,primeiro,0,0,155,28,92.68,27,0.00012
+apertado_40_1,apertado,40,inicio,0,menos vagas,1,5,155,28,92.68,27,0.00012
+apertado_40_1,apertado,40,inicio,0,menor custo,0,0,155,27,91.21,27,0.00012
+apertado_40_1,apertado,40,inicio,0,mais cheio,0,0,155,28,92.68,27,0.00013
+apertado_40_1,apertado,40,antecedencia,0,primeiro,1,3,155,28,92.68,27,0.00015
+apertado_40_1,apertado,40,antecedencia,0,menos vagas,0,0,155,27,91.21,27,0.00013
+apertado_40_1,apertado,40,antecedencia,0,menor custo,2,9,155,27,89.06,27,0.00014
+apertado_40_1,apertado,40,antecedencia,0,mais cheio,1,4,155,29,97.98,27,0.00014
+apertado_40_1,apertado,40,antecedencia,1,primeiro,2,8,155,28,92.68,27,0.00015
+apertado_40_1,apertado,40,antecedencia,1,menos vagas,2,9,155,27,91.21,27,0.00013
+apertado_40_1,apertado,40,antecedencia,1,menor custo,1,5,155,27,91.21,27,0.00014
+apertado_40_1,apertado,40,antecedencia,1,mais cheio,2,8,155,27,91.21,27,0.00013
+apertado_40_1,apertado,40,antecedencia,2,primeiro,2,9,155,30,102.39,27,0.00015
+apertado_40_1,apertado,40,antecedencia,2,menos vagas,2,9,155,29,98.77,27,0.00014
+apertado_40_1,apertado,40,antecedencia,2,menor custo,2,9,155,28,94.51,27,0.00014
+apertado_40_1,apertado,40,antecedencia,2,mais cheio,2,9,155,30,102.39,27,0.00015
+apertado_40_1,apertado,40,antecedencia,3,primeiro,1,3,155,29,98.77,27,0.00013
+apertado_40_1,apertado,40,antecedencia,3,menos vagas,4,20,155,26,92.38,27,0.00015
+apertado_40_1,apertado,40,antecedencia,3,menor custo,4,20,155,27,90.0,27,0.00015
+apertado_40_1,apertado,40,antecedencia,3,mais cheio,1,3,155,29,98.77,27,0.00015
+apertado_40_1,apertado,40,antecedencia,4,primeiro,4,16,155,28,92.68,27,0.00014
+apertado_40_1,apertado,40,antecedencia,4,menos vagas,2,10,155,28,92.68,27,0.00013
+apertado_40_1,apertado,40,antecedencia,4,menor custo,0,0,155,29,97.98,27,0.00014
+apertado_40_1,apertado,40,antecedencia,4,mais cheio,3,15,155,28,96.51,27,0.00014
+apertado_40_1,apertado,40,antecedencia,5,primeiro,0,0,155,29,97.09,27,0.00014
+apertado_40_1,apertado,40,antecedencia,5,menos vagas,1,5,155,30,102.39,27,0.00013
+apertado_40_1,apertado,40,antecedencia,5,menor custo,0,0,155,29,97.09,27,0.00015
+apertado_40_1,apertado,40,antecedencia,5,mais cheio,1,3,155,28,93.62,27,0.00015
+apertado_40_1,apertado,40,antecedencia,6,primeiro,1,3,155,30,102.39,27,0.00015
+apertado_40_1,apertado,40,antecedencia,6,menos vagas,4,14,155,27,91.06,27,0.00013
+apertado_40_1,apertado,40,antecedencia,6,menor custo,4,14,155,27,90.17,27,0.00014
+apertado_40_1,apertado,40,antecedencia,6,mais cheio,1,4,155,30,102.39,27,0.00013
+apertado_40_1,apertado,40,antecedencia,7,primeiro,1,5,155,28,92.68,27,0.00014
+apertado_40_1,apertado,40,antecedencia,7,menos vagas,1,5,155,28,94.36,27,0.00014
+apertado_40_1,apertado,40,antecedencia,7,menor custo,1,5,155,28,94.51,27,0.00014
+apertado_40_1,apertado,40,antecedencia,7,mais cheio,1,5,155,28,92.68,27,0.00014
+apertado_40_1,apertado,40,antecedencia,8,primeiro,1,3,155,29,97.98,27,0.00013
+apertado_40_1,apertado,40,antecedencia,8,menos vagas,1,5,155,28,94.36,27,0.00015
+apertado_40_1,apertado,40,antecedencia,8,menor custo,1,5,155,30,102.39,27,0.00013
+apertado_40_1,apertado,40,antecedencia,8,mais cheio,1,3,155,29,97.98,27,0.00015
+apertado_40_1,apertado,40,antecedencia,9,primeiro,0,0,155,29,97.98,27,0.00015
+apertado_40_1,apertado,40,antecedencia,9,menos vagas,1,5,155,29,100.92,27,0.00015
+apertado_40_1,apertado,40,antecedencia,9,menor custo,1,5,155,29,98.77,27,0.00014
+apertado_40_1,apertado,40,antecedencia,9,mais cheio,0,0,155,30,102.39,27,0.00014
+apertado_60_0,apertado,60,inicio,0,primeiro,0,0,232,60,211.72,51,0.00029
+apertado_60_0,apertado,60,inicio,0,menos vagas,0,0,232,58,200.55,51,0.00032
+apertado_60_0,apertado,60,inicio,0,menor custo,0,0,232,55,187.43,51,0.00032
+apertado_60_0,apertado,60,inicio,0,mais cheio,0,0,232,61,216.32,51,0.0003
+apertado_60_0,apertado,60,antecedencia,0,primeiro,0,0,232,60,212.14,51,0.00033
+apertado_60_0,apertado,60,antecedencia,0,menos vagas,0,0,232,58,204.4,51,0.00033
+apertado_60_0,apertado,60,antecedencia,0,menor custo,1,5,232,54,183.78,51,0.00034
+apertado_60_0,apertado,60,antecedencia,0,mais cheio,1,5,232,58,200.95,51,0.00033
+apertado_60_0,apertado,60,antecedencia,1,primeiro,0,0,232,59,209.65,51,0.00033
+apertado_60_0,apertado,60,antecedencia,1,menos vagas,0,0,232,58,204.66,51,0.00033
+apertado_60_0,apertado,60,antecedencia,1,menor custo,0,0,232,55,188.78,51,0.00034
+apertado_60_0,apertado,60,antecedencia,1,mais cheio,0,0,232,60,214.25,51,0.00033
+apertado_60_0,apertado,60,antecedencia,2,primeiro,1,5,232,59,206.23,51,0.00033
+apertado_60_0,apertado,60,antecedencia,2,menos vagas,1,5,232,59,206.23,51,0.00033
+apertado_60_0,apertado,60,antecedencia,2,menor custo,1,5,232,56,194.32,51,0.00036
+apertado_60_0,apertado,60,antecedencia,2,mais cheio,0,0,232,61,215.08,51,0.00033
+apertado_60_0,apertado,60,antecedencia,3,primeiro,0,0,232,58,206.34,51,0.00034
+apertado_60_0,apertado,60,antecedencia,3,menos vagas,0,0,232,58,206.34,51,0.00036
+apertado_60_0,apertado,60,antecedencia,3,menor custo,0,0,232,56,189.96,51,0.00035
+apertado_60_0,apertado,60,antecedencia,3,mais cheio,0,0,232,60,210.48,51,0.00034
+apertado_60_0,apertado,60,antecedencia,4,primeiro,0,0,232,58,200.95,51,0.00034
+apertado_60_0,apertado,60,antecedencia,4,menos vagas,0,0,232,55,188.71,51,0.00034
+apertado_60_0,apertado,60,antecedencia,4,menor custo,0,0,232,58,201.48,51,0.00035
+apertado_60_0,apertado,60,antecedencia,4,mais cheio,0,0,232,61,216.32,51,0.00033
+apertado_60_0,apertado,60,antecedencia,5,primeiro,1,5,232,57,197.28,51,0.00035
+apertado_60_0,apertado,60,antecedencia,5,menos vagas,1,5,232,57,197.28,51,0.00034
+apertado_60_0,apertado,60,antecedencia,5,menor custo,1,5,232,58,202.95,51,0.00035
+apertado_60_0,apertado,60,antecedencia,5,mais cheio,1,3,232,62,218.39,51,0.00033
+apertado_60_0,apertado,60,antecedencia,6,primeiro,0,0,232,58,200.95,51,0.00033
+apertado_60_0,apertado,60,antecedencia,6,menos vagas,0,0,232,56,194.37,51,0.00034
+apertado_60_0,apertado,60,antecedencia,6,menor custo,0,0,232,55,186.09,51,0.00034
+apertado_60_0,apertado,60,antecedencia,6,mais cheio,0,0,232,62,218.39,51,0.00034
+apertado_60_0,apertado,60,antecedencia,7,primeiro,0,0,232,58,200.95,51,0.00034
+apertado_60_0,apertado,60,antecedencia,7,menos vagas,0,0,232,59,206.61,51,0.00033
+apertado_60_0,apertado,60,antecedencia,7,menor custo,0,0,232,54,182.74,51,0.00034
+apertado_60_0,apertado,60,antecedencia,7,mais cheio,0,0,232,60,211.96,51,0.00033
+apertado_60_0,apertado,60,antecedencia,8,primeiro,1,5,232,56,193.46,51,0.00033
+apertado_60_0,apertado,60,antecedencia,8,menos vagas,1,5,232,53,187.11,51,0.00033
+apertado_60_0,apertado,60,antecedencia,8,menor custo,1,5,232,52,177.75,51,0.00036
+apertado_60_0,apertado,60,antecedencia,8,mais cheio,0,0,232,62,218.39,51,0.00032
+apertado_60_0,apertado,60,antecedencia,9,primeiro,0,0,232,61,213.79,51,0.00034
+apertado_60_0,apertado,60,antecedencia,9,menos vagas,1,5,232,55,191.28,51,0.00034
+apertado_60_0,apertado,60,antecedencia,9,menor custo,0,0,232,56,192.24,51,0.00035
+apertado_60_0,apertado,60,antecedencia,9,mais cheio,1,3,232,59,207.26,51,0.00034
+apertado_60_1,apertado,60,inicio,0,primeiro,1,5,227,44,129.42,41,0.00028
+apertado_60_1,apertado,60,inicio,0,menos vagas,1,5,227,44,129.42,41,0.00029
+apertado_60_1,apertado,60,inicio,0,menor custo,0,0,227,47,132.89,41,0.00031
+apertado_60_1,apertado,60,inicio,0,mais cheio,0,0,227,52,150.02,41,0.00031
+apertado_60_1,apertado,60,antecedencia,0,primeiro,0,0,227,47,138.5,41,0.00034
+apertado_60_1,apertado,60,antecedencia,0,menos vagas,1,5,227,46,134.88,41,0.00032
+apertado_60_1,apertado,60,antecedencia,0,menor custo,1,4,227,47,132.17,41,0.00033
+apertado_60_1,apertado,60,antecedencia,0,mais cheio,1,5,227,52,150.02,41,0.00031
+apertado_60_1,apertado,60,antecedencia,1,primeiro,1,5,227,48,139.35,41,0.00032
+apertado_60_1,apertado,60,antecedencia,1,menos vagas,2,10,227,48,138.04,41,0.00032
+apertado_60_1,apertado,60,antecedencia,1,menor custo,1,5,227,47,134.82,41,0.00032
+apertado_60_1,apertado,60,antecedencia,1,mais cheio,1,5,227,48,139.35,41,0.00032
+apertado_60_1,apertado,60,antecedencia,2,primeiro,0,0,227,47,135.67,41,0.00032
+apertado_60_1,apertado,60,antecedencia,2,menos vagas,0,0,227,45,128.79,41,0.00033
+apertado_60_1,apertado,60,antecedencia,2,menor custo,3,14,227,47,131.79,41,0.00034
+apertado_60_1,apertado,60,antecedencia,2,mais cheio,1,4,227,49,140.03,41,0.00033
+apertado_60_1,apertado,60,antecedencia,3,primeiro,2,10,227,47,137.74,41,0.00032
+apertado_60_1,apertado,60,antecedencia,3,menos vagas,1,5,227,44,130.21,41,0.00032
+apertado_60_1,apertado,60,antecedencia,3,menor custo,0,0,227,47,130.88,41,0.00033
+apertado_60_1,apertado,60,antecedencia,3,mais cheio,2,10,227,48,136.39,41,0.00031
+apertado_60_1,apertado,60,antecedencia,4,primeiro,1,5,227,46,135.55,41,0.00032
+apertado_60_1,apertado,60,antecedencia,4,menos vagas,1,5,227,45,128.03,41,0.00032
+apertado_60_1,apertado,60,antecedencia,4,menor custo,1,5,227,47,134.03,41,0.00033
+apertado_60_1,apertado,60,antecedencia,4,mais cheio,1,5,227,48,141.07,41,0.00032
+apertado_60_1,apertado,60,antecedencia,5,primeiro,1,5,227,48,142.27,41,0.00032
+apertado_60_1,apertado,60,antecedencia,5,menos vagas,1,5,227,47,136.97,41,0.00033
+apertado_60_1,apertado,60,antecedencia,5,menor custo,2,9,227,48,134.5,41,0.00034
+apertado_60_1,apertado,60,antecedencia,5,mais cheio,1,5,227,48,138.58,41,0.00034
+apertado_60_1,apertado,60,antecedencia,6,primeiro,1,4,227,48,140.93,41,0.00033
+apertado_60_1,apertado,60,antecedencia,6,menos vagas,1,5,227,47,139.46,41,0.00032
+apertado_60_1,apertado,60,antecedencia,6,menor custo,3,13,227,49,137.97,41,0.00032
+apertado_60_1,apertado,60,antecedencia,6,mais cheio,1,5,227,49,143.74,41,0.00033
+apertado_60_1,apertado,60,antecedencia,7,primeiro,1,5,227,47,135.67,41,0.00032
+apertado_60_1,apertado,60,antecedencia,7,menos vagas,1,5,227,49,141.66,41,0.00032
+apertado_60_1,apertado,60,antecedencia,7,menor custo,3,14,227,46,124.85,41,0.00033
+apertado_60_1,apertado,60,antecedencia,7,mais cheio,2,10,227,50,144.0,41,0.00033
+apertado_60_1,apertado,60,antecedencia,8,primeiro,1,4,227,48,136.39,41,0.00033
+apertado_60_1,apertado,60,antecedencia,8,menos vagas,1,4,227,47,135.95,41,0.00033
+apertado_60_1,apertado,60,antecedencia,8,menor custo,1,4,227,48,135.29,41,0.00034
+apertado_60_1,apertado,60,antecedencia,8,mais cheio,1,4,227,51,145.61,41,0.00034
+apertado_60_1,apertado,60,antecedencia,9,primeiro,3,14,227,48,136.39,41,0.00032
+apertado_60_1,apertado,60,antecedencia,9,menos vagas,3,14,227,46,131.16,41,0.00032
+apertado_60_1,apertado,60,antecedencia,9,menor custo,2,10,227,48,133.22,41,0.00033
+apertado_60_1,apertado,60,antecedencia,9,mais cheio,2,9,227,50,141.91,41,0.00032
+apertado_80_0,apertado,80,inicio,0,primeiro,0,0,295,63,223.91,55,0.00049
+apertado_80_0,apertado,80,inicio,0,menos vagas,0,0,295,59,210.2,55,0.0005
+apertado_80_0,apertado,80,inicio,0,menor custo,0,0,295,59,187.31,55,0.00052
+apertado_80_0,apertado,80,inicio,0,mais cheio,0,0,295,68,246.81,55,0.00051
+apertado_80_0,apertado,80,antecedencia,0,primeiro,0,0,295,65,233.67,55,0.00057
+apertado_80_0,apertado,80,antecedencia,0,menos vagas,0,0,295,64,232.03,55,0.00059
+apertado_80_0,apertado,80,antecedencia,0,menor custo,0,0,295,61,194.91,55,0.0006
+apertado_80_0,apertado,80,antecedencia,0,mais cheio,0,0,295,67,242.21,55,0.00059
+apertado_80_0,apertado,80,antecedencia,1,primeiro,0,0,295,64,230.76,55,0.00058
+apertado_80_0,apertado,80,antecedencia,1,menos vagas,0,0,295,61,216.55,55,0.00062
+apertado_80_0,apertado,80,antecedencia,1,menor custo,0,0,295,60,191.14,55,0.00059
+apertado_80_0,apertado,80,antecedencia,1,mais cheio,0,0,295,68,246.81,55,0.00058
+apertado_80_0,apertado,80,antecedencia,2,primeiro,0,0,295,65,232.43,55,0.00058
+apertado_80_0,apertado,80,antecedencia,2,menos vagas,0,0,295,62,221.84,55,0.00058
+apertado_80_0,apertado,80,antecedencia,2,menor custo,0,0,295,63,207.13,55,0.00062
+apertado_80_0,apertado,80,antecedencia,2,mais cheio,0,0,295,66,239.85,55,0.00058
+apertado_80_0,apertado,80,antecedencia,3,primeiro,0,0,295,62,218.39,55,0.0006
+apertado_80_0,apertado,80,antecedencia,3,menos vagas,0,0,295,63,225.83,55,0.00058
+apertado_80_0,apertado,80,antecedencia,3,menor custo,0,0,295,64,209.22,55,0.0006
+apertado_80_0,apertado,80,antecedencia,3,mais cheio,0,0,295,65,237.02,55,0.00058
+apertado_80_0,apertado,80,antecedencia,4,primeiro,0,0,295,67,241.92,55,0.00058
+apertado_80_0,apertado,80,antecedencia,4,menos vagas,0,0,295,63,228.13,55,0.00059
+apertado_80_0,apertado,80,antecedencia,4,menor custo,0,0,295,62,202.96,55,0.0006
+apertado_80_0,apertado,80,antecedencia,4,mais cheio,0,0,295,66,237.75,55,0.00058
+apertado_80_0,apertado,80,antecedencia,5,primeiro,0,0,295,69,246.21,55,0.00057
+apertado_80_0,apertado,80,antecedencia,5,menos vagas,0,0,295,63,220.52,55,0.00059
+apertado_80_0,apertado,80,antecedencia,5,menor custo,0,0,295,60,188.26,55,0.00061
+apertado_80_0,apertado,80,antecedencia,5,mais cheio,0,0,295,65,232.76,55,0.00054
+apertado_80_0,apertado,80,antecedencia,6,primeiro,0,0,295,67,243.14,55,0.00055
+apertado_80_0,apertado,80,antecedencia,6,menos vagas,0,0,295,62,227.82,55,0.00056
+apertado_80_0,apertado,80,antecedencia,6,menor custo,0,0,295,64,207.16,55,0.00057
+apertado_80_0,apertado,80,antecedencia,6,mais cheio,0,0,295,67,238.57,55,0.00054
+apertado_80_0,apertado,80,antecedencia,7,primeiro,0,0,295,63,223.89,55,0.00056
+apertado_80_0,apertado,80,antecedencia,7,menos vagas,0,0,295,60,214.67,55,0.0006
+apertado_80_0,apertado,80,antecedencia,7,menor custo,0,0,295,64,207.84,55,0.0006
+apertado_80_0,apertado,80,antecedencia,7,mais cheio,0,0,295,64,229.37,55,0.00059
+apertado_80_0,apertado,80,antecedencia,8,primeiro,0,0,295,62,218.39,55,0.00054
+apertado_80_0,apertado,80,antecedencia,8,menos vagas,0,0,295,66,240.23,55,0.00057
+apertado_80_0,apertado,80,antecedencia,8,menor custo,0,0,295,61,193.23,55,0.00057
+apertado_80_0,apertado,80,antecedencia,8,mais cheio,0,0,295,68,246.81,55,0.00058
+apertado_80_0,apertado,80,antecedencia,9,primeiro,0,0,295,66,237.32,55,0.00062
+apertado_80_0,apertado,80,antecedencia,9,menos vagas,0,0,295,60,216.67,55,0.0006
+apertado_80_0,apertado,80,antecedencia,9,menor custo,0,0,295,61,195.0,55,0.00058
+apertado_80_0,apertado,80,antecedencia,9,mais cheio,0,0,295,69,243.68,55,0.00055
+apertado_80_1,apertado,80,inicio,0,primeiro,1,4,294,66,214.5,54,0.00051
+apertado_80_1,apertado,80,inicio,0,menos vagas,1,4,294,63,203.94,54,0.00051
+apertado_80_1,apertado,80,inicio,0,menor custo,1,5,294,61,193.8,54,0.00051
+apertado_80_1,apertado,80,inicio,0,mais cheio,0,0,294,67,219.87,54,0.0005
+apertado_80_1,apertado,80,antecedencia,0,primeiro,0,0,294,65,209.22,54,0.00056
+apertado_80_1,apertado,80,antecedencia,0,menos vagas,0,0,294,60,190.1,54,0.00059
+apertado_80_1,apertado,80,antecedencia,0,menor custo,1,4,294,60,188.23,54,0.0006
+apertado_80_1,apertado,80,antecedencia,0,mais cheio,0,0,294,67,219.87,54,0.00061
+apertado_80_1,apertado,80,antecedencia,1,primeiro,0,0,294,64,206.47,54,0.00052
+apertado_80_1,apertado,80,antecedencia,1,menos vagas,1,5,294,62,197.61,54,0.00057
+apertado_80_1,apertado,80,antecedencia,1,menor custo,2,9,294,58,190.78,54,0.00056
+apertado_80_1,apertado,80,antecedencia,1,mais cheio,0,0,294,64,207.18,54,0.00056
+apertado_80_1,apertado,80,antecedencia,2,primeiro,0,0,294,65,209.84,54,0.00056
+apertado_80_1,apertado,80,antecedencia,2,menos vagas,0,0,294,63,202.75,54,0.00058
+apertado_80_1,apertado,80,antecedencia,2,menor custo,2,9,294,59,183.25,54,0.00056
+apertado_80_1,apertado,80,antecedencia,2,mais cheio,0,0,294,64,204.56,54,0.00057
+apertado_80_1,apertado,80,antecedencia,3,primeiro,1,5,294,65,209.84,54,0.00061
+apertado_80_1,apertado,80,antecedencia,3,menos vagas,1,5,294,60,187.87,54,0.00062
+apertado_80_1,apertado,80,antecedencia,3,menor custo,0,0,294,62,198.78,54,0.00063
+apertado_80_1,apertado,80,antecedencia,3,mais cheio,0,0,294,67,219.87,54,0.00062
+apertado_80_1,apertado,80,antecedencia,4,primeiro,0,0,294,63,201.04,54,0.00056
+apertado_80_1,apertado,80,antecedencia,4,menos vagas,0,0,294,58,184.99,54,0.00057
+apertado_80_1,apertado,80,antecedencia,4,menor custo,0,0,294,61,194.43,54,0.00059
+apertado_80_1,apertado,80,antecedencia,4,mais cheio,0,0,294,65,210.16,54,0.0006
+apertado_80_1,apertado,80,antecedencia,5,primeiro,0,0,294,65,209.22,54,0.00058
+apertado_80_1,apertado,80,antecedencia,5,menos vagas,1,4,294,64,211.58,54,0.00052
+apertado_80_1,apertado,80,antecedencia,5,menor custo,1,4,294,64,204.07,54,0.00056
+apertado_80_1,apertado,80,antecedencia,5,mais cheio,1,4,294,67,219.87,54,0.00058
+apertado_80_1,apertado,80,antecedencia,6,primeiro,1,5,294,64,207.75,54,0.0006
+apertado_80_1,apertado,80,antecedencia,6,menos vagas,2,10,294,57,182.45,54,0.00053
+apertado_80_1,apertado,80,antecedencia,6,menor custo,2,10,294,61,190.94,54,0.00058
+apertado_80_1,apertado,80,antecedencia,6,mais cheio,3,13,294,66,215.46,54,0.00056
+apertado_80_1,apertado,80,antecedencia,7,primeiro,0,0,294,65,209.84,54,0.0006
+apertado_80_1,apertado,80,antecedencia,7,menos vagas,0,0,294,62,196.33,54,0.00058
+apertado_80_1,apertado,80,antecedencia,7,menor custo,2,9,294,57,175.63,54,0.00058
+apertado_80_1,apertado,80,antecedencia,7,mais cheio,0,0,294,66,215.21,54,0.00057
+apertado_80_1,apertado,80,antecedencia,8,primeiro,1,5,294,65,210.88,54,0.00056
+apertado_80_1,apertado,80,antecedencia,8,menos vagas,2,9,294,63,200.6,54,0.00056
+apertado_80_1,apertado,80,antecedencia,8,menor custo,1,4,294,61,195.68,54,0.00061
+apertado_80_1,apertado,80,antecedencia,8,mais cheio,1,5,294,65,212.78,54,0.0006
+apertado_80_1,apertado,80,antecedencia,9,primeiro,0,0,294,66,214.5,54,0.00055
+apertado_80_1,apertado,80,antecedencia,9,menos vagas,1,5,294,62,195.94,54,0.00057
+apertado_80_1,apertado,80,antecedencia,9,menor custo,3,14,294,59,185.3,54,0.00057
+apertado_80_1,apertado,80,antecedencia,9,mais cheio,1,5,294,65,211.1,54,0.00058
+folgado_120_0,folgado,120,inicio,0,primeiro,0,0,462,99,317.0,92,0.00166
+folgado_120_0,folgado,120,inicio,0,menos vagas,0,0,462,98,315.87,92,0.00174
+folgado_120_0,folgado,120,inicio,0,menor custo,0,0,462,103,227.43,92,0.00173
+folgado_120_0,folgado,120,inicio,0,mais cheio,0,0,462,105,315.76,92,0.00167
+folgado_120_0,folgado,120,antecedencia,0,primeiro,0,0,462,105,337.66,92,0.00186
+folgado_120_0,folgado,120,antecedencia,0,menos vagas,0,0,462,99,317.89,92,0.00186
+folgado_120_0,folgado,120,antecedencia,0,menor custo,0,0,462,102,230.06,92,0.00188
+folgado_120_0,folgado,120,antecedencia,0,mais cheio,0,0,462,109,345.54,92,0.00187
+folgado_120_0,folgado,120,antecedencia,1,primeiro,0,0,462,103,323.73,92,0.00186
+folgado_120_0,folgado,120,antecedencia,1,menos vagas,0,0,462,97,303.17,92,0.00191
+folgado_120_0,folgado,120,antecedencia,1,menor custo,0,0,462,101,231.53,92,0.00189
+folgado_120_0,folgado,120,antecedencia,1,mais cheio,0,0,462,112,353.97,92,0.00185
+folgado_120_0,folgado,120,antecedencia,2,primeiro,0,0,462,106,337.72,92,0.00184
+folgado_120_0,folgado,120,antecedencia,2,menos vagas,0,0,462,100,314.1,92,0.00187
+folgado_120_0,folgado,120,antecedencia,2,menor custo,0,0,462,98,216.81,92,0.0019
+folgado_120_0,folgado,120,antecedencia,2,mais cheio,0,0,462,101,309.44,92,0.00184
+folgado_120_0,folgado,120,antecedencia,3,primeiro,0,0,462,101,319.67,92,0.00189
+folgado_120_0,folgado,120,antecedencia,3,menos vagas,0,0,462,98,316.75,92,0.00187
+folgado_120_0,folgado,120,antecedencia,3,menor custo,0,0,462,98,213.94,92,0.0019
+folgado_120_0,folgado,120,antecedencia,3,mais cheio,0,0,462,109,343.14,92,0.00188
+folgado_120_0,folgado,120,antecedencia,4,primeiro,0,0,462,103,327.51,92,0.00192
+folgado_120_0,folgado,120,antecedencia,4,menos vagas,0,0,462,99,319.61,92,0.00204
+folgado_120_0,folgado,120,antecedencia,4,menor custo,0,0,462,100,230.59,92,0.00177
+folgado_120_0,folgado,120,antecedencia,4,mais cheio,0,0,462,103,311.6,92,0.00173
+folgado_120_0,folgado,120,antecedencia,5,primeiro,0,0,462,105,335.25,92,0.00178
+folgado_120_0,folgado,120,antecedencia,5,menos vagas,0,0,462,99,314.47,92,0.00185
+folgado_120_0,folgado,120,antecedencia,5,menor custo,0,0,462,100,229.43,92,0.00179
+folgado_120_0,folgado,120,antecedencia,5,mais cheio,0,0,462,111,344.93,92,0.00174
+folgado_120_0,folgado,120,antecedencia,6,primeiro,0,0,462,107,345.83,92,0.00182
+folgado_120_0,folgado,120,antecedencia,6,menos vagas,0,0,462,97,310.88,92,0.00179
+folgado_120_0,folgado,120,antecedencia,6,menor custo,0,0,462,103,241.45,92,0.00192
+folgado_120_0,folgado,120,antecedencia,6,mais cheio,0,0,462,119,378.63,92,0.00178
+folgado_120_0,folgado,120,antecedencia,7,primeiro,0,0,462,104,329.49,92,0.00183
+folgado_120_0,folgado,120,antecedencia,7,menos vagas,0,0,462,102,318.84,92,0.00184
+folgado_120_0,folgado,120,antecedencia,7,menor custo,0,0,462,101,227.98,92,0.00186
+folgado_120_0,folgado,120,antecedencia,7,mais cheio,0,0,462,107,326.12,92,0.0018
+folgado_120_0,folgado,120,antecedencia,8,primeiro,0,0,462,104,332.95,92,0.00185
+folgado_120_0,folgado,120,antecedencia,8,menos vagas,0,0,462,101,321.41,92,0.00184
+folgado_120_0,folgado,120,antecedencia,8,menor custo,0,0,462,98,225.59,92,0.00192
+folgado_120_0,folgado,120,antecedencia,8,mais cheio,0,0,462,111,347.88,92,0.00186
+folgado_120_0,folgado,120,antecedencia,9,primeiro,0,0,462,105,333.83,92,0.00189
+folgado_120_0,folgado,120,antecedencia,9,menos vagas,0,0,462,103,324.48,92,0.00186
+folgado_120_0,folgado,120,antecedencia,9,menor custo,0,0,462,97,213.66,92,0.00191
+folgado_120_0,folgado,120,antecedencia,9,mais cheio,0,0,462,110,348.85,92,0.00181
+folgado_120_1,folgado,120,inicio,0,primeiro,0,0,475,105,323.69,89,0.00164
+folgado_120_1,folgado,120,inicio,0,menos vagas,0,0,475,107,328.54,89,0.00166
+folgado_120_1,folgado,120,inicio,0,menor custo,0,0,475,101,245.17,89,0.00177
+folgado_120_1,folgado,120,inicio,0,mais cheio,0,0,475,101,323.71,89,0.00175
+folgado_120_1,folgado,120,antecedencia,0,primeiro,0,0,475,108,326.17,89,0.00191
+folgado_120_1,folgado,120,antecedencia,0,menos vagas,0,0,475,102,304.99,89,0.00178
+folgado_120_1,folgado,120,antecedencia,0,menor custo,0,0,475,101,249.39,89,0.00186
+folgado_120_1,folgado,120,antecedencia,0,mais cheio,0,0,475,113,364.2,89,0.00173
+folgado_120_1,folgado,120,antecedencia,1,primeiro,0,0,475,115,345.43,89,0.00181
+folgado_120_1,folgado,120,antecedencia,1,menos vagas,0,0,475,108,323.36,89,0.0018
+folgado_120_1,folgado,120,antecedencia,1,menor custo,0,0,475,111,280.8,89,0.00189
+folgado_120_1,folgado,120,antecedencia,1,mais cheio,0,0,475,121,403.01,89,0.00178
+folgado_120_1,folgado,120,antecedencia,2,primeiro,0,0,475,110,336.62,89,0.00182
+folgado_120_1,folgado,120,antecedencia,2,menos vagas,0,0,475,109,323.55,89,0.00179
+folgado_120_1,folgado,120,antecedencia,2,menor custo,0,0,475,103,255.53,89,0.00189
+folgado_120_1,folgado,120,antecedencia,2,mais cheio,0,0,475,119,388.8,89,0.00179
+folgado_120_1,folgado,120,antecedencia,3,primeiro,0,0,475,105,327.35,89,0.00183
+folgado_120_1,folgado,120,antecedencia,3,menos vagas,0,0,475,99,302.3,89,0.00182
+folgado_120_1,folgado,120,antecedencia,3,menor custo,0,0,475,97,227.26,89,0.00189
+folgado_120_1,folgado,120,antecedencia,3,mais cheio,0,0,475,115,369.04,89,0.0018
+folgado_120_1,folgado,120,antecedencia,4,primeiro,0,0,475,108,330.58,89,0.00182
+folgado_120_1,folgado,120,antecedencia,4,menos vagas,0,0,475,105,326.15,89,0.0018
+folgado_120_1,folgado,120,antecedencia,4,menor custo,0,0,475,111,290.28,89,0.00186
+folgado_120_1,folgado,120,antecedencia,4,mais cheio,0,0,475,119,392.66,89,0.00179
+folgado_120_1,folgado,120,antecedencia,5,primeiro,0,0,475,116,357.54,89,0.00184
+folgado_120_1,folgado,120,antecedencia,5,menos vagas,0,0,475,109,330.71,89,0.0018
+folgado_120_1,folgado,120,antecedencia,5,menor custo,0,0,475,106,262.82,89,0.00189
+folgado_120_1,folgado,120,antecedencia,5,mais cheio,0,0,475,114,367.56,89,0.00183
+folgado_120_1,folgado,120,antecedencia,6,primeiro,0,0,475,115,339.77,89,0.00182
+folgado_120_1,folgado,120,antecedencia,6,menos vagas,0,0,475,103,297.34,89,0.00182
+folgado_120_1,folgado,120,antecedencia,6,menor custo,0,0,475,109,282.41,89,0.00191
+folgado_120_1,folgado,120,antecedencia,6,mais cheio,0,0,475,112,362.57,89,0.00178
+folgado_120_1,folgado,120,antecedencia,7,primeiro,0,0,475,103,318.17,89,0.00185
+folgado_120_1,folgado,120,antecedencia,7,menos vagas,0,0,475,107,320.99,89,0.00179
+folgado_120_1,folgado,120,antecedencia,7,menor custo,0,0,475,106,265.65,89,0.00207
+folgado_120_1,folgado,120,antecedencia,7,mais cheio,0,0,475,110,349.75,89,0.00179
+folgado_120_1,folgado,120,antecedencia,8,primeiro,0,0,475,112,342.67,89,0.00182
+folgado_120_1,folgado,120,antecedencia,8,menos vagas,0,0,475,108,321.84,89,0.00187
+folgado_120_1,folgado,120,antecedencia,8,menor custo,0,0,475,104,251.26,89,0.00195
+folgado_120_1,folgado,120,antecedencia,8,mais cheio,0,0,475,119,386.71,89,0.0018
+folgado_120_1,folgado,120,antecedencia,9,primeiro,0,0,475,116,358.83,89,0.00181
+folgado_120_1,folgado,120,antecedencia,9,menos vagas,0,0,475,106,326.59,89,0.00179
+folgado_120_1,folgado,120,antecedencia,9,menor custo,0,0,475,107,267.81,89,0.00192
+folgado_120_1,folgado,120,antecedencia,9,mais cheio,0,0,475,111,350.82,89,0.00179
+folgado_200_0,folgado,200,inicio,0,primeiro,0,0,747,155,467.43,142,0.00457
+folgado_200_0,folgado,200,inicio,0,menos vagas,0,0,747,150,460.74,142,0.00464
+folgado_200_0,folgado,200,inicio,0,menor custo,0,0,747,155,346.54,142,0.00473
+folgado_200_0,folgado,200,inicio,0,mais cheio,0,0,747,160,499.31,142,0.00457
+folgado_200_0,folgado,200,antecedencia,0,primeiro,0,0,747,175,535.41,142,0.00513
+folgado_200_0,folgado,200,antecedencia,0,menos vagas,0,0,747,166,506.35,142,0.00512
+folgado_200_0,folgado,200,antecedencia,0,menor custo,0,0,747,167,402.42,142,0.00523
+folgado_200_0,folgado,200,antecedencia,0,mais cheio,0,0,747,173,536.14,142,0.00499
+folgado_200_0,folgado,200,antecedencia,1,primeiro,0,0,747,164,508.88,142,0.00516
+folgado_200_0,folgado,200,antecedencia,1,menos vagas,0,0,747,164,507.42,142,0.00516
+folgado_200_0,folgado,200,antecedencia,1,menor custo,0,0,747,172,417.62,142,0.00523
+folgado_200_0,folgado,200,antecedencia,1,mais cheio,0,0,747,184,574.08,142,0.005
+folgado_200_0,folgado,200,antecedencia,2,primeiro,0,0,747,165,508.45,142,0.0052
+folgado_200_0,folgado,200,antecedencia,2,menos vagas,0,0,747,161,498.22,142,0.00517
+folgado_200_0,folgado,200,antecedencia,2,menor custo,0,0,747,162,390.07,142,0.0053
+folgado_200_0,folgado,200,antecedencia,2,mais cheio,0,0,747,169,528.31,142,0.00505
+folgado_200_0,folgado,200,antecedencia,3,primeiro,0,0,747,160,493.9,142,0.00493
+folgado_200_0,folgado,200,antecedencia,3,menos vagas,0,0,747,161,494.28,142,0.00518
+folgado_200_0,folgado,200,antecedencia,3,menor custo,0,0,747,163,379.9,142,0.00528
+folgado_200_0,folgado,200,antecedencia,3,mais cheio,0,0,747,169,518.14,142,0.00508
+folgado_200_0,folgado,200,antecedencia,4,primeiro,0,0,747,168,520.52,142,0.00516
+folgado_200_0,folgado,200,antecedencia,4,menos vagas,0,0,747,158,488.7,142,0.0052
+folgado_200_0,folgado,200,antecedencia,4,menor custo,0,0,747,166,398.52,142,0.00526
+folgado_200_0,folgado,200,antecedencia,4,mais cheio,0,0,747,179,547.14,142,0.00507
+folgado_200_0,folgado,200,antecedencia,5,primeiro,0,0,747,159,487.12,142,0.00519
+folgado_200_0,folgado,200,antecedencia,5,menos vagas,0,0,747,159,483.11,142,0.00525
+folgado_200_0,folgado,200,antecedencia,5,menor custo,0,0,747,163,384.76,142,0.00525
+folgado_200_0,folgado,200,antecedencia,5,mais cheio,0,0,747,178,541.02,142,0.00506
+folgado_200_0,folgado,200,antecedencia,6,primeiro,0,0,747,164,515.13,142,0.00517
+folgado_200_0,folgado,200,antecedencia,6,menos vagas,0,0,747,159,499.69,142,0.0052
+folgado_200_0,folgado,200,antecedencia,6,menor custo,0,0,747,165,397.06,142,0.00523
+folgado_200_0,folgado,200,antecedencia,6,mais cheio,0,0,747,174,536.87,142,0.0051
+folgado_200_0,folgado,200,antecedencia,7,primeiro,0,0,747,160,499.15,142,0.00523
+folgado_200_0,folgado,200,antecedencia,7,menos vagas,0,0,747,159,486.72,142,0.00518
+folgado_200_0,folgado,200,antecedencia,7,menor custo,0,0,747,164,388.14,142,0.00528
+folgado_200_0,folgado,200,antecedencia,7,mais cheio,0,0,747,169,525.87,142,0.00509
+folgado_200_0,folgado,200,antecedencia,8,primeiro,0,0,747,159,489.99,142,0.00518
+folgado_200_0,folgado,200,antecedencia,8,menos vagas,0,0,747,161,496.27,142,0.00517
+folgado_200_0,folgado,200,antecedencia,8,menor custo,0,0,747,169,404.53,142,0.00509
+folgado_200_0,folgado,200,antecedencia,8,mais cheio,0,0,747,175,538.36,142,0.00481
+folgado_200_0,folgado,200,antecedencia,9,primeiro,0,0,747,165,503.6,142,0.00508
+folgado_200_0,folgado,200,antecedencia,9,menos vagas,0,0,747,157,491.3,142,0.00515
+folgado_200_0,folgado,200,antecedencia,9,menor custo,0,0,747,170,410.34,142,0.00529
+folgado_200_0,folgado,200,antecedencia,9,mais cheio,0,0,747,183,563.22,142,0.00503
+folgado_200_1,folgado,200,inicio,0,primeiro,0,0,827,169,520.46,154,0.00446
+folgado_200_1,folgado,200,inicio,0,menos vagas,0,0,827,169,516.1,154,0.00453
+folgado_200_1,folgado,200,inicio,0,menor custo,0,0,827,163,383.9,154,0.00472
+folgado_200_1,folgado,200,inicio,0,mais cheio,0,0,827,174,545.12,154,0.00445
+folgado_200_1,folgado,200,antecedencia,0,primeiro,0,0,827,177,545.79,154,0.00506
+folgado_200_1,folgado,200,antecedencia,0,menos vagas,0,0,827,174,532.03,154,0.00502
+folgado_200_1,folgado,200,antecedencia,0,menor custo,0,0,827,180,448.72,154,0.00521
+folgado_200_1,folgado,200,antecedencia,0,mais cheio,0,0,827,183,569.27,154,0.00493
+folgado_200_1,folgado,200,antecedencia,1,primeiro,0,0,827,188,585.65,154,0.00501
+folgado_200_1,folgado,200,antecedencia,1,menos vagas,0,0,827,184,563.37,154,0.00516
+folgado_200_1,folgado,200,antecedencia,1,menor custo,0,0,827,185,469.56,154,0.0055
+folgado_200_1,folgado,200,antecedencia,1,mais cheio,0,0,827,205,633.57,154,0.00501
+folgado_200_1,folgado,200,antecedencia,2,primeiro,0,0,827,182,565.51,154,0.00503
+folgado_200_1,folgado,200,antecedencia,2,menos vagas,0,0,827,176,540.89,154,0.00507
+folgado_200_1,folgado,200,antecedencia,2,menor custo,0,0,827,170,412.74,154,0.00521
+folgado_200_1,folgado,200,antecedencia,2,mais cheio,0,0,827,192,602.19,154,0.00494
+folgado_200_1,folgado,200,antecedencia,3,primeiro,0,0,827,180,561.09,154,0.00505
+folgado_200_1,folgado,200,antecedencia,3,menos vagas,0,0,827,183,561.31,154,0.00508
+folgado_200_1,folgado,200,antecedencia,3,menor custo,0,0,827,177,442.57,154,0.00517
+folgado_200_1,folgado,200,antecedencia,3,mais cheio,0,0,827,200,617.5,154,0.00497
+folgado_200_1,folgado,200,antecedencia,4,primeiro,0,0,827,181,556.77,154,0.00505
+folgado_200_1,folgado,200,antecedencia,4,menos vagas,0,0,827,178,553.17,154,0.00513
+folgado_200_1,folgado,200,antecedencia,4,menor custo,0,0,827,182,458.06,154,0.00548
+folgado_200_1,folgado,200,antecedencia,4,mais cheio,0,0,827,194,596.18,154,0.00522
+folgado_200_1,folgado,200,antecedencia,5,primeiro,0,0,827,181,561.03,154,0.00535
+folgado_200_1,folgado,200,antecedencia,5,menos vagas,0,0,827,180,566.71,154,0.00535
+folgado_200_1,folgado,200,antecedencia,5,menor custo,0,0,827,180,451.05,154,0.00552
+folgado_200_1,folgado,200,antecedencia,5,mais cheio,0,0,827,184,569.49,154,0.00527
+folgado_200_1,folgado,200,antecedencia,6,primeiro,0,0,827,183,567.16,154,0.00516
+folgado_200_1,folgado,200,antecedencia,6,menos vagas,0,0,827,182,570.34,154,0.00484
+folgado_200_1,folgado,200,antecedencia,6,menor custo,0,0,827,177,444.04,154,0.00524
+folgado_200_1,folgado,200,antecedencia,6,mais cheio,0,0,827,200,619.96,154,0.00495
+folgado_200_1,folgado,200,antecedencia,7,primeiro,0,0,827,181,562.25,154,0.00495
+folgado_200_1,folgado,200,antecedencia,7,menos vagas,0,0,827,176,544.61,154,0.00503
+folgado_200_1,folgado,200,antecedencia,7,menor custo,0,0,827,180,454.48,154,0.00557
+folgado_200_1,folgado,200,antecedencia,7,mais cheio,0,0,827,195,600.26,154,0.005
+folgado_200_1,folgado,200,antecedencia,8,primeiro,0,0,827,184,575.2,154,0.00505
+folgado_200_1,folgado,200,antecedencia,8,menos vagas,0,0,827,179,559.7,154,0.00502
+folgado_200_1,folgado,200,antecedencia,8,menor custo,0,0,827,173,425.97,154,0.00516
+folgado_200_1,folgado,200,antecedencia,8,mais cheio,0,0,827,203,630.49,154,0.00495
+folgado_200_1,folgado,200,antecedencia,9,primeiro,0,0,827,184,576.56,154,0.00511
+folgado_200_1,folgado,200,antecedencia,9,menos vagas,0,0,827,177,545.93,154,0.00505
+folgado_200_1,folgado,200,antecedencia,9,menor custo,0,0,827,183,463.52,154,0.00518
+folgado_200_1,folgado,200,antecedencia,9,mais cheio,0,0,827,200,619.6,154,0.00499
+folgado_20_0,folgado,20,inicio,0,primeiro,0,0,75,20,77.94,18,6e-05
+folgado_20_0,folgado,20,inicio,0,menos vagas,0,0,75,19,73.68,18,5e-05
+folgado_20_0,folgado,20,inicio,0,menor custo,0,0,75,21,72.85,18,5e-05
+folgado_20_0,folgado,20,inicio,0,mais cheio,0,0,75,22,87.74,18,5e-05
+folgado_20_0,folgado,20,antecedencia,0,primeiro,0,0,75,20,79.45,18,5e-05
+folgado_20_0,folgado,20,antecedencia,0,menos vagas,0,0,75,24,93.41,18,5e-05
+folgado_20_0,folgado,20,antecedencia,0,menor custo,0,0,75,24,83.52,18,6e-05
+folgado_20_0,folgado,20,antecedencia,0,mais cheio,0,0,75,22,87.74,18,5e-05
+folgado_20_0,folgado,20,antecedencia,1,primeiro,0,0,75,21,82.76,18,6e-05
+folgado_20_0,folgado,20,antecedencia,1,menos vagas,0,0,75,21,82.76,18,6e-05
+folgado_20_0,folgado,20,antecedencia,1,menor custo,0,0,75,24,83.3,18,5e-05
+folgado_20_0,folgado,20,antecedencia,1,mais cheio,0,0,75,26,98.93,18,5e-05
+folgado_20_0,folgado,20,antecedencia,2,primeiro,0,0,75,19,73.16,18,5e-05
+folgado_20_0,folgado,20,antecedencia,2,menos vagas,0,0,75,23,83.1,18,7e-05
+folgado_20_0,folgado,20,antecedencia,2,menor custo,0,0,75,25,87.31,18,6e-05
+folgado_20_0,folgado,20,antecedencia,2,mais cheio,0,0,75,22,87.74,18,5e-05
+folgado_20_0,folgado,20,antecedencia,3,primeiro,0,0,75,21,82.76,18,5e-05
+folgado_20_0,folgado,20,antecedencia,3,menos vagas,0,0,75,21,82.76,18,6e-05
+folgado_20_0,folgado,20,antecedencia,3,menor custo,0,0,75,21,69.82,18,6e-05
+folgado_20_0,folgado,20,antecedencia,3,mais cheio,0,0,75,22,87.74,18,6e-05
+folgado_20_0,folgado,20,antecedencia,4,primeiro,0,0,75,20,79.45,18,5e-05
+folgado_20_0,folgado,20,antecedencia,4,menos vagas,0,0,75,20,79.45,18,6e-05
+folgado_20_0,folgado,20,antecedencia,4,menor custo,0,0,75,21,68.84,18,6e-05
+folgado_20_0,folgado,20,antecedencia,4,mais cheio,0,0,75,23,92.73,18,6e-05
+folgado_20_0,folgado,20,antecedencia,5,primeiro,0,0,75,22,88.47,18,5e-05
+folgado_20_0,folgado,20,antecedencia,5,menos vagas,0,0,75,23,83.1,18,5e-05
+folgado_20_0,folgado,20,antecedencia,5,menor custo,0,0,75,24,84.19,18,6e-05
+folgado_20_0,folgado,20,antecedencia,5,mais cheio,0,0,75,23,92.73,18,6e-05
+folgado_20_0,folgado,20,antecedencia,6,primeiro,0,0,75,23,92.73,18,6e-05
+folgado_20_0,folgado,20,antecedencia,6,menos vagas,0,0,75,23,92.73,18,5e-05
+folgado_20_0,folgado,20,antecedencia,6,menor custo,0,0,75,23,77.2,18,6e-05
+folgado_20_0,folgado,20,antecedencia,6,mais cheio,0,0,75,25,94.37,18,6e-05
+folgado_20_0,folgado,20,antecedencia,7,primeiro,0,0,75,19,73.16,18,6e-05
+folgado_20_0,folgado,20,antecedencia,7,menos vagas,0,0,75,23,83.1,18,6e-05
+folgado_20_0,folgado,20,antecedencia,7,menor custo,0,0,75,24,84.0,18,5e-05
+folgado_20_0,folgado,20,antecedencia,7,mais cheio,0,0,75,22,87.74,18,5e-05
+folgado_20_0,folgado,20,antecedencia,8,primeiro,0,0,75,22,88.47,18,6e-05
+folgado_20_0,folgado,20,antecedencia,8,menos vagas,0,0,75,22,88.47,18,6e-05
+folgado_20_0,folgado,20,antecedencia,8,menor custo,0,0,75,24,85.25,18,6e-05
+folgado_20_0,folgado,20,antecedencia,8,mais cheio,0,0,75,27,103.92,18,5e-05
+folgado_20_0,folgado,20,antecedencia,9,primeiro,0,0,75,19,73.16,18,6e-05
+folgado_20_0,folgado,20,antecedencia,9,menos vagas,0,0,75,23,83.1,18,6e-05
+folgado_20_0,folgado,20,antecedencia,9,menor custo,0,0,75,19,62.26,18,6e-05
+folgado_20_0,folgado,20,antecedencia,9,mais cheio,0,0,75,26,97.68,18,5e-05
+folgado_20_1,folgado,20,inicio,0,primeiro,0,0,78,21,66.73,20,5e-05
+folgado_20_1,folgado,20,inicio,0,menos vagas,0,0,78,21,66.73,20,5e-05
+folgado_20_1,folgado,20,inicio,0,menor custo,1,5,78,21,64.73,20,5e-05
+folgado_20_1,folgado,20,inicio,0,mais cheio,0,0,78,21,66.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,0,primeiro,0,0,78,21,66.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,0,menos vagas,0,0,78,21,66.73,20,6e-05
+folgado_20_1,folgado,20,antecedencia,0,menor custo,1,5,78,21,64.73,20,6e-05
+folgado_20_1,folgado,20,antecedencia,0,mais cheio,0,0,78,21,66.73,20,6e-05
+folgado_20_1,folgado,20,antecedencia,1,primeiro,0,0,78,21,66.73,20,7e-05
+folgado_20_1,folgado,20,antecedencia,1,menos vagas,0,0,78,21,66.73,20,6e-05
+folgado_20_1,folgado,20,antecedencia,1,menor custo,0,0,78,22,68.2,20,6e-05
+folgado_20_1,folgado,20,antecedencia,1,mais cheio,0,0,78,21,66.73,20,6e-05
+folgado_20_1,folgado,20,antecedencia,2,primeiro,1,5,78,20,63.26,20,5e-05
+folgado_20_1,folgado,20,antecedencia,2,menos vagas,1,5,78,20,63.26,20,5e-05
+folgado_20_1,folgado,20,antecedencia,2,menor custo,0,0,78,20,61.28,20,5e-05
+folgado_20_1,folgado,20,antecedencia,2,mais cheio,1,5,78,20,63.26,20,5e-05
+folgado_20_1,folgado,20,antecedencia,3,primeiro,0,0,78,22,72.03,20,5e-05
+folgado_20_1,folgado,20,antecedencia,3,menos vagas,0,0,78,21,68.56,20,5e-05
+folgado_20_1,folgado,20,antecedencia,3,menor custo,0,0,78,21,68.56,20,5e-05
+folgado_20_1,folgado,20,antecedencia,3,mais cheio,0,0,78,23,73.5,20,5e-05
+folgado_20_1,folgado,20,antecedencia,4,primeiro,0,0,78,22,68.2,20,5e-05
+folgado_20_1,folgado,20,antecedencia,4,menos vagas,0,0,78,21,64.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,4,menor custo,0,0,78,21,66.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,4,mais cheio,0,0,78,22,68.2,20,5e-05
+folgado_20_1,folgado,20,antecedencia,5,primeiro,0,0,78,21,64.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,5,menos vagas,0,0,78,21,64.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,5,menor custo,1,5,78,21,66.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,5,mais cheio,0,0,78,21,64.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,6,primeiro,1,4,78,22,68.35,20,5e-05
+folgado_20_1,folgado,20,antecedencia,6,menos vagas,2,9,78,21,64.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,6,menor custo,2,9,78,21,66.73,20,6e-05
+folgado_20_1,folgado,20,antecedencia,6,mais cheio,1,4,78,22,68.35,20,6e-05
+folgado_20_1,folgado,20,antecedencia,7,primeiro,0,0,78,21,64.73,20,6e-05
+folgado_20_1,folgado,20,antecedencia,7,menos vagas,0,0,78,20,63.26,20,6e-05
+folgado_20_1,folgado,20,antecedencia,7,menor custo,1,4,78,20,61.28,20,6e-05
+folgado_20_1,folgado,20,antecedencia,7,mais cheio,0,0,78,21,64.73,20,6e-05
+folgado_20_1,folgado,20,antecedencia,8,primeiro,0,0,78,22,68.2,20,6e-05
+folgado_20_1,folgado,20,antecedencia,8,menos vagas,0,0,78,21,64.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,8,menor custo,1,5,78,21,66.88,20,5e-05
+folgado_20_1,folgado,20,antecedencia,8,mais cheio,0,0,78,22,68.2,20,5e-05
+folgado_20_1,folgado,20,antecedencia,9,primeiro,0,0,78,21,66.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,9,menos vagas,0,0,78,21,66.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,9,menor custo,0,0,78,21,64.73,20,5e-05
+folgado_20_1,folgado,20,antecedencia,9,mais cheio,0,0,78,21,66.73,20,5e-05
+folgado_30_0,folgado,30,inicio,0,primeiro,0,0,114,28,106.93,24,0.00013
+folgado_30_0,folgado,30,inicio,0,menos vagas,0,0,114,32,120.97,24,0.00012
+folgado_30_0,folgado,30,inicio,0,menor custo,0,0,114,28,76.43,24,0.00011
+folgado_30_0,folgado,30,inicio,0,mais cheio,0,0,114,33,124.28,24,0.00011
+folgado_30_0,folgado,30,antecedencia,0,primeiro,0,0,114,32,120.02,24,0.00012
+folgado_30_0,folgado,30,antecedencia,0,menos vagas,0,0,114,32,120.02,24,0.00011
+folgado_30_0,folgado,30,antecedencia,0,menor custo,0,0,114,32,92.96,24,0.00012
+folgado_30_0,folgado,30,antecedencia,0,mais cheio,0,0,114,33,124.28,24,0.00012
+folgado_30_0,folgado,30,antecedencia,1,primeiro,0,0,114,27,101.94,24,0.00012
+folgado_30_0,folgado,30,antecedencia,1,menos vagas,0,0,114,26,98.63,24,0.00012
+folgado_30_0,folgado,30,antecedencia,1,menor custo,0,0,114,34,99.39,24,0.00012
+folgado_30_0,folgado,30,antecedencia,1,mais cheio,0,0,114,31,115.62,24,0.00011
+folgado_30_0,folgado,30,antecedencia,2,primeiro,0,0,114,27,101.94,24,0.00012
+folgado_30_0,folgado,30,antecedencia,2,menos vagas,0,0,114,27,101.94,24,0.00012
+folgado_30_0,folgado,30,antecedencia,2,menor custo,0,0,114,32,94.2,24,0.00012
+folgado_30_0,folgado,30,antecedencia,2,mais cheio,0,0,114,36,133.51,24,0.00012
+folgado_30_0,folgado,30,antecedencia,3,primeiro,0,0,114,28,106.93,24,0.00011
+folgado_30_0,folgado,30,antecedencia,3,menos vagas,0,0,114,28,106.93,24,0.00011
+folgado_30_0,folgado,30,antecedencia,3,menor custo,0,0,114,33,96.08,24,0.00012
+folgado_30_0,folgado,30,antecedencia,3,mais cheio,0,0,114,40,137.59,24,0.00011
+folgado_30_0,folgado,30,antecedencia,4,primeiro,0,0,114,28,106.93,24,0.00011
+folgado_30_0,folgado,30,antecedencia,4,menos vagas,0,0,114,27,103.62,24,0.00011
+folgado_30_0,folgado,30,antecedencia,4,menor custo,0,0,114,31,89.69,24,0.00012
+folgado_30_0,folgado,30,antecedencia,4,mais cheio,0,0,114,36,133.51,24,0.00011
+folgado_30_0,folgado,30,antecedencia,5,primeiro,0,0,114,31,116.16,24,0.00011
+folgado_30_0,folgado,30,antecedencia,5,menos vagas,0,0,114,36,133.51,24,0.00012
+folgado_30_0,folgado,30,antecedencia,5,menor custo,0,0,114,29,79.74,24,0.00012
+folgado_30_0,folgado,30,antecedencia,5,mais cheio,0,0,114,35,128.52,24,0.00011
+folgado_30_0,folgado,30,antecedencia,6,primeiro,0,0,114,28,106.93,24,0.00011
+folgado_30_0,folgado,30,antecedencia,6,menos vagas,0,0,114,28,106.93,24,0.00012
+folgado_30_0,folgado,30,antecedencia,6,menor custo,0,0,114,31,90.08,24,0.00013
+folgado_30_0,folgado,30,antecedencia,6,mais cheio,0,0,114,35,129.84,24,0.00012
+folgado_30_0,folgado,30,antecedencia,7,primeiro,0,0,114,35,130.2,24,0.00013
+folgado_30_0,folgado,30,antecedencia,7,menos vagas,0,0,114,34,125.94,24,0.00011
+folgado_30_0,folgado,30,antecedencia,7,menor custo,0,0,114,32,95.25,24,0.00012
+folgado_30_0,folgado,30,antecedencia,7,mais cheio,0,0,114,33,124.28,24,0.00012
+folgado_30_0,folgado,30,antecedencia,8,primeiro,0,0,114,32,119.29,24,0.00013
+folgado_30_0,folgado,30,antecedencia,8,menos vagas,0,0,114,30,112.71,24,0.00011
+folgado_30_0,folgado,30,antecedencia,8,menor custo,0,0,114,29,79.74,24,0.00012
+folgado_30_0,folgado,30,antecedencia,8,mais cheio,0,0,114,36,133.51,24,0.00011
+folgado_30_0,folgado,30,antecedencia,9,primeiro,0,0,114,32,119.29,24,0.00012
+folgado_30_0,folgado,30,antecedencia,9,menos vagas,0,0,114,32,119.29,24,0.00013
+folgado_30_0,folgado,30,antecedencia,9,menor custo,0,0,114,32,92.81,24,0.00014
+folgado_30_0,folgado,30,antecedencia,9,mais cheio,0,0,114,35,128.52,24,0.00011
+folgado_30_1,folgado,30,inicio,0,primeiro,0,0,125,30,91.64,28,0.0001
+folgado_30_1,folgado,30,inicio,0,menos vagas,0,0,125,29,88.4,28,0.0001
+folgado_30_1,folgado,30,inicio,0,menor custo,0,0,125,33,96.3,28,0.0001
+folgado_30_1,folgado,30,inicio,0,mais cheio,0,0,125,32,98.73,28,0.0001
+folgado_30_1,folgado,30,antecedencia,0,primeiro,0,0,125,33,98.3,28,0.00011
+folgado_30_1,folgado,30,antecedencia,0,menos vagas,0,0,125,33,98.3,28,0.00011
+folgado_30_1,folgado,30,antecedencia,0,menor custo,0,0,125,33,96.3,28,0.0001
+folgado_30_1,folgado,30,antecedencia,0,mais cheio,0,0,125,33,98.3,28,0.0001
+folgado_30_1,folgado,30,antecedencia,1,primeiro,0,0,125,31,95.26,28,0.00012
+folgado_30_1,folgado,30,antecedencia,1,menos vagas,0,0,125,30,91.64,28,0.00011
+folgado_30_1,folgado,30,antecedencia,1,menor custo,0,0,125,30,91.64,28,0.00012
+folgado_30_1,folgado,30,antecedencia,1,mais cheio,0,0,125,32,96.73,28,0.00011
+folgado_30_1,folgado,30,antecedencia,2,primeiro,0,0,125,32,96.58,28,0.0001
+folgado_30_1,folgado,30,antecedencia,2,menos vagas,0,0,125,31,93.11,28,0.00012
+folgado_30_1,folgado,30,antecedencia,2,menor custo,0,0,125,32,94.83,28,0.00011
+folgado_30_1,folgado,30,antecedencia,2,mais cheio,0,0,125,32,96.58,28,0.0001
+folgado_30_1,folgado,30,antecedencia,3,primeiro,0,0,125,32,96.58,28,0.00012
+folgado_30_1,folgado,30,antecedencia,3,menos vagas,1,5,125,31,93.11,28,0.0001
+folgado_30_1,folgado,30,antecedencia,3,menor custo,1,5,125,32,94.69,28,0.00011
+folgado_30_1,folgado,30,antecedencia,3,mais cheio,0,0,125,32,96.58,28,0.00012
+folgado_30_1,folgado,30,antecedencia,4,primeiro,1,4,125,31,95.11,28,0.00011
+folgado_30_1,folgado,30,antecedencia,4,menos vagas,1,4,125,31,95.11,28,0.00012
+folgado_30_1,folgado,30,antecedencia,4,menor custo,0,0,125,33,96.3,28,0.00012
+folgado_30_1,folgado,30,antecedencia,4,mais cheio,1,4,125,31,95.11,28,0.0001
+folgado_30_1,folgado,30,antecedencia,5,primeiro,1,4,125,32,96.73,28,0.00012
+folgado_30_1,folgado,30,antecedencia,5,menos vagas,1,4,125,31,93.11,28,0.00011
+folgado_30_1,folgado,30,antecedencia,5,menor custo,1,4,125,31,93.22,28,0.00011
+folgado_30_1,folgado,30,antecedencia,5,mais cheio,0,0,125,32,96.73,28,0.00012
+folgado_30_1,folgado,30,antecedencia,6,primeiro,0,0,125,31,95.11,28,0.00011
+folgado_30_1,folgado,30,antecedencia,6,menos vagas,0,0,125,31,95.11,28,0.00011
+folgado_30_1,folgado,30,antecedencia,6,menor custo,0,0,125,31,93.11,28,0.00012
+folgado_30_1,folgado,30,antecedencia,6,mais cheio,0,0,125,32,100.41,28,0.0001
+folgado_30_1,folgado,30,antecedencia,7,primeiro,1,3,125,30,91.64,28,0.00011
+folgado_30_1,folgado,30,antecedencia,7,menos vagas,1,3,125,31,95.11,28,0.00011
+folgado_30_1,folgado,30,antecedencia,7,menor custo,1,3,125,31,93.11,28,0.0001
+folgado_30_1,folgado,30,antecedencia,7,mais cheio,1,3,125,30,91.64,28,0.00011
+folgado_30_1,folgado,30,antecedencia,8,primeiro,0,0,125,32,96.58,28,0.00011
+folgado_30_1,folgado,30,antecedencia,8,menos vagas,0,0,125,30,89.64,28,0.00011
+folgado_30_1,folgado,30,antecedencia,8,menor custo,1,5,125,30,89.75,28,0.00012
+folgado_30_1,folgado,30,antecedencia,8,mais cheio,0,0,125,32,96.58,28,0.0001
+folgado_30_1,folgado,30,antecedencia,9,primeiro,0,0,125,32,95.81,28,0.00011
+folgado_30_1,folgado,30,antecedencia,9,menos vagas,1,5,125,29,87.25,28,0.00012
+folgado_30_1,folgado,30,antecedencia,9,menor custo,1,5,125,30,91.64,28,0.00011
+folgado_30_1,folgado,30,antecedencia,9,mais cheio,1,4,125,31,92.34,28,0.00012
+folgado_400_0,folgado,400,inicio,0,primeiro,0,0,1551,295,907.64,255,0.01827
+folgado_400_0,folgado,400,inicio,0,menos vagas,0,0,1551,282,864.53,255,0.01881
+folgado_400_0,folgado,400,inicio,0,menor custo,0,0,1551,288,551.18,255,0.01905
+folgado_400_0,folgado,400,inicio,0,mais cheio,0,0,1551,288,797.83,255,0.01862
+folgado_400_0,folgado,400,antecedencia,0,primeiro,0,0,1551,322,1016.75,255,0.02041
+folgado_400_0,folgado,400,antecedencia,0,menos vagas,0,0,1551,325,1014.06,255,0.02076
+folgado_400_0,folgado,400,antecedencia,0,menor custo,0,0,1551,315,644.4,255,0.02083
+folgado_400_0,folgado,400,antecedencia,0,mais cheio,0,0,1551,317,885.09,255,0.02102
+folgado_400_0,folgado,400,antecedencia,1,primeiro,0,0,1551,307,957.62,255,0.01999
+folgado_400_0,folgado,400,antecedencia,1,menos vagas,0,0,1551,307,963.19,255,0.02046
+folgado_400_0,folgado,400,antecedencia,1,menor custo,0,0,1551,317,673.99,255,0.02064
+folgado_400_0,folgado,400,antecedencia,1,mais cheio,0,0,1551,318,885.93,255,0.02046
+folgado_400_0,folgado,400,antecedencia,2,primeiro,0,0,1551,310,972.07,255,0.0205
+folgado_400_0,folgado,400,antecedencia,2,menos vagas,0,0,1551,300,926.14,255,0.02076
+folgado_400_0,folgado,400,antecedencia,2,menor custo,0,0,1551,321,652.31,255,0.02103
+folgado_400_0,folgado,400,antecedencia,2,mais cheio,0,0,1551,332,951.5,255,0.01966
+folgado_400_0,folgado,400,antecedencia,3,primeiro,0,0,1551,312,978.92,255,0.02028
+folgado_400_0,folgado,400,antecedencia,3,menos vagas,0,0,1551,315,984.84,255,0.02039
+folgado_400_0,folgado,400,antecedencia,3,menor custo,0,0,1551,332,705.56,255,0.0207
+folgado_400_0,folgado,400,antecedencia,3,mais cheio,0,0,1551,323,907.83,255,0.02025
+folgado_400_0,folgado,400,antecedencia,4,primeiro,0,0,1551,320,1008.12,255,0.02031
+folgado_400_0,folgado,400,antecedencia,4,menos vagas,0,0,1551,313,974.06,255,0.02095
+folgado_400_0,folgado,400,antecedencia,4,menor custo,0,0,1551,321,662.99,255,0.02138
+folgado_400_0,folgado,400,antecedencia,4,mais cheio,0,0,1551,327,929.38,255,0.02064
+folgado_400_0,folgado,400,antecedencia,5,primeiro,0,0,1551,306,950.48,255,0.02065
+folgado_400_0,folgado,400,antecedencia,5,menos vagas,0,0,1551,306,960.11,255,0.02075
+folgado_400_0,folgado,400,antecedencia,5,menor custo,0,0,1551,319,648.22,255,0.02034
+folgado_400_0,folgado,400,antecedencia,5,mais cheio,0,0,1551,334,964.29,255,0.0203
+folgado_400_0,folgado,400,antecedencia,6,primeiro,0,0,1551,302,935.24,255,0.02036
+folgado_400_0,folgado,400,antecedencia,6,menos vagas,0,0,1551,299,937.23,255,0.02067
+folgado_400_0,folgado,400,antecedencia,6,menor custo,0,0,1551,309,624.4,255,0.02156
+folgado_400_0,folgado,400,antecedencia,6,mais cheio,0,0,1551,317,884.43,255,0.02047
+folgado_400_0,folgado,400,antecedencia,7,primeiro,0,0,1551,334,1044.19,255,0.02058
+folgado_400_0,folgado,400,antecedencia,7,menos vagas,0,0,1551,315,993.98,255,0.02089
+folgado_400_0,folgado,400,antecedencia,7,menor custo,0,0,1551,314,639.52,255,0.02091
+folgado_400_0,folgado,400,antecedencia,7,mais cheio,0,0,1551,321,905.54,255,0.02072
+folgado_400_0,folgado,400,antecedencia,8,primeiro,0,0,1551,309,967.46,255,0.01992
+folgado_400_0,folgado,400,antecedencia,8,menos vagas,0,0,1551,310,969.91,255,0.02064
+folgado_400_0,folgado,400,antecedencia,8,menor custo,0,0,1551,310,632.64,255,0.0207
+folgado_400_0,folgado,400,antecedencia,8,mais cheio,0,0,1551,334,956.96,255,0.02035
+folgado_400_0,folgado,400,antecedencia,9,primeiro,0,0,1551,312,983.64,255,0.0205
+folgado_400_0,folgado,400,antecedencia,9,menos vagas,0,0,1551,311,966.58,255,0.02025
+folgado_400_0,folgado,400,antecedencia,9,menor custo,0,0,1551,323,672.78,255,0.02062
+folgado_400_0,folgado,400,antecedencia,9,mais cheio,0,0,1551,332,953.83,255,0.02017
+folgado_400_1,folgado,400,inicio,0,primeiro,0,0,1585,284,880.04,261,0.01773
+folgado_400_1,folgado,400,inicio,0,menos vagas,0,0,1585,280,871.14,261,0.01847
+folgado_400_1,folgado,400,inicio,0,menor custo,0,0,1585,292,638.47,261,0.01895
+folgado_400_1,folgado,400,inicio,0,mais cheio,0,0,1585,295,953.1,261,0.01813
+folgado_400_1,folgado,400,antecedencia,0,primeiro,0,0,1585,317,1001.25,261,0.02001
+folgado_400_1,folgado,400,antecedencia,0,menos vagas,0,0,1585,314,1002.12,261,0.02032
+folgado_400_1,folgado,400,antecedencia,0,menor custo,0,0,1585,313,731.13,261,0.02106
+folgado_400_1,folgado,400,antecedencia,0,mais cheio,0,0,1585,318,1004.17,261,0.02023
+folgado_400_1,folgado,400,antecedencia,1,primeiro,0,0,1585,312,978.97,261,0.02063
+folgado_400_1,folgado,400,antecedencia,1,menos vagas,0,0,1585,310,976.78,261,0.02054
+folgado_400_1,folgado,400,antecedencia,1,menor custo,0,0,1585,311,712.45,261,0.02103
+folgado_400_1,folgado,400,antecedencia,1,mais cheio,0,0,1585,319,1013.94,261,0.02029
+folgado_400_1,folgado,400,antecedencia,2,primeiro,0,0,1585,316,997.07,261,0.0206
+folgado_400_1,folgado,400,antecedencia,2,menos vagas,0,0,1585,319,1016.06,261,0.02038
+folgado_400_1,folgado,400,antecedencia,2,menor custo,0,0,1585,318,739.67,261,0.02094
+folgado_400_1,folgado,400,antecedencia,2,mais cheio,0,0,1585,326,1032.13,261,0.02028
+folgado_400_1,folgado,400,antecedencia,3,primeiro,0,0,1585,314,990.28,261,0.02046
+folgado_400_1,folgado,400,antecedencia,3,menos vagas,0,0,1585,306,965.59,261,0.02058
+folgado_400_1,folgado,400,antecedencia,3,menor custo,0,0,1585,319,748.03,261,0.02098
+folgado_400_1,folgado,400,antecedencia,3,mais cheio,0,0,1585,328,1041.82,261,0.01973
+folgado_400_1,folgado,400,antecedencia,4,primeiro,0,0,1585,317,1003.19,261,0.02051
+folgado_400_1,folgado,400,antecedencia,4,menos vagas,0,0,1585,310,984.52,261,0.02047
+folgado_400_1,folgado,400,antecedencia,4,menor custo,0,0,1585,319,739.18,261,0.02112
+folgado_400_1,folgado,400,antecedencia,4,mais cheio,0,0,1585,319,1012.03,261,0.0203
+folgado_400_1,folgado,400,antecedencia,5,primeiro,0,0,1585,313,986.88,261,0.02029
+folgado_400_1,folgado,400,antecedencia,5,menos vagas,0,0,1585,307,974.21,261,0.02024
+folgado_400_1,folgado,400,antecedencia,5,menor custo,0,0,1585,308,716.07,261,0.02122
+folgado_400_1,folgado,400,antecedencia,5,mais cheio,0,0,1585,331,1033.68,261,0.02017
+folgado_400_1,folgado,400,antecedencia,6,primeiro,0,0,1585,317,998.21,261,0.02049
+folgado_400_1,folgado,400,antecedencia,6,menos vagas,0,0,1585,317,999.11,261,0.02051
+folgado_400_1,folgado,400,antecedencia,6,menor custo,0,0,1585,323,762.78,261,0.02117
+folgado_400_1,folgado,400,antecedencia,6,mais cheio,0,0,1585,327,1025.35,261,0.02008
+folgado_400_1,folgado,400,antecedencia,7,primeiro,0,0,1585,326,1036.56,261,0.02046
+folgado_400_1,folgado,400,antecedencia,7,menos vagas,0,0,1585,310,984.89,261,0.02056
+folgado_400_1,folgado,400,antecedencia,7,menor custo,0,0,1585,322,752.43,261,0.02104
+folgado_400_1,folgado,400,antecedencia,7,mais cheio,0,0,1585,343,1076.15,261,0.02022
+folgado_400_1,folgado,400,antecedencia,8,primeiro,0,0,1585,327,1037.16,261,0.02053
+folgado_400_1,folgado,400,antecedencia,8,menos vagas,0,0,1585,324,1036.72,261,0.0204
+folgado_400_1,folgado,400,antecedencia,8,menor custo,0,0,1585,316,733.51,261,0.02073
+folgado_400_1,folgado,400,antecedencia,8,mais cheio,0,0,1585,321,1013.27,261,0.02018
+folgado_400_1,folgado,400,antecedencia,9,primeiro,0,0,1585,305,962.31,261,0.02048
+folgado_400_1,folgado,400,antecedencia,9,menos vagas,0,0,1585,303,950.83,261,0.02071
+folgado_400_1,folgado,400,antecedencia,9,menor custo,0,0,1585,321,756.85,261,0.02104
+folgado_400_1,folgado,400,antecedencia,9,mais cheio,0,0,1585,318,1004.77,261,0.02002
+folgado_40_0,folgado,40,inicio,0,primeiro,0,0,157,44,148.68,40,0.00019
+folgado_40_0,folgado,40,inicio,0,menos vagas,0,0,157,43,144.42,40,0.00018
+folgado_40_0,folgado,40,inicio,0,menor custo,0,0,157,44,140.92,40,0.00019
+folgado_40_0,folgado,40,inicio,0,mais cheio,0,0,157,43,160.87,40,0.00018
+folgado_40_0,folgado,40,antecedencia,0,primeiro,0,0,157,44,148.68,40,0.0002
+folgado_40_0,folgado,40,antecedencia,0,menos vagas,0,0,157,43,141.83,40,0.0002
+folgado_40_0,folgado,40,antecedencia,0,menor custo,0,0,157,42,131.64,40,0.0002
+folgado_40_0,folgado,40,antecedencia,0,mais cheio,0,0,157,53,181.42,40,0.00022
+folgado_40_0,folgado,40,antecedencia,1,primeiro,0,0,157,46,161.33,40,0.00021
+folgado_40_0,folgado,40,antecedencia,1,menos vagas,0,0,157,42,146.12,40,0.0002
+folgado_40_0,folgado,40,antecedencia,1,menor custo,0,0,157,41,130.84,40,0.00022
+folgado_40_0,folgado,40,antecedencia,1,mais cheio,0,0,157,49,169.07,40,0.0002
+folgado_40_0,folgado,40,antecedencia,2,primeiro,0,0,157,44,148.68,40,0.0002
+folgado_40_0,folgado,40,antecedencia,2,menos vagas,0,0,157,43,142.63,40,0.00022
+folgado_40_0,folgado,40,antecedencia,2,menor custo,0,0,157,43,135.43,40,0.00021
+folgado_40_0,folgado,40,antecedencia,2,mais cheio,0,0,157,47,164.59,40,0.00019
+folgado_40_0,folgado,40,antecedencia,3,primeiro,0,0,157,44,154.41,40,0.00021
+folgado_40_0,folgado,40,antecedencia,3,menos vagas,0,0,157,41,143.2,40,0.00022
+folgado_40_0,folgado,40,antecedencia,3,menor custo,0,0,157,41,126.75,40,0.00021
+folgado_40_0,folgado,40,antecedencia,3,mais cheio,0,0,157,46,163.94,40,0.0002
+folgado_40_0,folgado,40,antecedencia,4,primeiro,0,0,157,45,151.8,40,0.00021
+folgado_40_0,folgado,40,antecedencia,4,menos vagas,0,0,157,43,144.52,40,0.00021
+folgado_40_0,folgado,40,antecedencia,4,menor custo,0,0,157,42,130.25,40,0.00022
+folgado_40_0,folgado,40,antecedencia,4,mais cheio,0,0,157,44,164.18,40,0.00021
+folgado_40_0,folgado,40,antecedencia,5,primeiro,0,0,157,49,166.74,40,0.0002
+folgado_40_0,folgado,40,antecedencia,5,menos vagas,0,0,157,42,138.19,40,0.00022
+folgado_40_0,folgado,40,antecedencia,5,menor custo,0,0,157,40,125.68,40,0.00022
+folgado_40_0,folgado,40,antecedencia,5,mais cheio,0,0,157,42,155.52,40,0.00021
+folgado_40_0,folgado,40,antecedencia,6,primeiro,0,0,157,42,145.7,40,0.00021
+folgado_40_0,folgado,40,antecedencia,6,menos vagas,0,0,157,45,157.43,40,0.0002
+folgado_40_0,folgado,40,antecedencia,6,menor custo,0,0,157,45,145.91,40,0.00023
+folgado_40_0,folgado,40,antecedencia,6,mais cheio,0,0,157,48,169.58,40,0.00021
+folgado_40_0,folgado,40,antecedencia,7,primeiro,0,0,157,44,148.68,40,0.00021
+folgado_40_0,folgado,40,antecedencia,7,menos vagas,0,0,157,44,148.68,40,0.00022
+folgado_40_0,folgado,40,antecedencia,7,menor custo,0,0,157,41,128.93,40,0.00021
+folgado_40_0,folgado,40,antecedencia,7,mais cheio,0,0,157,49,173.25,40,0.00022
+folgado_40_0,folgado,40,antecedencia,8,primeiro,0,0,157,43,147.7,40,0.00021
+folgado_40_0,folgado,40,antecedencia,8,menos vagas,0,0,157,41,138.45,40,0.0002
+folgado_40_0,folgado,40,antecedencia,8,menor custo,0,0,157,44,138.22,40,0.00022
+folgado_40_0,folgado,40,antecedencia,8,mais cheio,0,0,157,51,176.23,40,0.0002
+folgado_40_0,folgado,40,antecedencia,9,primeiro,0,0,157,47,160.51,40,0.00021
+folgado_40_0,folgado,40,antecedencia,9,menos vagas,0,0,157,47,160.51,40,0.00022
+folgado_40_0,folgado,40,antecedencia,9,menor custo,0,0,157,41,127.13,40,0.00021
+folgado_40_0,folgado,40,antecedencia,9,mais cheio,0,0,157,43,159.19,40,0.00022
+folgado_40_1,folgado,40,inicio,0,primeiro,0,0,152,42,122.57,34,0.00019
+folgado_40_1,folgado,40,inicio,0,menos vagas,0,0,152,42,122.57,34,0.00018
+folgado_40_1,folgado,40,inicio,0,menor custo,0,0,152,44,122.55,34,0.00019
+folgado_40_1,folgado,40,inicio,0,mais cheio,0,0,152,46,132.45,34,0.00018
+folgado_40_1,folgado,40,antecedencia,0,primeiro,0,0,152,38,111.95,34,0.0002
+folgado_40_1,folgado,40,antecedencia,0,menos vagas,0,0,152,37,108.33,34,0.0002
+folgado_40_1,folgado,40,antecedencia,0,menor custo,0,0,152,39,100.57,34,0.0002
+folgado_40_1,folgado,40,antecedencia,0,mais cheio,0,0,152,41,119.64,34,0.00019
+folgado_40_1,folgado,40,antecedencia,1,primeiro,0,0,152,40,119.59,34,0.0002
+folgado_40_1,folgado,40,antecedencia,1,menos vagas,0,0,152,44,127.32,34,0.00019
+folgado_40_1,folgado,40,antecedencia,1,menor custo,0,0,152,36,84.38,34,0.0002
+folgado_40_1,folgado,40,antecedencia,1,mais cheio,0,0,152,40,119.59,34,0.00019
+folgado_40_1,folgado,40,antecedencia,2,primeiro,0,0,152,46,135.82,34,0.00019
+folgado_40_1,folgado,40,antecedencia,2,menos vagas,0,0,152,44,126.11,34,0.0002
+folgado_40_1,folgado,40,antecedencia,2,menor custo,0,0,152,44,119.75,34,0.0002
+folgado_40_1,folgado,40,antecedencia,2,mais cheio,0,0,152,46,135.82,34,0.00019
+folgado_40_1,folgado,40,antecedencia,3,primeiro,0,0,152,46,133.2,34,0.0002
+folgado_40_1,folgado,40,antecedencia,3,menos vagas,0,0,152,43,123.16,34,0.00021
+folgado_40_1,folgado,40,antecedencia,3,menor custo,0,0,152,47,133.65,34,0.0002
+folgado_40_1,folgado,40,antecedencia,3,mais cheio,0,0,152,46,133.2,34,0.0002
+folgado_40_1,folgado,40,antecedencia,4,primeiro,0,0,152,39,115.5,34,0.00021
+folgado_40_1,folgado,40,antecedencia,4,menos vagas,0,0,152,39,115.5,34,0.00019
+folgado_40_1,folgado,40,antecedencia,4,menor custo,0,0,152,46,129.27,34,0.00019
+folgado_40_1,folgado,40,antecedencia,4,mais cheio,0,0,152,39,115.5,34,0.00021
+folgado_40_1,folgado,40,antecedencia,5,primeiro,0,0,152,43,125.8,34,0.0002
+folgado_40_1,folgado,40,antecedencia,5,menos vagas,1,5,152,42,122.33,34,0.0002
+folgado_40_1,folgado,40,antecedencia,5,menor custo,0,0,152,46,130.55,34,0.0002
+folgado_40_1,folgado,40,antecedencia,5,mais cheio,1,5,152,44,127.38,34,0.0002
+folgado_40_1,folgado,40,antecedencia,6,primeiro,0,0,152,45,127.31,34,0.00019
+folgado_40_1,folgado,40,antecedencia,6,menos vagas,0,0,152,43,124.12,34,0.00021
+folgado_40_1,folgado,40,antecedencia,6,menor custo,0,0,152,43,108.43,34,0.0002
+folgado_40_1,folgado,40,antecedencia,6,mais cheio,0,0,152,45,127.31,34,0.00019
+folgado_40_1,folgado,40,antecedencia,7,primeiro,0,0,152,43,126.74,34,0.00021
+folgado_40_1,folgado,40,antecedencia,7,menos vagas,0,0,152,42,125.27,34,0.00019
+folgado_40_1,folgado,40,antecedencia,7,menor custo,0,0,152,46,130.03,34,0.00022
+folgado_40_1,folgado,40,antecedencia,7,mais cheio,0,0,152,42,125.27,34,0.0002
+folgado_40_1,folgado,40,antecedencia,8,primeiro,0,0,152,44,131.15,34,0.0002
+folgado_40_1,folgado,40,antecedencia,8,menos vagas,0,0,152,39,115.5,34,0.00021
+folgado_40_1,folgado,40,antecedencia,8,menor custo,0,0,152,40,99.38,34,0.0002
+folgado_40_1,folgado,40,antecedencia,8,mais cheio,0,0,152,44,131.15,34,0.00021
+folgado_40_1,folgado,40,antecedencia,9,primeiro,0,0,152,39,116.39,34,0.0002
+folgado_40_1,folgado,40,antecedencia,9,menos vagas,0,0,152,38,112.77,34,0.0002
+folgado_40_1,folgado,40,antecedencia,9,menor custo,0,0,152,42,106.82,34,0.00021
+folgado_40_1,folgado,40,antecedencia,9,mais cheio,0,0,152,40,120.8,34,0.0002
+folgado_60_0,folgado,60,inicio,0,primeiro,0,0,238,55,188.79,46,0.00041
+folgado_60_0,folgado,60,inicio,0,menos vagas,0,0,238,49,164.27,46,0.00044
+folgado_60_0,folgado,60,inicio,0,menor custo,0,0,238,54,139.37,46,0.00047
+folgado_60_0,folgado,60,inicio,0,mais cheio,0,0,238,49,174.09,46,0.00044
+folgado_60_0,folgado,60,antecedencia,0,primeiro,0,0,238,49,167.79,46,0.0005
+folgado_60_0,folgado,60,antecedencia,0,menos vagas,0,0,238,48,163.07,46,0.0005
+folgado_60_0,folgado,60,antecedencia,0,menor custo,0,0,238,53,133.86,46,0.00049
+folgado_60_0,folgado,60,antecedencia,0,mais cheio,0,0,238,58,201.62,46,0.00047
+folgado_60_0,folgado,60,antecedencia,1,primeiro,0,0,238,55,187.71,46,0.00049
+folgado_60_0,folgado,60,antecedencia,1,menos vagas,0,0,238,52,177.35,46,0.00047
+folgado_60_0,folgado,60,antecedencia,1,menor custo,0,0,238,56,151.82,46,0.00048
+folgado_60_0,folgado,60,antecedencia,1,mais cheio,0,0,238,59,204.29,46,0.00048
+folgado_60_0,folgado,60,antecedencia,2,primeiro,0,0,238,53,181.42,46,0.00048
+folgado_60_0,folgado,60,antecedencia,2,menos vagas,0,0,238,53,181.42,46,0.00047
+folgado_60_0,folgado,60,antecedencia,2,menor custo,0,0,238,52,134.52,46,0.0005
+folgado_60_0,folgado,60,antecedencia,2,mais cheio,0,0,238,56,191.31,46,0.00046
+folgado_60_0,folgado,60,antecedencia,3,primeiro,0,0,238,50,172.92,46,0.00049
+folgado_60_0,folgado,60,antecedencia,3,menos vagas,0,0,238,51,174.99,46,0.00047
+folgado_60_0,folgado,60,antecedencia,3,menor custo,0,0,238,53,134.08,46,0.00051
+folgado_60_0,folgado,60,antecedencia,3,mais cheio,0,0,238,60,205.67,46,0.00046
+folgado_60_0,folgado,60,antecedencia,4,primeiro,0,0,238,50,170.05,46,0.0005
+folgado_60_0,folgado,60,antecedencia,4,menos vagas,0,0,238,53,181.28,46,0.00046
+folgado_60_0,folgado,60,antecedencia,4,menor custo,0,0,238,55,144.01,46,0.0005
+folgado_60_0,folgado,60,antecedencia,4,mais cheio,0,0,238,57,198.31,46,0.00046
+folgado_60_0,folgado,60,antecedencia,5,primeiro,0,0,238,50,169.86,46,0.00049
+folgado_60_0,folgado,60,antecedencia,5,menos vagas,0,0,238,52,178.12,46,0.00053
+folgado_60_0,folgado,60,antecedencia,5,menor custo,0,0,238,53,133.43,46,0.0005
+folgado_60_0,folgado,60,antecedencia,5,mais cheio,0,0,238,62,211.75,46,0.00048
+folgado_60_0,folgado,60,antecedencia,6,primeiro,0,0,238,54,185.48,46,0.00047
+folgado_60_0,folgado,60,antecedencia,6,menos vagas,0,0,238,56,197.48,46,0.00047
+folgado_60_0,folgado,60,antecedencia,6,menor custo,0,0,238,58,151.79,46,0.00049
+folgado_60_0,folgado,60,antecedencia,6,mais cheio,0,0,238,58,201.62,46,0.00047
+folgado_60_0,folgado,60,antecedencia,7,primeiro,0,0,238,50,169.5,46,0.00048
+folgado_60_0,folgado,60,antecedencia,7,menos vagas,0,0,238,53,179.06,46,0.0005
+folgado_60_0,folgado,60,antecedencia,7,menor custo,0,0,238,54,144.63,46,0.00048
+folgado_60_0,folgado,60,antecedencia,7,mais cheio,0,0,238,53,187.42,46,0.00046
+folgado_60_0,folgado,60,antecedencia,8,primeiro,0,0,238,51,173.17,46,0.00049
+folgado_60_0,folgado,60,antecedencia,8,menos vagas,0,0,238,55,187.71,46,0.00047
+folgado_60_0,folgado,60,antecedencia,8,menor custo,0,0,238,59,161.48,46,0.00049
+folgado_60_0,folgado,60,antecedencia,8,mais cheio,0,0,238,64,213.36,46,0.00046
+folgado_60_0,folgado,60,antecedencia,9,primeiro,0,0,238,49,166.19,46,0.00048
+folgado_60_0,folgado,60,antecedencia,9,menos vagas,0,0,238,47,157.93,46,0.00048
+folgado_60_0,folgado,60,antecedencia,9,menor custo,0,0,238,52,131.43,46,0.00049
+folgado_60_0,folgado,60,antecedencia,9,mais cheio,0,0,238,55,195.5,46,0.00046
+folgado_60_1,folgado,60,inicio,0,primeiro,0,0,230,66,209.49,62,0.00041
+folgado_60_1,folgado,60,inicio,0,menos vagas,0,0,230,63,195.53,62,0.00041
+folgado_60_1,folgado,60,inicio,0,menor custo,0,0,230,63,179.19,62,0.00045
+folgado_60_1,folgado,60,inicio,0,mais cheio,0,0,230,69,220.45,62,0.00042
+folgado_60_1,folgado,60,antecedencia,0,primeiro,0,0,230,69,221.75,62,0.00047
+folgado_60_1,folgado,60,antecedencia,0,menos vagas,0,0,230,62,201.86,62,0.00046
+folgado_60_1,folgado,60,antecedencia,0,menor custo,0,0,230,63,181.61,62,0.00048
+folgado_60_1,folgado,60,antecedencia,0,mais cheio,0,0,230,65,204.54,62,0.00046
+folgado_60_1,folgado,60,antecedencia,1,primeiro,0,0,230,72,227.55,62,0.00045
+folgado_60_1,folgado,60,antecedencia,1,menos vagas,0,0,230,65,207.41,62,0.00048
+folgado_60_1,folgado,60,antecedencia,1,menor custo,0,0,230,65,184.16,62,0.0005
+folgado_60_1,folgado,60,antecedencia,1,mais cheio,0,0,230,69,221.91,62,0.00045
+folgado_60_1,folgado,60,antecedencia,2,primeiro,0,0,230,67,212.04,62,0.00046
+folgado_60_1,folgado,60,antecedencia,2,menos vagas,0,0,230,63,197.41,62,0.00046
+folgado_60_1,folgado,60,antecedencia,2,menor custo,0,0,230,62,176.58,62,0.00048
+folgado_60_1,folgado,60,antecedencia,2,mais cheio,0,0,230,67,210.24,62,0.00046
+folgado_60_1,folgado,60,antecedencia,3,primeiro,0,0,230,71,223.42,62,0.00048
+folgado_60_1,folgado,60,antecedencia,3,menos vagas,0,0,230,67,211.01,62,0.00046
+folgado_60_1,folgado,60,antecedencia,3,menor custo,0,0,230,62,170.89,62,0.00048
+folgado_60_1,folgado,60,antecedencia,3,mais cheio,0,0,230,73,233.38,62,0.00045
+folgado_60_1,folgado,60,antecedencia,4,primeiro,0,0,230,63,199.7,62,0.00046
+folgado_60_1,folgado,60,antecedencia,4,menos vagas,0,0,230,62,196.23,62,0.00046
+folgado_60_1,folgado,60,antecedencia,4,menor custo,0,0,230,63,181.86,62,0.00047
+folgado_60_1,folgado,60,antecedencia,4,mais cheio,0,0,230,67,212.4,62,0.00045
+folgado_60_1,folgado,60,antecedencia,5,primeiro,0,0,230,71,227.69,62,0.00046
+folgado_60_1,folgado,60,antecedencia,5,menos vagas,0,0,230,68,213.64,62,0.0005
+folgado_60_1,folgado,60,antecedencia,5,menor custo,0,0,230,71,216.49,62,0.00046
+folgado_60_1,folgado,60,antecedencia,5,mais cheio,0,0,230,72,223.59,62,0.00046
+folgado_60_1,folgado,60,antecedencia,6,primeiro,0,0,230,69,217.84,62,0.00045
+folgado_60_1,folgado,60,antecedencia,6,menos vagas,0,0,230,68,216.37,62,0.00045
+folgado_60_1,folgado,60,antecedencia,6,menor custo,0,0,230,67,197.41,62,0.00047
+folgado_60_1,folgado,60,antecedencia,6,mais cheio,0,0,230,69,218.55,62,0.00045
+folgado_60_1,folgado,60,antecedencia,7,primeiro,0,0,230,68,217.34,62,0.00046
+folgado_60_1,folgado,60,antecedencia,7,menos vagas,0,0,230,65,209.66,62,0.00045
+folgado_60_1,folgado,60,antecedencia,7,menor custo,0,0,230,65,198.09,62,0.00047
+folgado_60_1,folgado,60,antecedencia,7,mais cheio,0,0,230,72,224.5,62,0.00045
+folgado_60_1,folgado,60,antecedencia,8,primeiro,0,0,230,75,236.72,62,0.00046
+folgado_60_1,folgado,60,antecedencia,8,menos vagas,1,3,230,66,202.98,62,0.00048
+folgado_60_1,folgado,60,antecedencia,8,menor custo,0,0,230,69,208.39,62,0.00046
+folgado_60_1,folgado,60,antecedencia,8,mais cheio,0,0,230,77,242.36,62,0.00045
+folgado_60_1,folgado,60,antecedencia,9,primeiro,0,0,230,67,211.17,62,0.00047
+folgado_60_1,folgado,60,antecedencia,9,menos vagas,0,0,230,63,196.83,62,0.00047
+folgado_60_1,folgado,60,antecedencia,9,menor custo,0,0,230,63,179.8,62,0.00047
+folgado_60_1,folgado,60,antecedencia,9,mais cheio,0,0,230,68,216.37,62,0.00046
+folgado_80_0,folgado,80,inicio,0,primeiro,0,0,305,67,231.24,58,0.00074
+folgado_80_0,folgado,80,inicio,0,menos vagas,0,0,305,62,222.78,58,0.00078
+folgado_80_0,folgado,80,inicio,0,menor custo,0,0,305,65,159.13,58,0.00082
+folgado_80_0,folgado,80,inicio,0,mais cheio,0,0,305,70,231.53,58,0.00076
+folgado_80_0,folgado,80,antecedencia,0,primeiro,0,0,305,71,249.27,58,0.00083
+folgado_80_0,folgado,80,antecedencia,0,menos vagas,0,0,305,66,233.04,58,0.00085
+folgado_80_0,folgado,80,antecedencia,0,menor custo,0,0,305,71,178.3,58,0.00085
+folgado_80_0,folgado,80,antecedencia,0,mais cheio,0,0,305,73,239.78,58,0.00085
+folgado_80_0,folgado,80,antecedencia,1,primeiro,0,0,305,68,246.81,58,0.00083
+folgado_80_0,folgado,80,antecedencia,1,menos vagas,0,0,305,66,227.91,58,0.00084
+folgado_80_0,folgado,80,antecedencia,1,menor custo,0,0,305,69,174.6,58,0.00084
+folgado_80_0,folgado,80,antecedencia,1,mais cheio,0,0,305,69,229.16,58,0.0008
+folgado_80_0,folgado,80,antecedencia,2,primeiro,0,0,305,67,242.21,58,0.00083
+folgado_80_0,folgado,80,antecedencia,2,menos vagas,0,0,305,67,230.43,58,0.00084
+folgado_80_0,folgado,80,antecedencia,2,menor custo,0,0,305,64,149.76,58,0.00089
+folgado_80_0,folgado,80,antecedencia,2,mais cheio,0,0,305,78,252.45,58,0.00081
+folgado_80_0,folgado,80,antecedencia,3,primeiro,0,0,305,66,237.03,58,0.00083
+folgado_80_0,folgado,80,antecedencia,3,menos vagas,0,0,305,69,235.07,58,0.00082
+folgado_80_0,folgado,80,antecedencia,3,menor custo,0,0,305,66,164.86,58,0.00085
+folgado_80_0,folgado,80,antecedencia,3,mais cheio,0,0,305,74,240.4,58,0.00082
+folgado_80_0,folgado,80,antecedencia,4,primeiro,0,0,305,64,229.04,58,0.00083
+folgado_80_0,folgado,80,antecedencia,4,menos vagas,0,0,305,65,233.36,58,0.00084
+folgado_80_0,folgado,80,antecedencia,4,menor custo,0,0,305,65,155.96,58,0.00087
+folgado_80_0,folgado,80,antecedencia,4,mais cheio,0,0,305,69,228.06,58,0.00081
+folgado_80_0,folgado,80,antecedencia,5,primeiro,0,0,305,70,245.85,58,0.00083
+folgado_80_0,folgado,80,antecedencia,5,menos vagas,0,0,305,65,228.81,58,0.00082
+folgado_80_0,folgado,80,antecedencia,5,menor custo,0,0,305,72,180.04,58,0.00086
+folgado_80_0,folgado,80,antecedencia,5,mais cheio,0,0,305,69,224.63,58,0.0008
+folgado_80_0,folgado,80,antecedencia,6,primeiro,0,0,305,69,239.61,58,0.0009
+folgado_80_0,folgado,80,antecedencia,6,menos vagas,0,0,305,69,243.71,58,0.00085
+folgado_80_0,folgado,80,antecedencia,6,menor custo,0,0,305,69,167.62,58,0.00087
+folgado_80_0,folgado,80,antecedencia,6,mais cheio,0,0,305,78,254.32,58,0.00083
+folgado_80_0,folgado,80,antecedencia,7,primeiro,0,0,305,71,250.45,58,0.00084
+folgado_80_0,folgado,80,antecedencia,7,menos vagas,0,0,305,67,230.02,58,0.00085
+folgado_80_0,folgado,80,antecedencia,7,menor custo,0,0,305,67,164.12,58,0.0009
+folgado_80_0,folgado,80,antecedencia,7,mais cheio,0,0,305,80,260.75,58,0.00086
+folgado_80_0,folgado,80,antecedencia,8,primeiro,0,0,305,66,237.03,58,0.00083
+folgado_80_0,folgado,80,antecedencia,8,menos vagas,0,0,305,65,225.37,58,0.00083
+folgado_80_0,folgado,80,antecedencia,8,menor custo,0,0,305,68,168.69,58,0.00086
+folgado_80_0,folgado,80,antecedencia,8,mais cheio,0,0,305,80,256.51,58,0.00082
+folgado_80_0,folgado,80,antecedencia,9,primeiro,0,0,305,72,252.68,58,0.00088
+folgado_80_0,folgado,80,antecedencia,9,menos vagas,0,0,305,69,244.39,58,0.00088
+folgado_80_0,folgado,80,antecedencia,9,menor custo,0,0,305,72,183.3,58,0.00089
+folgado_80_0,folgado,80,antecedencia,9,mais cheio,0,0,305,70,222.85,58,0.00084
+folgado_80_1,folgado,80,inicio,0,primeiro,0,0,304,69,217.05,60,0.00074
+folgado_80_1,folgado,80,inicio,0,menos vagas,0,0,304,70,224.16,60,0.00075
+folgado_80_1,folgado,80,inicio,0,menor custo,0,0,304,66,156.49,60,0.00079
+folgado_80_1,folgado,80,inicio,0,mais cheio,0,0,304,70,211.6,60,0.00076
+folgado_80_1,folgado,80,antecedencia,0,primeiro,0,0,304,81,253.14,60,0.00083
+folgado_80_1,folgado,80,antecedencia,0,menos vagas,0,0,304,81,255.68,60,0.00083
+folgado_80_1,folgado,80,antecedencia,0,menor custo,0,0,304,81,217.21,60,0.00086
+folgado_80_1,folgado,80,antecedencia,0,mais cheio,0,0,304,87,264.3,60,0.00083
+folgado_80_1,folgado,80,antecedencia,1,primeiro,0,0,304,78,246.7,60,0.00083
+folgado_80_1,folgado,80,antecedencia,1,menos vagas,0,0,304,78,241.92,60,0.00081
+folgado_80_1,folgado,80,antecedencia,1,menor custo,0,0,304,69,165.06,60,0.00081
+folgado_80_1,folgado,80,antecedencia,1,mais cheio,0,0,304,83,265.0,60,0.00075
+folgado_80_1,folgado,80,antecedencia,2,primeiro,0,0,304,76,241.71,60,0.00076
+folgado_80_1,folgado,80,antecedencia,2,menos vagas,0,0,304,75,237.1,60,0.00081
+folgado_80_1,folgado,80,antecedencia,2,menor custo,0,0,304,77,203.49,60,0.00079
+folgado_80_1,folgado,80,antecedencia,2,mais cheio,0,0,304,80,258.15,60,0.00074
+folgado_80_1,folgado,80,antecedencia,3,primeiro,0,0,304,83,257.81,60,0.00083
+folgado_80_1,folgado,80,antecedencia,3,menos vagas,0,0,304,82,256.34,60,0.00076
+folgado_80_1,folgado,80,antecedencia,3,menor custo,0,0,304,73,187.56,60,0.00082
+folgado_80_1,folgado,80,antecedencia,3,mais cheio,0,0,304,87,267.36,60,0.00078
+folgado_80_1,folgado,80,antecedencia,4,primeiro,0,0,304,75,236.41,60,0.00079
+folgado_80_1,folgado,80,antecedencia,4,menos vagas,0,0,304,74,232.79,60,0.0008
+folgado_80_1,folgado,80,antecedencia,4,menor custo,0,0,304,75,187.66,60,0.00089
+folgado_80_1,folgado,80,antecedencia,4,mais cheio,0,0,304,86,272.44,60,0.0008
+folgado_80_1,folgado,80,antecedencia,5,primeiro,0,0,304,74,233.59,60,0.00079
+folgado_80_1,folgado,80,antecedencia,5,menos vagas,0,0,304,67,203.21,60,0.00077
+folgado_80_1,folgado,80,antecedencia,5,menor custo,0,0,304,74,189.42,60,0.0008
+folgado_80_1,folgado,80,antecedencia,5,mais cheio,0,0,304,77,242.66,60,0.00077
+folgado_80_1,folgado,80,antecedencia,6,primeiro,0,0,304,75,236.43,60,0.00078
+folgado_80_1,folgado,80,antecedencia,6,menos vagas,0,0,304,74,233.56,60,0.0008
+folgado_80_1,folgado,80,antecedencia,6,menor custo,0,0,304,78,198.84,60,0.00082
+folgado_80_1,folgado,80,antecedencia,6,mais cheio,0,0,304,80,255.13,60,0.00083
+folgado_80_1,folgado,80,antecedencia,7,primeiro,0,0,304,78,245.12,60,0.00085
+folgado_80_1,folgado,80,antecedencia,7,menos vagas,0,0,304,78,234.59,60,0.00083
+folgado_80_1,folgado,80,antecedencia,7,menor custo,0,0,304,82,215.97,60,0.00085
+folgado_80_1,folgado,80,antecedencia,7,mais cheio,0,0,304,87,272.31,60,0.00081
+folgado_80_1,folgado,80,antecedencia,8,primeiro,0,0,304,78,244.25,60,0.00082
+folgado_80_1,folgado,80,antecedencia,8,menos vagas,0,0,304,80,243.56,60,0.00083
+folgado_80_1,folgado,80,antecedencia,8,menor custo,0,0,304,71,175.43,60,0.00085
+folgado_80_1,folgado,80,antecedencia,8,mais cheio,0,0,304,82,257.53,60,0.00085
+folgado_80_1,folgado,80,antecedencia,9,primeiro,0,0,304,77,243.81,60,0.00082
+folgado_80_1,folgado,80,antecedencia,9,menos vagas,0,0,304,75,238.23,60,0.00083
+folgado_80_1,folgado,80,antecedencia,9,menor custo,0,0,304,71,173.2,60,0.00083
+folgado_80_1,folgado,80,antecedencia,9,mais cheio,0,0,304,77,245.23,60,0.00081
