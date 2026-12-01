@@ -1,0 +1,2 @@
+gurobipy==14.0.0
+matplotlib==3.11.2

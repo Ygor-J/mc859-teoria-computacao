@@ -1,0 +1,128 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{amsmath,graphicx}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\definecolor{azul}{HTML}{1B5FAA}
+\setbeamercolor{frametitle}{fg=azul}\setbeamercolor{title}{fg=azul}\setbeamercolor{structure}{fg=azul}
+\graphicspath{{figuras/}}
+\title{Reserva de recursos em nuvem como coloração com agrupamento}
+\subtitle{MC859 -- Projeto em Teoria da Computação}
+\author{Ygor Silva de Jesus -- RA 248505}
+\date{4 de dezembro de 2026}
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{1. Problema}
+\begin{itemize}
+\item O processo $i$ reserva $d_i$ unidades no intervalo $[a_i,b_i]$.
+\item Cada recurso $j$ (servidor) tem vagas $C_j$; abrir a vaga $c$ custa $w_c$.
+\item Unidades que se sobrepõem no tempo não dividem vaga.
+\item \textbf{Agrupamento:} todas as unidades de um processo ficam no mesmo recurso.
+\end{itemize}
+\vfill
+\begin{center}vértice = unidade\qquad aresta = sobreposição\qquad cor = vaga\end{center}
+\[\min \textstyle\sum_c z_c \qquad\text{sujeito a (opcional)}\qquad \sum_c w_c z_c\le B\]
+\end{frame}
+
+\begin{frame}{1. Motivação}
+\begin{itemize}
+\item Reservas antecipadas em nuvem: menos vagas abertas permite desligar o restante.
+\item O custo das vagas varia, então poucas vagas não é o mesmo que vagas baratas.
+\item \textbf{Sem agrupamento}, é coloração de grafo de intervalos: o mínimo é o pico de demanda, em tempo polinomial.
+\item \textbf{Com agrupamento}, só decidir se existe solução já é NP-completo (se todos os intervalos se cruzam, é \emph{bin packing}).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{2. Resultados conhecidos}
+\begin{itemize}
+\item \textbf{Ghribi e Zeghlache (2014):} PLI de atribuição e heurística EEGP, base deste projeto.
+\item \textbf{Campêlo et al. (2004, 2008):} formulações por representantes, que reduzem a simetria entre cores.
+\item \textbf{Dell'Amico et al. (2020):} \emph{temporal bin packing}, problema próximo.
+\item \textbf{Guan e Zhu (1997):} \emph{weighted coloring}, problema diferente (peso da classe = maior peso).
+\end{itemize}
+\vfill
+{\small Na Tabela II do artigo-base, a heurística tem valor menor que o exato em quase todas as linhas de um problema de minimização; por isso não usamos aqueles valores.}
+\end{frame}
+
+\begin{frame}{3. Três formulações}
+\small
+\textbf{A (atribuição):} $x_{uc}$ = unidade $u$ na cor $c$
+\[\textstyle x_{uc}\le s_{p(u)j}\ (c\in C_j),\qquad x_{uc}+x_{vc}\le1\ \text{(aresta)}\quad\text{ou}\quad\sum_{u\in K}x_{uc}\le z_c\ \text{(clique)}\]
+\textbf{R (representantes assimétricos):} $r_{uvj}$ = $u$ representa $v$ no recurso $j$
+\[\textstyle\sum_u r_{uvj}=s_{p(v)j},\qquad\sum_{v\in K}r_{uvj}\le r_{uuj},\qquad\sum_u r_{uuj}=\sum_{c\in C_j}z_c\]
+\textbf{C (compacto):} só $s_{ij}$ e $z_c$, pois cada recurso vira um grafo de intervalos
+\[\textstyle\sum_{i\in K}d_i s_{ij}\le\sum_{c\in C_j}z_c\qquad\forall\,\text{clique maximal }K,\ \text{recurso } j\]
+\end{frame}
+
+\begin{frame}{3. Como garantimos que está certo}
+\begin{itemize}
+\item Cinco versões (A e R por aresta e clique, e C) contra força bruta: 28 instâncias, \textbf{625 verificações, 0 divergências}.
+\item Verificador independente do solver confere cada solução.
+\item Nos experimentos, todos os ótimos provados por modelos diferentes coincidem.
+\end{itemize}
+\vfill
+{\small 32 instâncias sintéticas, 20 a 400 processos, regimes folgado e apertado, 2 sementes. Gurobi 14, 8 threads, 900\,s por execução.}
+\end{frame}
+
+\begin{frame}{4. Limitante e tamanho dos modelos}
+\centering\includegraphics[width=.9\linewidth]{lp_tamanho.pdf}
+
+\vspace{1mm}{\small Cliques e C têm limitante igual ao pico. R-clique é o maior dos modelos com clique.}
+\end{frame}
+
+\begin{frame}{4. A $\times$ R: quantas instâncias cada modelo resolve}
+\centering\includegraphics[width=.86\linewidth]{perfil.pdf}
+
+\vspace{1mm}{\small Das 24 até 120 processos, sem orçamento: A-clique 17, A-aresta 16, R-clique 15, C 24. R-clique é 7,3 vezes mais lento que A-clique (mediana).}
+\end{frame}
+
+\begin{frame}{4. Onde cada modelo para}
+\centering\includegraphics[width=.8\linewidth]{desfecho.pdf}
+
+{\small Com 120 processos, R não acha solução nenhuma. Com orçamento, A também não.}
+\end{frame}
+
+\begin{frame}{4. Instâncias grandes: modelo compacto}
+\begin{columns}
+\column{.58\linewidth}\includegraphics[width=\linewidth]{compacto.pdf}
+\column{.4\linewidth}\small
+\begin{itemize}
+\item Até 200 processos: ótimo em tudo, no máximo 46\,s.
+\item 400: mínimo de cores nas 4 instâncias, até 477\,s.
+\item 400: 3 de 12 execuções não terminam.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{4. Orçamento e heurística}
+\begin{columns}
+\column{.49\linewidth}\centering\includegraphics[width=\linewidth]{orcamento.pdf}
+{\small Orçamento não mudou o mínimo de cores (0 de 30), mas evita soluções caras.}
+\column{.49\linewidth}\centering\includegraphics[width=\linewidth]{eegp.pdf}
+{\small EEGP falha em 7 de 32 e custa 19\% a mais na mediana.}
+\end{columns}
+\end{frame}
+
+\begin{frame}{5. Conclusões}
+\begin{itemize}
+\item Representantes \textbf{não} superou atribuição: o modelo cresce demais.
+\item Limitante forte sozinho não bastou: A-aresta e A-clique empatam.
+\item Usar a estrutura de intervalos (modelo C) resolve 200 processos em segundos.
+\item Instâncias sintéticas: as conclusões valem para este gerador.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{5. Direções futuras}
+\begin{itemize}
+\item Alocação \textbf{dinâmica}: processos chegam ao longo do tempo.
+\item Janelas de execução: o início também é decisão.
+\item Traços reais de nuvem.
+\item \emph{Branch-and-price}: uma coluna por conjunto de processos de um recurso.
+\item Tornar R menor, agregando unidades do mesmo processo.
+\item Limitante melhor que o pico (5 de 32 instâncias têm ótimo acima dele).
+\end{itemize}
+\end{frame}
+\end{document}
