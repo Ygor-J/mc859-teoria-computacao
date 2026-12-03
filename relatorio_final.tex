@@ -29,8 +29,7 @@ e cada vaga é uma cor. Vértices vizinhos precisam de cores diferentes, e o obj
 \textbf{Resultados conhecidos.} De~\cite{de2022} usa coloração para escalonar tarefas em nuvem. Ghribi e Zeghlache~\cite{ghribi2014}, nossa referência
 principal, propõem um programa linear inteiro (PLI) que minimiza $\sum_c z_c - \sum w_j x_{uc}$, isto é, o número de cores menos um termo de eficiência,
 e uma heurística gulosa chamada EEGP. Na Tabela~II desse artigo, que é de minimização, a heurística aparece com valor menor que o método exato em todas
-as linhas menos a primeira, o que não deveria acontecer; por isso não comparamos nossos números com os dela. Para coloração em geral há o
-levantamento de~\cite{malaguti2010}. As formulações por \emph{representantes}~\cite{campelo2004,campelo2008} são uma alternativa ao PLI clássico para
+as linhas menos a primeira, o que não deveria acontecer; por isso não comparamos nossos números com os dela. Ver~\cite{malaguti2010} para coloração em geral. As formulações por \emph{representantes}~\cite{campelo2004,campelo2008} são uma alternativa ao PLI clássico para
 coloração. Problemas parecidos são o \emph{temporal bin packing}~\cite{dellamico2020} e o \emph{weighted coloring}~\cite{guan1997}, este com outra
 definição de peso.
 
@@ -59,9 +58,8 @@ A variável $r_{uvj}=1$ diz que $u$ representa $v$ no servidor $j$ (só é poss�
 \textstyle\sum_{v\in K} r_{uvj} &\le r_{uuj} &&\forall u,j,K;&
 \textstyle\sum_{u} r_{uuj} &= \textstyle\sum_{c\in C_j} z_c &&\forall j.
 \end{align*}
-A primeira diz que toda unidade tem um representante no servidor do seu processo, e a segunda, que um representante não junta unidades em conflito.
-A terceira foi a nossa adaptação para cores com peso: o número de grupos de um servidor é o número de vagas ligadas nele, e não precisamos dizer qual vaga
-cada grupo usa.
+Toda unidade tem um representante no servidor do seu processo, e um representante não junta unidades em conflito. A terceira
+igualdade é a nossa adaptação para cores com peso: o número de grupos de um servidor é o número de vagas ligadas nele.
 
 \textbf{C (compacto).} Se já sabemos o servidor de cada processo, cada servidor é um grafo de intervalos e precisa de tantas vagas quanto o seu pico. Por
 isso, basta decidir $s$ e $z$, com $\sum_{i\in K} d_i s_{ij}\le\sum_{c\in C_j} z_c$ para todo clique $K$ e servidor $j$. As cores das unidades são
@@ -83,12 +81,12 @@ nenhuma diferença. Todas as soluções dos experimentos passam por um verificad
 O tempo medido é o do solver, sem a construção do modelo. Geramos 32 instâncias com 20 a 400 processos, demanda de 3 a 5 e servidores de 5 a 9 vagas.
 O gerador encaixa cada processo em algum servidor, então toda instância tem solução. Há dois regimes, \emph{folgado} (5 processos por servidor) e
 \emph{apertado} (8), e duas sementes por tamanho. A e R rodaram até 120 processos (R com arestas, até 40), e C e a EEGP, em todas. O orçamento $B$ é o
-menor custo encontrado por C. Avaliamos quantos ótimos cada modelo prova, o tempo e os limitantes inferior e superior (a melhor solução encontrada).
+menor custo encontrado por C. Avaliamos ótimos provados, tempo e limitantes inferior e superior.
 
 \begin{figure}[!htb]
 \centering
-\includegraphics[width=.74\linewidth]{figuras/lp_tamanho.pdf}\\[2pt]
-\includegraphics[width=.74\linewidth]{figuras/perfil.pdf}
+\includegraphics[width=.66\linewidth]{figuras/lp_tamanho.pdf}\\[2pt]
+\includegraphics[width=.66\linewidth]{figuras/perfil.pdf}
 \caption{Acima: limitante da relaxação linear dividido pelo pico, e número de coeficientes não nulos de cada modelo. Abaixo: quantas instâncias
 (de até 120 processos) cada modelo resolve até cada tempo. Quanto mais alta e mais à esquerda a curva, melhor.}\label{fig:pli}
 \end{figure}
@@ -109,8 +107,8 @@ Em 27 das 32 instâncias, o ótimo é igual ao pico.
 
 \begin{figure}[!htb]
 \centering
-\includegraphics[width=.43\linewidth]{figuras/compacto.pdf}\hspace{4mm}
-\includegraphics[width=.43\linewidth]{figuras/orcamento.pdf}
+\includegraphics[width=.4\linewidth]{figuras/compacto.pdf}\hspace{4mm}
+\includegraphics[width=.4\linewidth]{figuras/orcamento.pdf}
 \caption{Esquerda: tempo do modelo C em cada instância (linha pontilhada: limite de 900\,s). Direita: quanto a solução de C sem orçamento custa a mais
 que o menor custo conhecido.}\label{fig:c}
 \end{figure}
@@ -130,21 +128,21 @@ processos em 1 de 16 execuções, contra 6 da regra ``menos vagas'', mas usou ma
 
 \begin{figure}[!htb]
 \centering
-\includegraphics[width=.7\linewidth]{figuras/online.pdf}
+\includegraphics[width=.62\linewidth]{figuras/online.pdf}
 \caption{Versão dinâmica. Esquerda: vagas a mais que o ótimo de C (mediana, execuções sem recusa). Direita: porcentagem de execuções com alguma
 recusa, nas instâncias apertadas.}\label{fig:online}
 \end{figure}
 
 \section{Conclusões e direções futuras}
 O modelo de representantes não superou o de atribuição, porque ficou grande demais. O que mais ajudou foi usar a estrutura do problema: como cada
-servidor é um grafo de intervalos, o modelo C dispensa as variáveis por unidade e resolveu 200 processos em menos de 30\,s. Ele também serviu de
-referência para medir quanto se perde decidindo sem conhecer o futuro. As limitações principais são as instâncias sintéticas e as poucas sementes.
+servidor é um grafo de intervalos, o modelo C dispensa as variáveis por unidade e resolveu 200 processos em menos de 30\,s. As limitações principais são as instâncias sintéticas e as poucas sementes.
 
 Como próximos passos, propomos: (i)~na versão dinâmica, permitir mover processos, reotimizar com PLI a cada chegada e estudar garantias teóricas;
 (ii)~processos com janela de execução, em que o horário de início também é escolhido; (iii)~testar com dados reais de nuvem; (iv)~um
 \emph{branch-and-price} com uma coluna por conjunto de processos de um servidor; (v)~diminuir R, juntando as unidades de um mesmo processo;
 (vi)~buscar limitantes melhores que o pico para as instâncias apertadas.
 
+{\small
 \bibliographystyle{plain}
-\bibliography{referencias}
+\bibliography{referencias}}
 \end{document}

@@ -44,94 +44,51 @@
 \end{columns}
 \end{frame}
 
-\begin{frame}{1. Por que é coloração, e por que importa}
+\begin{frame}{1 e 2. Por que importa e o que já se sabia}
 \begin{itemize}
-\item Unidade = vértice; sobreposição no tempo = aresta; vaga = cor.
-\item Vizinhos com cores diferentes, usando poucas cores: é \textbf{coloração de grafos}.
-\item A novidade é o \textbf{agrupamento}: as cores estão divididas entre servidores.
-\end{itemize}
-\vspace{3mm}
-\textbf{Motivação:} em nuvem, menos vagas ligadas significa desligar o resto e gastar menos energia (Ghribi e Zeghlache, 2014).
-\end{frame}
-
-\begin{frame}{2. O que já se sabia}
-\begin{itemize}
-\item \textbf{Ghribi e Zeghlache (2014):} PLI de atribuição e a heurística gulosa EEGP. É a nossa base.
-\item \textbf{Campêlo et al. (2004, 2008):} PLI por \emph{representantes}, que reduz soluções repetidas.
-\item Parecidos: \emph{temporal bin packing} e \emph{weighted coloring}.
-\end{itemize}
-\vspace{2mm}
-\textbf{Complexidade}
-\begin{itemize}
-\item Sem agrupamento: grafo de intervalos, que é perfeito. O mínimo é o \textbf{pico} de demanda, fácil de calcular.
-\item Com agrupamento: só decidir se existe solução já é NP-completo (vira \emph{bin packing}).
+\item \textbf{Coloração:} unidade = vértice, sobreposição = aresta, vaga = cor. A novidade é o \textbf{agrupamento}: as cores estão divididas entre servidores.
+\item \textbf{Motivação:} menos vagas ligadas, menos energia gasta (Ghribi e Zeghlache, 2014).
+\item \textbf{Literatura:} Ghribi e Zeghlache propõem um PLI e a heurística gulosa EEGP; Campêlo et al. propõem PLIs por \emph{representantes}.
+\item \textbf{Complexidade:} sem agrupamento, basta calcular o \textbf{pico} de demanda (grafo de intervalos). Com agrupamento, até decidir se existe solução é NP-completo (\emph{bin packing}).
 \end{itemize}
 \end{frame}
 
-\begin{frame}{3. Ideia geral: custo vira restrição}
-Sugestão do professor: tirar um termo do objetivo e transformá-lo em restrição.
+\begin{frame}{3. Custo vira restrição, e o modelo A}
+Sugestão do professor: tirar o custo do objetivo e colocá-lo como restrição.
 \[\min \underbrace{\textstyle\sum_c z_c}_{\text{vagas ligadas}} \qquad\text{sujeito a}\qquad \underbrace{\textstyle\sum_c w_c z_c\le B}_{\text{orçamento (opcional)}}\]
-Implementamos três PLIs para o mesmo problema e os comparamos:
-\begin{itemize}
-\item \textbf{A (atribuição):} decide a cor de cada unidade. É o modelo clássico.
-\item \textbf{R (representantes):} tenta evitar soluções repetidas.
-\item \textbf{C (compacto):} usa a estrutura de intervalos para decidir menos coisas.
-\end{itemize}
+\textbf{A (atribuição):} $x_{uc}=1$ se a unidade $u$ usa a cor $c$. Conflito por aresta ou por clique (todos os ativos ao mesmo tempo):
+\[x_{uc}+x_{vc}\le1\qquad\text{ou}\qquad\textstyle\sum_{u\in K}x_{uc}\le z_c\]
+{\small \textbf{Problema:} trocar os nomes de duas vagas gera outra solução igual (\emph{simetria}), e o solver perde tempo com as cópias.}
 \end{frame}
 
-\begin{frame}{3. Modelos A e R}
-\small
-\textbf{A:} $x_{uc}=1$ se a unidade $u$ usa a cor $c$. Conflitos proibidos de dois jeitos:
-\[x_{uc}+x_{vc}\le1\ \text{(por aresta)}\qquad\text{ou}\qquad\textstyle\sum_{u\in K}x_{uc}\le z_c\ \text{(por clique)}\]{\footnotesize Clique $K$: processos ativos ao mesmo tempo.}\par\medskip
-\textbf{Problema de A:} trocar os nomes de duas vagas do mesmo servidor dá outra solução igual. O solver perde tempo com essas cópias.
+\begin{frame}{3. Modelos R e C, versão dinâmica}
+\textbf{R (representantes):} cada grupo de mesma cor é identificado pela unidade que começa primeiro. Isso elimina as cópias.
+Nossa adaptação: nº de grupos no servidor $j$ = nº de vagas ligadas, $\sum_u r_{uuj}=\sum_{c\in C_j}z_c$.
 
 \vspace{2mm}
-\textbf{R:} cada grupo de mesma cor é identificado pela unidade que começa primeiro (o representante).
-\[\textstyle\sum_u r_{uvj}=s_{p(v)j},\qquad\sum_{v\in K}r_{uvj}\le r_{uuj},\qquad\sum_u r_{uuj}=\sum_{c\in C_j}z_c\]
-A última é a nossa adaptação: nº de grupos no servidor = nº de vagas ligadas.
+\textbf{C (compacto):} se já sei o servidor de cada processo, cada servidor precisa de vagas iguais ao seu pico. Só decide $s$ e $z$:
+\[\textstyle\sum_{i\in K}d_i\,s_{ij}\le\sum_{c\in C_j}z_c\]
+\textbf{Dinâmica:} os processos chegam um a um e recebem servidor na hora, sem mudar depois (4 regras gulosas).
+
+\vspace{1mm}
+{\small Todos conferidos contra busca exaustiva: 625 verificações, 0 diferenças.}
 \end{frame}
 
-\begin{frame}{3. Modelo C, versão dinâmica e verificação}
-\textbf{C:} se já sei o servidor de cada processo, cada servidor precisa de vagas iguais ao seu pico.
-\[\textstyle\sum_{i\in K}d_i\,s_{ij}\le\sum_{c\in C_j}z_c\qquad\text{para todo clique }K\text{ e servidor }j\]
-\textbf{Versão dinâmica:} processos chegam um a um e recebem um servidor na hora, sem mudar depois. Quatro regras gulosas.
+\begin{frame}{4. A contra R}
+\centering\includegraphics[width=.82\linewidth]{perfil.pdf}
 
-\vspace{2mm}
-\textbf{Como sabemos que está certo:} comparação com busca exaustiva em 28 instâncias pequenas (625 verificações, 0 diferenças) e um verificador independente do solver.
+\small 32 instâncias sintéticas (20 a 400 processos), 900\,s por execução. Das 24 até 120 processos: A resolve 16 a 17, R 15, C todas.\\
+R é 7 vezes mais lento que A (mediana): com 120 processos, tem 15 vezes mais coeficientes.
 \end{frame}
 
-\begin{frame}{4. Experimentos}
-\begin{itemize}
-\item 32 instâncias sintéticas, de 20 a 400 processos, sempre com solução.
-\item Dois regimes: \textbf{folgado} (5 processos por servidor) e \textbf{apertado} (8).
-\item Gurobi 14, 8 threads, \textbf{900\,s} por execução.
-\item A e R até 120 processos; C e EEGP em todas.
-\item Medimos: ótimos provados, tempo, limitante inferior e melhor solução.
-\end{itemize}
-\vspace{2mm}
-{\small \textbf{Limitante inferior:} valor da relaxação linear (variáveis fracionárias). O ótimo nunca fica abaixo dele.}
-\end{frame}
-
-\begin{frame}{4. Limitante e tamanho dos modelos}
-\centering\includegraphics[width=.88\linewidth]{lp_tamanho.pdf}
-
-\small Com cliques, o limitante já é o pico. R é o maior modelo com cliques (em 120 processos, 15 vezes mais coeficientes que A).
-\end{frame}
-
-\begin{frame}{4. A contra R: quantas instâncias cada um resolve}
-\centering\includegraphics[width=.84\linewidth]{perfil.pdf}
-
-\small Das 24 instâncias até 120 processos: A 16 a 17, R 15, C todas. R foi 7 vezes mais lento que A (mediana).
-\end{frame}
-
-\begin{frame}{4. Onde a dificuldade estava}
+\begin{frame}{4. Onde estava a dificuldade}
 \begin{columns}
 \column{.6\linewidth}\includegraphics[width=\linewidth]{desfecho.pdf}
 \column{.38\linewidth}\small
 \begin{itemize}
-\item Em todas as 51 execuções de A e R que estouraram o tempo, o limitante inferior já era o pico.
-\item Em 27 delas, nem havia solução.
-\item O difícil foi \textbf{achar a solução}, não provar o limitante.
+\item Limitante inferior: com cliques, a relaxação já dá o pico.
+\item Nas 51 execuções de A e R que estouraram o tempo, o limitante já era o pico; em 27, nem havia solução.
+\item O difícil foi \textbf{achar a solução}.
 \end{itemize}
 \end{columns}
 \end{frame}
@@ -151,7 +108,7 @@ A última é a nossa adaptação: nº de grupos no servidor = nº de vagas ligad
 \centering\includegraphics[width=.74\linewidth]{online.pdf}
 
 \small
-EEGP: menos de 0,1\,s, mas falha em 7 de 32 instâncias. É a regra ``menor custo'' com chegada no início.\\
+EEGP: menos de 0,1\,s, mas falha em 7 de 32 instâncias.\\
 Melhor regra (menos vagas novas): 8\% a 16\% de vagas a mais que o ótimo, que conhece o futuro.
 \end{frame}
 
