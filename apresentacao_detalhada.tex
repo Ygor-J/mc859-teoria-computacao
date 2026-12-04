@@ -1,0 +1,182 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{amsmath,graphicx,tikz}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\definecolor{azul}{HTML}{1B5FAA}
+\definecolor{laranja}{HTML}{F47230}
+\definecolor{verde}{HTML}{00B894}
+\definecolor{cor1}{HTML}{7B4FC9}
+\definecolor{cor2}{HTML}{0097A7}
+\definecolor{cor3}{HTML}{E0A100}
+\usetikzlibrary{fit,shapes.geometric}
+\setbeamercolor{frametitle}{fg=azul}\setbeamercolor{title}{fg=azul}\setbeamercolor{structure}{fg=azul}
+\graphicspath{{figuras/}}
+\title{Reserva de recursos em nuvem como coloração com agrupamento}
+\subtitle{MC859: Projeto em Teoria da Computação}
+\author{Ygor Silva de Jesus, RA 248505}
+\date{}
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{1. O problema, com um exemplo}
+\begin{columns}
+\column{.43\linewidth}\small
+\begin{itemize}
+\item O processo $i$ pede $d_i$ unidades durante $[a_i,b_i]$.
+\item Cada servidor tem algumas \textbf{vagas}; ligar a vaga $c$ custa $w_c$.
+\item Processos ao mesmo tempo não dividem vaga.
+\item Todas as unidades de um processo ficam no \textbf{mesmo servidor}.
+\item \textbf{Objetivo:} ligar o menor número de vagas.
+\end{itemize}
+\column{.55\linewidth}
+\begin{tikzpicture}[x=.5cm,y=.6cm,font=\footnotesize]
+\node[anchor=west] at (0,4.1) {Servidor com 3 vagas};
+\foreach \v in {1,2,3} \node[anchor=east] at (0,\v-.5) {vaga \v};
+\draw[gray!60] (0,0) rectangle (10,3);
+\fill[azul!80] (0,2.1) rectangle (4,2.9); \fill[azul!80] (0,1.1) rectangle (4,1.9);
+\node[white] at (1,2.5) {P1}; \node[white] at (1,1.5) {P1};
+\fill[laranja!90] (2,.1) rectangle (6,.9); \node[white] at (4,.5) {P2};
+\fill[verde!90] (5,2.1) rectangle (9,2.9); \fill[verde!90] (5,1.1) rectangle (9,1.9);
+\node[white] at (7,2.5) {P3}; \node[white] at (7,1.5) {P3};
+\draw[red!70!black,dashed,thick] (2,-.05) rectangle (4,3.05); \draw[red!70!black,dashed,thick] (5,-.05) rectangle (6,3.05);
+\node[font=\scriptsize,red!70!black] at (3,3.35) {pico}; \node[font=\scriptsize,red!70!black] at (5.5,3.35) {pico};
+\draw[->] (0,-.3) -- (10.4,-.3) node[right] {tempo};
+\foreach \t in {0,2,4,6,8} {\draw (\t,-.3) -- (\t,-.42); \node[below,font=\scriptsize] at (\t,-.4) {\t};}
+\end{tikzpicture}
+
+\small P1 pede 2 unidades, P2 pede 1, P3 pede 2. Nas faixas tracejadas há $2+1=3$ unidades em uso ao mesmo tempo: esse é o \textbf{pico}. Logo, 3 vagas são necessárias, e bastam, porque P3 reaproveita as vagas de P1.
+\end{columns}
+\end{frame}
+
+\begin{frame}{1. Do exemplo ao grafo: coloração}
+\begin{columns}
+\column{.5\linewidth}
+\centering
+\begin{tikzpicture}[x=.42cm,y=.55cm,font=\scriptsize]
+\foreach \v in {1,2,3} \node[anchor=east] at (0,\v-.5) {vaga \v};
+\draw[gray!60] (0,0) rectangle (10,3);
+\fill[cor3] (0,2.1) rectangle (4,2.9); \node at (2,2.5) {P1a};
+\fill[cor2] (0,1.1) rectangle (4,1.9); \node[white] at (2,1.5) {P1b};
+\fill[cor1] (2,.1) rectangle (6,.9); \node[white] at (4,.5) {P2};
+\fill[cor3] (5,2.1) rectangle (9,2.9); \node at (7,2.5) {P3a};
+\fill[cor2] (5,1.1) rectangle (9,1.9); \node[white] at (7,1.5) {P3b};
+\draw[->] (0,-.3) -- (10.4,-.3) node[right] {tempo};
+\end{tikzpicture}
+
+\vspace{4mm}
+\begin{tikzpicture}[v/.style={circle,draw=white,line width=1pt,minimum size=8.5mm,inner sep=0pt,font=\scriptsize}]
+\node[v,fill=cor3] (a) at (0,.9) {P1a};
+\node[v,fill=cor2,text=white] (b) at (0,-.9) {P1b};
+\node[v,fill=cor1,text=white] (p) at (2.1,0) {P2};
+\node[v,fill=cor3] (c) at (4.2,.9) {P3a};
+\node[v,fill=cor2,text=white] (d) at (4.2,-.9) {P3b};
+\draw[gray!70!black,thick] (p)--(c) (p)--(d) (c)--(d);
+\draw[red!70!black,line width=2pt] (a)--(b) (a)--(p) (b)--(p);
+\node[red!70!black,font=\scriptsize] at (.9,-1.75) {clique de 3 (pico): 3 cores};
+\end{tikzpicture}
+\column{.48\linewidth}\small
+\vspace{-2mm}
+\begin{itemize}
+\item Cada \textbf{unidade} vira um vértice (P1 tem 2: P1a e P1b).
+\item Unidades em uso \textbf{ao mesmo tempo} ganham uma aresta.
+\item Cada \textbf{vaga} é uma cor: vértices ligados têm cores diferentes.
+\item P1 e P3 não se cruzam: repetem cor (reaproveitam vaga).
+\item O pico vira um \textbf{clique} (todos ligados): exige 3 cores. Em grafo de intervalos, isso basta.
+\item \textbf{Agrupamento:} as cores são divididas entre servidores, e as unidades de um processo usam cores do mesmo servidor.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{1 e 2. Por que importa e o que já se sabia}
+\begin{itemize}
+\item \textbf{Motivação:} menos vagas ligadas, menos energia gasta (Ghribi e Zeghlache, 2014).
+\item \textbf{Literatura:} Ghribi e Zeghlache propõem um PLI e a heurística gulosa EEGP; Campêlo et al. propõem PLIs por \emph{representantes}.
+\item \textbf{Complexidade:} sem agrupamento, basta calcular o \textbf{pico} (grafo de intervalos). Com agrupamento, até decidir se existe solução é NP-completo: se todos os processos se cruzam, vira \emph{bin packing} (encaixar itens em caixas).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{3. Custo vira restrição, e o modelo A}
+Sugestão do professor: tirar o custo do objetivo e colocá-lo como restrição.
+\[\min \underbrace{\textstyle\sum_c z_c}_{\text{vagas ligadas}} \qquad\text{sujeito a}\qquad \underbrace{\textstyle\sum_c w_c z_c\le B}_{\text{orçamento (opcional)}}\]
+\textbf{A (atribuição):} $x_{uc}=1$ se a unidade $u$ usa a cor $c$. Conflito por aresta ou por clique (todos os ativos ao mesmo tempo):
+\[x_{uc}+x_{vc}\le1\qquad\text{ou}\qquad\textstyle\sum_{u\in K}x_{uc}\le z_c\]
+{\small \textbf{Problema:} trocar os nomes de duas vagas gera outra solução igual (\emph{simetria}), e o solver perde tempo com as cópias.}
+\end{frame}
+
+\begin{frame}{3. Modelos R e C, versão dinâmica}
+\textbf{R (representantes):} cada grupo de mesma cor é identificado pela unidade que começa primeiro. Isso elimina as cópias.
+Nossa adaptação: nº de grupos no servidor $j$ = nº de vagas ligadas, $\sum_u r_{uuj}=\sum_{c\in C_j}z_c$.
+
+\vspace{2mm}
+\textbf{C (compacto):} se já sei o servidor de cada processo, cada servidor precisa de vagas iguais ao seu pico. Só decide $s$ e $z$:
+\[\textstyle\sum_{i\in K}d_i\,s_{ij}\le\sum_{c\in C_j}z_c\]
+\textbf{Dinâmica:} os processos chegam um a um e recebem servidor na hora, sem mudar depois (4 regras gulosas).
+
+\vspace{1mm}
+{\small Todos conferidos contra busca exaustiva: 625 verificações, 0 diferenças.}
+\end{frame}
+
+\begin{frame}{4. A contra R}
+\centering\includegraphics[width=.82\linewidth]{perfil.pdf}
+
+\small 32 instâncias sintéticas (20 a 400 processos), 900\,s por execução. Das 24 até 120 processos: A resolve 16 a 17, R 15, C todas.\\
+R é 7 vezes mais lento que A (mediana): com 120 processos, tem 15 vezes mais coeficientes.
+\end{frame}
+
+\begin{frame}{4. Onde estava a dificuldade}
+\begin{columns}
+\column{.6\linewidth}\includegraphics[width=\linewidth]{desfecho.pdf}
+\column{.38\linewidth}\small
+\begin{itemize}
+\item Limitante inferior: com cliques, a relaxação já dá o pico.
+\item Nas 51 execuções de A e R que estouraram o tempo, o limitante já era o pico; em 27, nem havia solução.
+\item O difícil foi \textbf{achar a solução}.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{4. Instâncias grandes e orçamento}
+\begin{columns}
+\column{.49\linewidth}\centering\includegraphics[width=\linewidth]{compacto.pdf}
+
+\small C resolve tudo até 200 processos em no máximo 46\,s. Com 400, 9 de 12 execuções terminam.
+\column{.49\linewidth}\centering\includegraphics[width=\linewidth]{orcamento.pdf}
+
+\small O orçamento não mudou o nº de vagas, mas sem ele a solução custou 16\% a mais (mediana).
+\end{columns}
+\end{frame}
+
+\begin{frame}{4. Heurística EEGP e versão dinâmica}
+\centering\includegraphics[width=.74\linewidth]{online.pdf}
+
+\small
+EEGP: menos de 0,1\,s, mas falha em 7 de 32 instâncias.\\
+Melhor regra (menos vagas novas): 8\% a 16\% de vagas a mais que o ótimo, que conhece o futuro.
+\end{frame}
+
+\begin{frame}{5. Conclusões e direções futuras}
+\begin{columns}[T]
+\column{.48\linewidth}
+\textbf{Conclusões}
+\begin{itemize}\small
+\item Representantes não superou atribuição: o modelo cresce demais.
+\item Usar a estrutura do problema (C) valeu mais que tudo.
+\item Decidir sem ver o futuro custa 8\% a 16\%.
+\item Limitação: instâncias sintéticas, poucas sementes.
+\end{itemize}
+\column{.48\linewidth}
+\textbf{Direções futuras}
+\begin{itemize}\small
+\item Dinâmica com migração e reotimização.
+\item Janelas de execução (escolher o início).
+\item Dados reais de nuvem.
+\item \emph{Branch-and-price}.
+\item R menor, juntando unidades do mesmo processo.
+\item Limitantes melhores que o pico.
+\end{itemize}
+\end{columns}
+\end{frame}
+\end{document}

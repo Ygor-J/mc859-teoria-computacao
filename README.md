@@ -26,6 +26,7 @@ recurso. Minimizamos o número de cores abertas, opcionalmente com custo total l
 | `online.py` | versão dinâmica simples: regras gulosas contra o ótimo offline |
 | `run_experiments.py` | experimentos (CSV retomável) |
 | `plots.py` | gráficos e resumo numérico |
+| `plots_slides.py` | versões dos gráficos com letra maior, para os slides |
 
 `instances/`: instâncias. `results/experimentos.csv`: resultados finais
 (`resultados.csv` é o do checkpoint de 6/nov). `figuras/`: gráficos.
@@ -49,6 +50,7 @@ python generate_planted_instances.py          # regenera as instâncias (determi
 python run_experiments.py --time-limit 900    # experimentos completos (muitas horas; retomável)
 python online.py                              # versão dinâmica (requer o CSV acima; segundos)
 python plots.py                               # gráficos em ../figuras
+python plots_slides.py                        # gráficos dos slides (figuras/slides_*)
 ```
 
 Teste rápido, sem mexer nos resultados:
@@ -61,6 +63,13 @@ python run_experiments.py --time-limit 10 --sizes 20 --out /tmp/teste.csv
 
 ```bash
 tectonic relatorio_final.tex && tectonic apresentacao.tex
+```
+
+`apresentacao.tex` é a versão apresentada (visual); `apresentacao_detalhada.tex` tem mais texto e fórmulas.
+
+```bash
+# (opcional) versão detalhada
+tectonic apresentacao_detalhada.tex
 ```
 
 ou `pdflatex`, `bibtex`, `pdflatex`, `pdflatex`.
