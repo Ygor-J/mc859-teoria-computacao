@@ -12,7 +12,7 @@
 \definecolor{cor2}{HTML}{0097A7}
 \definecolor{cor3}{HTML}{E0A100}
 \usetikzlibrary{fit,shapes.geometric,arrows.meta}
-\tikzset{card/.style={draw=azul!40,fill=azul!6,rounded corners=3pt,text width=5.6cm,minimum height=2.1cm,align=center,inner sep=6pt}}
+\tikzset{card/.style={draw=azul!40,fill=azul!6,rounded corners=3pt,text width=5.6cm,minimum height=2.1cm,align=center,inner sep=6pt,execute at begin node={\hyphenpenalty 10000\exhyphenpenalty 10000\relax}}}
 \newcommand{\destaque}[1]{{\color{azul}\Large\bfseries #1}}
 \setbeamercolor{frametitle}{fg=azul}\setbeamercolor{title}{fg=azul}\setbeamercolor{structure}{fg=azul}
 \graphicspath{{figuras/}}
@@ -86,11 +86,23 @@ pico & = maior clique\\
 
 \begin{frame}{Ideia 1: o custo vira restrição}
 \centering
-\vspace{6mm}
-{\Large \[\min \underbrace{\textstyle\sum_c z_c}_{\text{vagas ligadas}} \qquad\text{sujeito a}\qquad \underbrace{\textstyle\sum_c w_c z_c\le B}_{\text{orçamento}}\]}
-\vspace{6mm}
+{\large \[\min \underbrace{\textstyle\sum_c z_c}_{\text{número de vagas ligadas}} \qquad\text{sujeito a}\qquad \underbrace{\textstyle\sum_c w_c z_c\le B}_{\text{custo total} \,\le\, \text{orçamento}}\]}
+\vspace{1mm}
+\begin{tikzpicture}[font=\small]
+\node[card,text width=3.7cm,minimum height=1.9cm] at (0,0) {\textbf{Artigo}\\[1mm] um objetivo só:\\ vagas menos eficiência\\{\scriptsize (soma de grandezas diferentes)}};
+\node[card,text width=3.7cm,minimum height=1.9cm] at (4.5,0) {\textbf{Nós}\\[1mm] objetivo: número de vagas\\ limite: custo $\le B$\\{\scriptsize (sugestão recebida)}};
+\node[card,text width=3.7cm,minimum height=1.9cm,fill=verde!10,draw=verde!60] at (9,0) {\textbf{Quem é $B$?}\\[1mm] o menor custo possível,\\calculado antes pelo modelo C\\{\scriptsize (e uma folga de 10\% em alguns testes)}};
+\end{tikzpicture}
 
-Sugestão do professor no acompanhamento: o artigo somava os dois no objetivo.
+\vspace{2mm}
+\begin{tikzpicture}[font=\small]
+\node[anchor=east] at (0,0) {3 vagas, custo 9:};
+\foreach \x in {.2,1,1.8} {\fill[red!55] (\x,-.25) rectangle (\x+.65,.25); \node[white] at (\x+.33,0) {3};}
+\node[anchor=west] at (2.6,0) {{\color{red!70!black}\textbf{passa do orçamento}}};
+\node[anchor=east] at (0,-.75) {3 vagas, custo 6:};
+\foreach \x in {.2,1,1.8} {\fill[verde!85] (\x,-1) rectangle (\x+.65,-.5); \node[white] at (\x+.33,-.75) {2};}
+\node[anchor=west] at (2.6,-.75) {{\color{verde!60!black}\textbf{cabe em $B=6$}: é a escolhida}};
+\end{tikzpicture}
 \end{frame}
 
 \begin{frame}{Ideia 2: três PLIs para o mesmo problema}
@@ -153,7 +165,7 @@ $r_{uvj}=1$: $u$ representa $v$ em $j$
 &\textstyle\sum_{v\in K}r_{uvj}\le r_{uuj}\\
 &\textstyle\sum_u r_{uuj}=\sum_{c\in C_j}z_c
 \end{align*}
-{\scriptsize toda unidade tem representante; ele não junta unidades em conflito; nº de grupos = nº de vagas ligadas (nossa adaptação)}
+{\scriptsize toda unidade tem representante; ele não junta unidades em conflito; número de grupos = número de vagas ligadas (nossa adaptação)}
 \end{block}
 \column{.32\linewidth}
 \begin{block}{C: compacto}
